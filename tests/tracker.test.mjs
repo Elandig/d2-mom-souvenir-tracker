@@ -2,6 +2,7 @@ import { after, before, test } from 'node:test'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
 import { preview } from 'vite'
+import { monitorPhoto } from './photo.mjs'
 import catalogue from '../src/catalogue.json' with { type: 'json' }
 import missing from './fixtures/missing.json' with { type: 'json' }
 
@@ -49,41 +50,52 @@ test('scan the original screenshot, reload progress and rank heroes', async (t) 
   assert.equal(await rows.first().locator('.available b').textContent(), '3')
 })
 
-test('scan a blue-tinted, tilted JPEG through the mobile camera picker', async (t) => {
+test('scan low-resolution monitor photos without placing corners', async (t) => {
   const page = await openTracker(t)
   await page.setViewportSize({ width: 390, height: 844 })
   await page.route('**/game.png', (route) => route.fulfill({ path: screenshot }))
-  const jpeg = await page.evaluate(async () => {
-    const image = new Image()
-    image.src = 'game.png'
-    await image.decode()
-    const canvas = document.createElement('canvas')
-    canvas.width = 1600
-    canvas.height = 900
-    const ctx = canvas.getContext('2d')
-    ctx.translate(400, 100)
-    ctx.rotate(0.06)
-    ctx.drawImage(image, 155, 148, 805, 1074, 0, 0, 483, 644)
-    // Phone white balance shifts even the grayscale icons towards blue.
-    const frame = ctx.getImageData(0, 0, canvas.width, canvas.height)
-    for (let i = 0; i < frame.data.length; i += 4) {
-      frame.data[i] *= 0.88
-      frame.data[i + 2] = frame.data[i + 2] * 1.15 + 48
-    }
-    ctx.putImageData(frame, 0, 0)
-    return canvas.toDataURL('image/jpeg', 0.65).split(',')[1]
-  })
-  const picker = page.waitForEvent('filechooser')
-  await page.getByRole('button', { name: 'Use camera' }).click()
-  const camera = await picker
-  assert.equal(await camera.element().getAttribute('capture'), 'environment')
-  await camera.setFiles({
-    name: 'crop.jpg',
-    mimeType: 'image/jpeg',
-    buffer: Buffer.from(jpeg, 'base64'),
-  })
-  await saveScan(page, missing)
-  assert.equal(await page.locator('progress').getAttribute('max'), '184')
+  const shots = [
+    {
+      width: 576,
+      height: 1280,
+      scale: 0.47,
+      pitch: 0.2,
+      yaw: 0,
+      roll: 0,
+      blur: 0.55,
+      quality: 0.64,
+      tint: 48,
+    },
+    {
+      width: 800,
+      height: 1550,
+      scale: 0.52,
+      pitch: 0.18,
+      yaw: -0.06,
+      roll: 0.12,
+      blur: 0.89,
+      quality: 0.53,
+      tint: 57,
+    },
+  ]
+  for (const shot of shots) {
+    const jpeg = await page.evaluate(monitorPhoto, shot)
+    const picker = page.waitForEvent('filechooser')
+    await page.getByRole('button', { name: 'Use camera' }).click()
+    const camera = await picker
+    assert.equal(await camera.element().getAttribute('capture'), 'environment')
+    await camera.setFiles({
+      name: 'monitor.jpg',
+      mimeType: 'image/jpeg',
+      buffer: Buffer.from(jpeg, 'base64'),
+    })
+    await page.locator('.results, .calibration').waitFor()
+    assert.equal(await page.locator('.calibration').count(), 0)
+    assert.equal(await page.getByLabel('Grid size').inputValue(), '184')
+    assert.equal(await page.getByLabel('Collected count').inputValue(), '130')
+    await saveScan(page, missing)
+    assert.equal(await page.locator('progress').getAttribute('max'), '184')
+  }
 })
 
 async function uploadGrid(page, absent, extra = false) {

@@ -2,11 +2,13 @@ export type Point = { x: number; y: number }
 export type Grid = Point & { dx: number; dy: number; tilt?: { xy: number; yx: number; g: number; h: number } }
 export const columns = 12
 export const maxSlots = 384
-const coreRows = 14
+const fullRows = 15
+const coreRows = fullRows - 1
 const core = columns * coreRows
-// Project the grid onto a photographed monitor. The anchors are the
-// centers of the outer icons in rows 1 and 15, clockwise from top left.
-export function photoGrid([a, b, c, d]: Point[]): Grid | null {
+
+// Project two rows from their outer icon centers, clockwise from top left.
+// Manual calibration uses the first and last complete rows.
+export function photoGrid([a, b, c, d]: Point[], span = fullRows - 1): Grid | null {
   const bx = b.x - c.x,
     by = b.y - c.y,
     dx = d.x - c.x,
@@ -17,19 +19,21 @@ export function photoGrid([a, b, c, d]: Point[]): Grid | null {
   if (det >= 0) return null
   const g = (sx * dy - sy * dx) / det
   const h = (bx * sy - by * sx) / det
-  if (Math.abs(g) + Math.abs(h) > 0.55 || b.x - a.x < 110 || d.y - a.y < 140) return null
+  if (Math.abs(g) + Math.abs(h) > 0.55 || b.x - a.x < 110 || d.y - a.y < 10 * span) return null
   return {
     x: a.x,
     y: a.y,
     dx: ((b.x - a.x) * (1 + g)) / 11,
-    dy: ((d.y - a.y) * (1 + h)) / 14,
-    tilt: { xy: ((d.x - a.x) * (1 + h)) / 14, yx: ((b.y - a.y) * (1 + g)) / 11, g: g / 11, h: h / 14 },
+    dy: ((d.y - a.y) * (1 + h)) / span,
+    tilt: { xy: ((d.x - a.x) * (1 + h)) / span, yx: ((b.y - a.y) * (1 + g)) / 11, g: g / 11, h: h / span },
   }
 }
 
 export function center(grid: Grid, i: number) {
-  const u = i % columns,
-    v = Math.floor(i / columns)
+  return project(grid, i % columns, Math.floor(i / columns))
+}
+
+function project(grid: Grid, u: number, v: number) {
   const { xy, yx, g, h } = grid.tilt ?? { xy: 0, yx: 0, g: 0, h: 0 }
   const z = 1 + g * u + h * v
   const x = (u * grid.dx + v * xy) / z,
@@ -165,14 +169,15 @@ function refinePhoto(grid: Grid, peaks: ReturnType<typeof circlePeaks>, toleranc
   return tolerance > 0.1 ? refinePhoto(fit, peaks, 0.09) : fit
 }
 
-// Find full rows at an angle, then test pairs as the top and bottom
-// anchors. The partial final row is never used to set the perspective.
+// A photo can lose entire corners. Use any two well-separated rows
+// to estimate the perspective, then find the top of the grid.
 function detectPhoto(peaks: ReturnType<typeof circlePeaks>, heat: Float32Array, width: number) {
   const anchors = peaks.slice(0, 650)
   const rows = []
   function support(x: number, y: number) {
-    if (x < 0 || x >= width) return 0
-    return heat[Math.round(y) * width + Math.round(x)] ?? 0
+    const col = Math.round(x)
+    if (col < 0 || col >= width) return 0
+    return heat[Math.round(y) * width + col] ?? 0
   }
   for (const left of anchors) {
     for (const right of anchors) {
@@ -216,36 +221,53 @@ function detectPhoto(peaks: ReturnType<typeof circlePeaks>, heat: Float32Array, 
     if (!lines.some((line) => near(row.left, line.left) && near(row.right, line.right))) lines.push(row)
     if (lines.length === 600) break
   }
-  const tops = lines.filter((r) => height - r.left.y >= r.dx * 11).slice(0, 100)
-  const bottoms = lines.filter((r) => r.left.y >= r.dx * 10).slice(0, 100)
+  const minSpan = 9
+  const tops = lines.filter((r) => height - r.left.y >= r.dx * minSpan).slice(0, 180)
+  const bottoms = lines.filter((r) => r.left.y >= r.dx * minSpan).slice(0, 100)
   let winner: Grid | null = null,
     best = core * 0.65
+  const scores = new Float32Array(2 * fullRows - minSpan)
   for (const top of tops) {
     for (const bottom of bottoms) {
       const pitch = (top.dx + bottom.dx) / 2
-      const length = (bottom.left.y - top.left.y) / pitch
-      if (length < 11 || length > 17 || Math.abs(top.left.x - bottom.left.x) > pitch * 5) continue
-      const grid = photoGrid([top.left, top.right, bottom.right, bottom.left])
-      if (!grid) continue
-      let score = 0
-      for (let i = 0; i < 180; i++) {
-        const { x, y } = center(grid, i)
-        score += support(x, y)
-      }
-      for (let i = 0; i < 12; i++) {
-        const pt = center(grid, i)
-        score -= support(pt.x - pt.xy, pt.y - pt.dy)
-      }
-      // Penalize candidates with another column beyond either edge.
-      for (let i = 0; i < 180; i += columns) {
-        const first = center(grid, i),
-          last = center(grid, i + columns - 1)
-        score -= support(first.x - first.dx, first.y - first.yx)
-        score -= support(last.x + last.dx, last.y + last.yx)
-      }
-      if (score > best) {
-        best = score
-        winner = grid
+      const length = (bottom.left.y + bottom.right.y - top.left.y - top.right.y) / (2 * pitch)
+      if (length < minSpan - 1 || length > fullRows + 1 || Math.abs(top.left.x - bottom.left.x) > pitch * 5)
+        continue
+      const corners = [top.left, top.right, bottom.right, bottom.left]
+      // Perspective can change the apparent spacing by a row.
+      const estimate = Math.round(length)
+      for (let span = Math.max(minSpan, estimate - 1); span <= Math.min(fullRows - 1, estimate + 1); span++) {
+        const grid = photoGrid(corners, span)
+        if (!grid) continue
+        // Score all possible rows once, including the row above the grid.
+        // Penalize candidate grids with more icons beyond the side edges.
+        const extra = fullRows - 1 - span
+        for (let i = 0; i <= fullRows + extra; i++) {
+          const row = i - extra - 1
+          let score = 0
+          for (let col = -1; col <= columns; col++) {
+            const pt = project(grid, col, row)
+            score += support(pt.x, pt.y) * (col === -1 || col === columns ? -1 : 1)
+          }
+          scores[i] = score
+        }
+        // Slide the window of complete rows over both anchors.
+        for (let i = 0; i <= extra; i++) {
+          let score = -scores[i]
+          for (let j = 1; j <= fullRows; j++) score += scores[i + j]
+          if (score <= best) continue
+          const first = i - extra
+          const last = first + fullRows - 1
+          const fit = photoGrid([
+            project(grid, 0, first),
+            project(grid, columns - 1, first),
+            project(grid, columns - 1, last),
+            project(grid, 0, last),
+          ])
+          if (!fit) continue
+          best = score
+          winner = fit
+        }
       }
     }
   }
@@ -259,10 +281,10 @@ export function detectGrid(image: ImageData, photo = false, hint?: Grid): Grid |
   if (hint) return refinePhoto(hint, peaks)
   if (peaks.length < 60) return null
 
-  // Spread votes slightly to tolerate subpixel spacing and rounding in the game UI.
+  // Allow for subpixel rounding and larger errors on blurry camera previews.
   const heat = new Float32Array(w * h)
   for (const { x, y, value, r } of peaks) {
-    const blur = Math.max(2, Math.ceil(r * 0.34))
+    const blur = Math.max(2, Math.ceil(r * (photo ? 0.68 : 0.34)))
     for (let j = -blur; j <= blur; j++) {
       for (let i = -blur; i <= blur; i++) {
         const k = (y + j) * w + x + i

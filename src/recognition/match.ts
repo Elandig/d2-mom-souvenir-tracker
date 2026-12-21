@@ -10,6 +10,7 @@ export type Match = {
   alternative: number
 }
 
+const reviewScore = 0.76
 const points: [number, number][] = []
 for (let y = -6; y <= 6; y++) {
   for (let x = -6; x <= 6; x++) {
@@ -64,6 +65,28 @@ function correlation(a: Float32Array, b: Float32Array) {
   let dot = 0
   for (let i = 0; i < a.length; i++) dot += a[i] * b[i]
   return dot
+}
+
+// Downsampling and camera blur remove fine detail from the monitor.
+// Match that softness in the reference patches before correlating them.
+function soften(atlas: ImageData, radius: number) {
+  const area = (2 * radius + 1) ** 2
+  const { width, height, data } = atlas
+  const out = new ImageData(width, height)
+  for (let y = radius; y < height - radius; y++) {
+    for (let x = radius; x < width - radius; x++) {
+      const i = 4 * (y * width + x)
+      let light = 0
+      for (let v = -radius; v <= radius; v++) {
+        for (let u = -radius; u <= radius; u++) {
+          const j = i + 4 * (v * width + u)
+          light += 0.299 * data[j] + 0.587 * data[j + 1] + 0.114 * data[j + 2]
+        }
+      }
+      out.data[i] = out.data[i + 1] = out.data[i + 2] = light / area
+    }
+  }
+  return out
 }
 
 // A photographed monitor tints the whole gray group. Measure both the
@@ -140,11 +163,15 @@ export function match(
       throw new Error('Keep all icons in view and check the grid alignment.')
     }
   }
-  const reference = items.map(
-    ({ index }) => patch(atlas, (index % 16) * 32 + 15.5, Math.floor(index / 16) * 32 + 15.5, 12, 12).values,
-  )
-  for (const crop of local) {
-    reference.push(crop ? patch(crop, 19.5, 19.5, 15, 15).values : new Float32Array(points.length))
+  function templates(source: ImageData) {
+    const refs = items.map(
+      ({ index }) =>
+        patch(source, (index % 16) * 32 + 15.5, Math.floor(index / 16) * 32 + 15.5, 12, 12).values,
+    )
+    for (const crop of local) {
+      refs.push(crop ? patch(crop, 19.5, 19.5, 15, 15).values : new Float32Array(points.length))
+    }
+    return refs
   }
   const { red, blue, threshold } = photo ? cast(image, slots) : { red: 0, blue: 0, threshold: 12 }
   function sample(i: number, scale: number, dx = 0, dy = 0) {
@@ -162,20 +189,27 @@ export function match(
     )
   }
 
-  // First estimate the common artwork scale, independent of decorative frames.
+  // Estimate scale and blur on a sample of the grid before matching all slots.
+  let reference = templates(atlas)
+  const options = [reference]
+  if (photo) options.push(templates(soften(atlas, 1)), templates(soften(atlas, 2)))
+  const stride = photo ? 7 : 3
   let scale = 0.225,
     best = 0
-  for (let radius = 0.16; radius <= 0.28; radius += 0.015) {
-    let total = 0
-    for (let i = 0; i < count; i += 3) {
-      const { values } = sample(i, radius)
-      let high = 0
-      for (const ref of reference) high = Math.max(high, correlation(values, ref))
-      total += high
-    }
-    if (total > best) {
-      scale = radius
-      best = total
+  for (const refs of options) {
+    for (let radius = 0.16; radius <= 0.28; radius += 0.015) {
+      let total = 0
+      for (let i = 0; i < count; i += stride) {
+        const { values } = sample(i, radius)
+        let high = 0
+        for (const ref of refs) high = Math.max(high, correlation(values, ref))
+        total += high
+      }
+      if (total > best) {
+        scale = radius
+        reference = refs
+        best = total
+      }
     }
   }
 
@@ -198,18 +232,28 @@ export function match(
   })
   const { boundary, first, last } = split(colors, threshold)
   let ids = assign(scores)
-  if (photo && ids.includes(-1)) {
-    // At the edges of a photo, lens distortion can shift a center by a
-    // few pixels. Refine uncertain slots against only the unused artwork.
-    const unused = reference.map((_, j) => j).filter((j) => !ids.includes(j))
-    if (unused.length && unused.length < reference.length / 3) {
-      for (let i = 0; i < count; i++) {
-        if (ids[i] !== -1) continue
+  if (photo) {
+    // Refine weak matches locally. Lens distortion can shift the outer
+    // icons or leave them less sharp than the center of the grid.
+    const weak: number[] = []
+    const confident = new Set<number>()
+    for (const [i, id] of ids.entries()) {
+      if (id < 0 || scores[i][id] < reviewScore) weak.push(i)
+      else confident.add(id)
+    }
+    const candidates = reference.map((_, j) => j).filter((j) => !confident.has(j))
+    // Bound the extra work on badly aligned grids.
+    const comparisons = weak.length * candidates.length
+    if (comparisons > 0 && comparisons <= 24 ** 2) {
+      for (const i of weak) {
         for (const r of [scale - 0.023, scale, scale + 0.01]) {
-          for (let x = -7; x <= 7; x++) {
-            for (let y = -7; y <= 7; y++) {
-              const { values } = sample(i, r, x * 0.011, y * 0.011)
-              for (const j of unused) scores[i][j] = Math.max(scores[i][j], correlation(values, reference[j]))
+          for (let x = -8; x <= 8; x++) {
+            for (let y = -8; y <= 8; y++) {
+              const { values } = sample(i, r, x * 0.012, y * 0.012)
+              for (const j of candidates) {
+                for (const refs of options)
+                  scores[i][j] = Math.max(scores[i][j], correlation(values, refs[j]))
+              }
             }
           }
         }
@@ -232,7 +276,7 @@ export function match(
     if (index < 0) return { index, score, reason: 'Unrecognized item', alternative }
     const reason = ambiguous.has(i)
       ? 'Identical artwork'
-      : score < 0.76 || score - next < 0.045
+      : score < reviewScore || score - next < 0.045
         ? 'Check artwork'
         : i >= first && i < last
           ? 'Check color'
