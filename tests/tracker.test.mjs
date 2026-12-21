@@ -49,7 +49,7 @@ test('scan the original screenshot, reload progress and rank heroes', async (t) 
   assert.equal(await rows.first().locator('.available b').textContent(), '3')
 })
 
-test('scan a tilted, cropped and resized JPEG through the mobile camera picker', async (t) => {
+test('scan a blue-tinted, tilted JPEG through the mobile camera picker', async (t) => {
   const page = await openTracker(t)
   await page.setViewportSize({ width: 390, height: 844 })
   await page.route('**/game.png', (route) => route.fulfill({ path: screenshot }))
@@ -64,6 +64,13 @@ test('scan a tilted, cropped and resized JPEG through the mobile camera picker',
     ctx.translate(400, 100)
     ctx.rotate(0.06)
     ctx.drawImage(image, 155, 148, 805, 1074, 0, 0, 483, 644)
+    // Phone white balance shifts even the grayscale icons towards blue.
+    const frame = ctx.getImageData(0, 0, canvas.width, canvas.height)
+    for (let i = 0; i < frame.data.length; i += 4) {
+      frame.data[i] *= 0.88
+      frame.data[i + 2] = frame.data[i + 2] * 1.15 + 48
+    }
+    ctx.putImageData(frame, 0, 0)
     return canvas.toDataURL('image/jpeg', 0.65).split(',')[1]
   })
   const picker = page.waitForEvent('filechooser')

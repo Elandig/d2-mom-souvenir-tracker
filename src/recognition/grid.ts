@@ -123,7 +123,7 @@ function circlePeaks({ width: w, height: h, data }: ImageData, maxRadius: number
 
 // Use all the circle centers to correct small errors in the four anchors.
 // Solve the two projection equations per inlier by least squares.
-function refinePhoto(grid: Grid, peaks: ReturnType<typeof circlePeaks>) {
+function refinePhoto(grid: Grid, peaks: ReturnType<typeof circlePeaks>, tolerance = 0.21): Grid {
   const sums = Array.from({ length: 8 }, () => new Float64Array(9))
   function add(row: number[]) {
     for (let i = 0; i < 8; i++) {
@@ -135,8 +135,8 @@ function refinePhoto(grid: Grid, peaks: ReturnType<typeof circlePeaks>) {
     const pt = center(grid, i)
     const p = peaks.find(
       (p) =>
-        Math.abs(p.x - pt.x) < pt.dx * 0.21 &&
-        Math.abs(p.y - pt.y) < pt.dy * 0.21 &&
+        Math.abs(p.x - pt.x) < pt.dx * tolerance &&
+        Math.abs(p.y - pt.y) < pt.dy * tolerance &&
         p.r > pt.dx * 0.23 &&
         p.r < pt.dx * 0.52,
     )
@@ -159,7 +159,10 @@ function refinePhoto(grid: Grid, peaks: ReturnType<typeof circlePeaks>) {
     }
   }
   const [x, a, b, y, d, e, g, h] = sums.map((row) => row[8])
-  return { x, y, dx: a - x * g, dy: e - y * h, tilt: { xy: b - x * h, yx: d - y * g, g, h } }
+  const fit = { x, y, dx: a - x * g, dy: e - y * h, tilt: { xy: b - x * h, yx: d - y * g, g, h } }
+  // Tighten the fit after the initial correction so artwork edges and
+  // nearby text don't pull the grid away from the circular rims.
+  return tolerance > 0.1 ? refinePhoto(fit, peaks, 0.09) : fit
 }
 
 // Find full rows at an angle, then test pairs as the top and bottom
@@ -168,37 +171,60 @@ function detectPhoto(peaks: ReturnType<typeof circlePeaks>, heat: Float32Array, 
   const anchors = peaks.slice(0, 650)
   const rows = []
   function support(x: number, y: number) {
+    if (x < 0 || x >= width) return 0
     return heat[Math.round(y) * width + Math.round(x)] ?? 0
   }
   for (const left of anchors) {
     for (const right of anchors) {
-      const dx = (right.x - left.x) / 11,
-        dy = (right.y - left.y) / 11
-      if (dx < 12 || Math.abs(dy) > dx * 0.32) continue
-      if ([left, right].some((p) => p.r < 0.2 * dx || p.r > 0.55 * dx)) continue
-      let score = 0
-      for (let i = 1; i < 11; i++) {
-        let best = 0
-        for (let j = -4; j <= 4; j++) {
-          const u = i + j * 0.1
-          best = Math.max(best, support(left.x + dx * u, left.y + dy * u))
+      const run = right.x - left.x,
+        rise = right.y - left.y
+      if (run < 120 || Math.abs(rise) > run * 0.32) continue
+      if (Math.min(left.r, right.r) < (0.2 * run) / 11 || Math.max(left.r, right.r) > (0.55 * run) / 10)
+        continue
+      // A blurred corner may have no peak. Try the adjacent column as
+      // an anchor and extrapolate one slot past either end of the row.
+      for (const span of [11, 10]) {
+        const dx = run / span,
+          dy = rise / span
+        if (dx < 12) continue
+        let score = left.value + right.value
+        for (let i = 1; i < span; i++) {
+          let best = 0
+          for (let j = -4; j <= 4; j++) {
+            const u = i + j * 0.1
+            best = Math.max(best, support(left.x + dx * u, left.y + dy * u))
+          }
+          score += best
         }
-        score += best
+        if (score <= 12) continue
+        if (span === 11) {
+          rows.push({ left, right, dx, score })
+        } else {
+          rows.push({ left: { x: left.x - dx, y: left.y - dy }, right, dx, score })
+          rows.push({ left, right: { x: right.x + dx, y: right.y + dy }, dx, score })
+        }
       }
-      if (score > 10) rows.push({ left, right, dx, score })
     }
   }
   rows.sort((a, b) => b.score - a.score)
   const height = heat.length / width
-  const tops = rows.filter((r) => height - r.left.y >= r.dx * 11).slice(0, 100)
-  const bottoms = rows.filter((r) => r.left.y >= r.dx * 10).slice(0, 100)
+  // Keep the search from filling up with overlapping guesses for a
+  // single high-contrast row.
+  const lines: typeof rows = []
+  for (const row of rows) {
+    const near = (a: Point, b: Point) => Math.hypot(a.x - b.x, a.y - b.y) < row.dx * 0.35
+    if (!lines.some((line) => near(row.left, line.left) && near(row.right, line.right))) lines.push(row)
+    if (lines.length === 600) break
+  }
+  const tops = lines.filter((r) => height - r.left.y >= r.dx * 11).slice(0, 100)
+  const bottoms = lines.filter((r) => r.left.y >= r.dx * 10).slice(0, 100)
   let winner: Grid | null = null,
     best = core * 0.65
   for (const top of tops) {
     for (const bottom of bottoms) {
       const pitch = (top.dx + bottom.dx) / 2
       const length = (bottom.left.y - top.left.y) / pitch
-      if (length < 10 || length > 18 || Math.abs(top.left.x - bottom.left.x) > pitch * 5) continue
+      if (length < 11 || length > 17 || Math.abs(top.left.x - bottom.left.x) > pitch * 5) continue
       const grid = photoGrid([top.left, top.right, bottom.right, bottom.left])
       if (!grid) continue
       let score = 0
@@ -209,6 +235,13 @@ function detectPhoto(peaks: ReturnType<typeof circlePeaks>, heat: Float32Array, 
       for (let i = 0; i < 12; i++) {
         const pt = center(grid, i)
         score -= support(pt.x - pt.xy, pt.y - pt.dy)
+      }
+      // Penalize candidates with another column beyond either edge.
+      for (let i = 0; i < 180; i += columns) {
+        const first = center(grid, i),
+          last = center(grid, i + columns - 1)
+        score -= support(first.x - first.dx, first.y - first.yx)
+        score -= support(last.x + last.dx, last.y + last.yx)
       }
       if (score > best) {
         best = score

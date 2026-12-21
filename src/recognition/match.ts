@@ -66,39 +66,58 @@ function correlation(a: Float32Array, b: Float32Array) {
   return dot
 }
 
-// The final gray icon provides a neutral color sample unless the
-// collection is complete. Reject a colorful or inconsistent sample.
-function cast(image: ImageData, pt: ReturnType<typeof center>) {
-  const reds = [],
-    blues = []
-  for (const [x, y] of points) {
-    const u = Math.round(pt.x + x * pt.dx * 0.18),
-      v = Math.round(pt.y + y * pt.dy * 0.18)
-    const i = (v * image.width + u) * 4
-    reds.push(image.data[i] - image.data[i + 1])
-    blues.push(image.data[i + 2] - image.data[i + 1])
+// A photographed monitor tints the whole gray group. Measure both the
+// tint and its variation across several icons, including dark and bright art.
+function cast(image: ImageData, slots: ReturnType<typeof center>[]) {
+  const reds: number[] = [],
+    blues: number[] = []
+  const median = (a: number[]) => [...a].sort((a, b) => a - b)[Math.floor(a.length / 2)]
+  for (const pt of slots.slice(-12).reverse()) {
+    for (const [x, y] of points) {
+      const u = Math.round(pt.x + x * pt.dx * 0.18)
+      const v = Math.round(pt.y + y * pt.dy * 0.18)
+      const i = (v * image.width + u) * 4
+      reds.push(image.data[i] - image.data[i + 1])
+      blues.push(image.data[i + 2] - image.data[i + 1])
+    }
   }
-  const median = (a: number[]) => a.sort((a, b) => a - b)[Math.floor(a.length / 2)]
-  const red = median(reds),
-    blue = median(blues)
-  const spread = median(reds.map((r) => Math.abs(r - red))) + median(blues.map((b) => Math.abs(b - blue)))
-  return spread < 16 && Math.max(Math.abs(red), Math.abs(blue)) < 45 ? [red, blue] : [0, 0]
+  for (const count of [12, 4, 1]) {
+    const n = count * points.length
+    const red = median(reds.slice(0, n)),
+      blue = median(blues.slice(0, n))
+    let residual = 0
+    for (let i = 0; i < n; i++) {
+      const r = reds[i] - red,
+        b = blues[i] - blue
+      residual += Math.max(r, 0, b) - Math.min(r, 0, b)
+    }
+    // A mix of gray and colored icons has a high residual even when
+    // the median is gray. Retry on a shorter suffix near completion.
+    const noise = residual / n
+    if (noise > (count === 1 ? 12 : 24)) continue
+    return { red, blue, threshold: Math.max(16, 1.6 * noise + 6) }
+  }
+  return { red: 0, blue: 0, threshold: 16 }
 }
 
 // Maximize evidence for one color/gray transition.
-function split(colors: number[], photo: boolean) {
-  const threshold = photo ? 16 : 12
-  let best = 0,
-    sum = 0,
-    boundary = 0
-  for (let i = 0; i < colors.length; i++) {
-    sum += Math.max(-1, Math.min(1, (colors[i] - threshold) / 7))
-    if (sum > best) {
-      best = sum
-      boundary = i + 1
-    }
+function split(colors: number[], threshold: number) {
+  const evidence = [0]
+  let boundary = 0
+  for (const color of colors) {
+    const vote = Math.max(-1, Math.min(1, (color - threshold) / 7))
+    const score = evidence[evidence.length - 1] + vote
+    if (score > evidence[boundary]) boundary = evidence.length
+    evidence.push(score)
   }
-  return { boundary, threshold }
+  // An isolated blue icon can look gray on a tinted display. Only flag
+  // colors that could actually move the collected/missing boundary.
+  const cutoff = evidence[boundary] - 0.75
+  let first = 0,
+    last = colors.length
+  while (evidence[first] <= cutoff) first++
+  while (evidence[last] <= cutoff) last--
+  return { boundary, first, last }
 }
 
 export function match(
@@ -127,7 +146,7 @@ export function match(
   for (const crop of local) {
     reference.push(crop ? patch(crop, 19.5, 19.5, 15, 15).values : new Float32Array(points.length))
   }
-  const [red, blue] = photo ? cast(image, slots[count - 1]) : [0, 0]
+  const { red, blue, threshold } = photo ? cast(image, slots) : { red: 0, blue: 0, threshold: 12 }
   function sample(i: number, scale: number, dx = 0, dy = 0) {
     const pt = slots[i]
     return patch(
@@ -175,24 +194,29 @@ export function match(
         }
       }
     }
-    // Spend extra work only on weak photo matches. Local blur and lens
-    // distortion can shift the best sample away from the fitted center.
-    if (photo && Math.max(...row) < 0.8) {
-      for (const r of [scale - 0.023, scale, scale + 0.01]) {
-        for (let x = -4; x <= 4; x++) {
-          for (let y = -4; y <= 4; y++) {
-            const { values } = sample(i, r, x * 0.011, y * 0.011)
-            for (let j = 0; j < reference.length; j++) {
-              if (row[j] > 0.48) row[j] = Math.max(row[j], correlation(values, reference[j]))
+    return row
+  })
+  const { boundary, first, last } = split(colors, threshold)
+  let ids = assign(scores)
+  if (photo && ids.includes(-1)) {
+    // At the edges of a photo, lens distortion can shift a center by a
+    // few pixels. Refine uncertain slots against only the unused artwork.
+    const unused = reference.map((_, j) => j).filter((j) => !ids.includes(j))
+    if (unused.length && unused.length < reference.length / 3) {
+      for (let i = 0; i < count; i++) {
+        if (ids[i] !== -1) continue
+        for (const r of [scale - 0.023, scale, scale + 0.01]) {
+          for (let x = -7; x <= 7; x++) {
+            for (let y = -7; y <= 7; y++) {
+              const { values } = sample(i, r, x * 0.011, y * 0.011)
+              for (const j of unused) scores[i][j] = Math.max(scores[i][j], correlation(values, reference[j]))
             }
           }
         }
       }
+      ids = assign(scores)
     }
-    return row
-  })
-  const { boundary, threshold } = split(colors, photo)
-  const ids = assign(scores)
+  }
   const ambiguous = resolvePairs(ids, boundary)
   const matches: Match[] = ids.map((index, i) => {
     const score = scores[i][index] ?? 0
@@ -210,7 +234,7 @@ export function match(
       ? 'Identical artwork'
       : score < 0.76 || score - next < 0.045
         ? 'Check artwork'
-        : (i < boundary ? colors[i] < threshold : colors[i] > threshold)
+        : i >= first && i < last
           ? 'Check color'
           : ''
     return { index, score, reason, alternative: ambiguous.has(i) ? twin.get(index)! : alternative }

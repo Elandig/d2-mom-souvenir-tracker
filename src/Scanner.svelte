@@ -79,6 +79,7 @@
         return
       }
       grid = data.grid
+      if (data.grid.tilt) perspective = true
       scan = data.result
       slots = data.result.matches.length
       calibrating = false
