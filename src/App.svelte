@@ -6,6 +6,7 @@
   import Icon from './Icon.svelte'
   import Collection from './Collection.svelte'
   import Scanner from './Scanner.svelte'
+  import Tooltip from './Tooltip.svelte'
 
   let warning = $state('')
   let status = $state('')
@@ -292,3 +293,4 @@
     close={() => (screenshot = undefined)}
   />
 {/if}
+<Tooltip {catalogue} {found} />

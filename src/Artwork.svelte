@@ -1,21 +1,28 @@
 <script lang="ts">
   import type { Item } from './collection'
-  let { item, fresh = false }: { item: Item; fresh?: boolean } = $props()
+  import { describe } from './tooltip.svelte'
+
+  let {
+    item,
+    fresh = false,
+    describable = true,
+  }: { item: Item; fresh?: boolean; describable?: boolean } = $props()
+  const hover = $derived(describable && describe(() => item))
 </script>
 
 {#if item.image !== undefined}
   {#if item.image}
-    <img class="art" class:fresh src={item.image} alt={item.name} title={item.name} />
+    <img class="art" class:fresh src={item.image} alt={item.name} {@attach hover} />
   {:else}
-    <span class="art unknown" title={item.name}>?</span>
+    <span class="art unknown" role="img" aria-label={item.name} {@attach hover}>?</span>
   {/if}
 {:else}
   <span
     class="art"
     class:fresh
-    title={item.name + (fresh ? ' (new)' : '')}
     role="img"
-    aria-label={item.name}
+    aria-label={item.name + (fresh ? ' (new)' : '')}
+    {@attach hover}
     style:background-position={((item.index % 16) / 15) * 100 +
       '% ' +
       (Math.floor(item.index / 16) / 11) * 100 +
