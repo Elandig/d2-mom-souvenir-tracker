@@ -1,8 +1,9 @@
 <script lang="ts">
   import { tick } from 'svelte'
-  import { roster, type Item, type Hero, type progress } from './collection'
+  import { roster, type Item, type progress } from './collection'
   import Icon from './Icon.svelte'
   import Artwork from './Artwork.svelte'
+  import Portrait from './Portrait.svelte'
 
   let {
     found,
@@ -60,16 +61,6 @@
     if (button.isConnected && tab !== 1) window.scrollBy(0, button.getBoundingClientRect().top - top)
   }
 </script>
-
-{#snippet portrait(hero: Hero)}
-  <span
-    class="portrait"
-    style:background-position={((hero.index % 4) / 3) * 100 +
-      '% ' +
-      (Math.floor(hero.index / 4) / 7) * 100 +
-      '%'}
-  ></span>
-{/snippet}
 
 {#snippet choice(item: Item)}
   {@const got = found.has(item.id)}
@@ -175,7 +166,7 @@
       <div class="hero-row" class:opened={active} class:updated>
         <button class="hero-grid row" aria-expanded={active} onclick={() => open(hero.name)}>
           <span class="identity">
-            {@render portrait(hero)}
+            <Portrait index={hero.index} />
             <span>
               {hero.name}{#if updated}<small>New</small>{/if}
             </span>
