@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Collection } from './collection'
-  import { tooltip, hideTooltip, highlight } from './tooltip.svelte'
+  import { tooltip, hideTooltip, highlight } from './tooltip-state.svelte'
   import Artwork from './Artwork.svelte'
   import Icon from './Icon.svelte'
   import Portrait from './Portrait.svelte'
@@ -40,7 +40,9 @@
 <svelte:window
   onscrollcapture={scrolled}
   onkeydown={(e) => {
-    if (e.key === 'Escape') hideTooltip()
+    if (e.key !== 'Escape' || !popup) return
+    e.preventDefault()
+    hideTooltip()
   }}
 />
 

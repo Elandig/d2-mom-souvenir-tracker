@@ -1,6 +1,6 @@
 <script lang="ts">
   import type { Item } from './collection'
-  import { describe } from './tooltip.svelte'
+  import { describe } from './tooltip-state.svelte'
 
   let {
     item,

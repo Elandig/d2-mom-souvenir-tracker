@@ -292,5 +292,6 @@
     {apply}
     close={() => (screenshot = undefined)}
   />
+{:else}
+  <Tooltip {catalogue} {found} />
 {/if}
-<Tooltip {catalogue} {found} />

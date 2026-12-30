@@ -7,6 +7,7 @@
   import type { Request } from './recognition/worker'
   import { progress, type LocalItem, type Collection } from './collection'
   import Artwork from './Artwork.svelte'
+  import Tooltip from './Tooltip.svelte'
   import Icon from './Icon.svelte'
 
   let {
@@ -405,6 +406,7 @@
       <button class="primary" disabled={slots !== scan.matches.length} onclick={save}>Save progress</button>
     {/if}
   </div>
+  <Tooltip {catalogue} found={selected} />
 </dialog>
 
 <style>
