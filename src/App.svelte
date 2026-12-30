@@ -188,6 +188,11 @@
           <Icon name="info" size={16} />Souvenirs only count toward this achievement after you defeat the
           first boss.
         </p>
+        <p><Icon name="info" size={16} />Crumpy offers a souvenir after each of the first two bosses.</p>
+        <p>
+          <Icon name="info" size={16} />The shop sometimes sells a souvenir as a Limited Time Offer, but only
+          if you have enough gold, so remember to save some.
+        </p>
       </div>
       <div class="upload">
         <div class="scan-buttons">
