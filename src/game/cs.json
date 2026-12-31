@@ -1,0 +1,561 @@
+{
+  "mode": "Šapitó šílenství",
+  "achievement": "Posbírej všechny suvenýry",
+  "heroes": {
+    "Bex & Bogg": "Bex a Bogg"
+  },
+  "items": {
+    "admirals-cutlass": {
+      "description": "Tvůj příští útok udělí bonusové poškození rovné 35 bodům dále navýšeným o 150% z tvé síly a s 150% poškozením se rozštípne 775 jednotek do dálky a 550 jednotek do šířky. Cooldown činí 10.0 sekund."
+    },
+    "aggrons-lucky-tibia": {
+      "description": "Přidává 25% šanci na to, že dojde k obnovení právě seslané schopnosti."
+    },
+    "aiushthas-pendant": {
+      "description": "Přidává 25% šanci na to, že zabitý nepřítel se vrátí jako neovladatelná spojenecká jednotka s 25% bonusem ke zdraví a 20 body k rychlosti pohybu. Oživená jednotka finálně zemře po 10 sekundách."
+    },
+    "axe": {
+      "description": "Za každých 5 útoků, které provedeš nebo utržíš, se zatočíš a nepřátelům v rozsahu 275 jednotek udělíš neredukované poškození rovné 50% z poškození tvého útoku."
+    },
+    "aziyog-scythe": {
+      "description": "Poskytuje rozštípnutí útoků, které roste o 35 jednotek za každého zabitého nepřítele (4× za kapitány). Každý nárůst trvá 8 sekund. Útoky na blízko se štěpí s 40% poškozením."
+    },
+    "azwraiths-spear": {
+      "description": "Tvé útoky mají 40% šanci vytvořit iluzi, která začne 7 sekund útočit na cíl, pro který byla vytvořena. Iluze udílí 40% poškození a dostávají 300% poškození. Iluze mají 9% šanci vytvořit další iluze s polovičním trváním. V jednu chvíli může existovat maximálně 6 iluzí."
+    },
+    "ball-of-light": {
+      "description": "Každé 2 sekundy vyvolá jednu duši. Maximálně můžeš mít 3 duše, které po nárazu do kapitána explodují, čímž udělí 125 bodů poškození dále navýšených o 20% z hodnoty všech tvých atributů. Obyčejnými nepřáteli duše prolétnou, čímž jim udělí 50% z poškození exploze."
+    },
+    "bright-feather": {
+      "description": "Použitím schopnosti cílené na jednotku je směrem, kterým míříš, vyslán 1000 jednotek dlouhý paprsek, který nepřátelům udílí průběžné magické poškození rovné 60 bodům dále navýšeným o 100% z tvé síly a spojence průběžně léčí 30 body zdraví dále navýšenými o 50% z tvé síly. Paprsek trvá 3 sekundy a má cooldown 7 sekund."
+    },
+    "calming-mask": {
+      "description": "Když se na 0.5 sekundy zastavíš na místě a neprovedeš útok ani nesešleš žádnou schopnost, proměníš se na léčivou wardu. Zatímco jsi warda, sobě a spojencům v okruhu 400 jednotek každou sekundu léčíš 4% z maximálního zdraví."
+    },
+    "chaotic-sacrifice": {
+      "description": "Se začátkem kola, po tvojí smrti nebo po smrti spojeneckého hrdiny je vyvolán ovladatelný golem. Golem má 500 bodů zdraví, disponuje regenerací zdraví ve výši 5 bodů, má brnění s hodnotou 8 bodů, svými útoky udílí 50 bodů poškození a na bojišti vydrží 360 sekund."
+    },
+    "circlet-of-the-omniscience": {
+      "description": "Vyléčením spojence je nepřátelům v rozsahu 450 jednotek kolem něj uděleno magické poškození rovné 75% z léčení. Jako léčení jsou počítány také bonusy k regeneraci zdraví."
+    },
+    "claszureme-cloak": {
+      "description": "Poskytuje ti 20% šanci získat bezhmotný pohyb, nezranitelnost a rychlost pohybu ve výši 1000 bodů, když utržíš poškození. Bonusy trvají 1.5 sekundy a cooldown činí 5 sekund."
+    },
+    "explosive-boots": {
+      "description": "Za každých tebou uražených 1000 jednotek vzdálenosti položí minu schopnosti Proximity Mines. Každá mina se aktivuje po 1sekundové prodlevě a vybuchne, když se k ní na 175 jednotek přiblíží nepřítel, čímž všem nepřátelům v rozsahu 300 jednotek udělí 200 bodů magického poškození. Na nepřátele je také na 5 sekund aplikován sčitatelný debuff 10% redukce odolnosti vůči magii."
+    },
+    "fishing-pole": {
+      "description": "Blokuje 20 bodů fyzického poškození z každého nepřátelského útoku a vždy po utržení 600 bodů poškození na tebe aplikuje silné odstranění. Kdykoli zabiješ kapitána nebo kapitán zemře pod vlivem tvého debuffu, vypadne z něj ryba. Když rybu sníš, permanentně ti poskytne 5 body k dosahu útoku a 2 bod k vyblokovanému poškození."
+    },
+    "flightless-tachi": {
+      "description": "Útoky aplikují na nepřátele sčitatelné krvácení, které v rámci 7 sekund udělí 4% z poškození původního útoku v podobě průběžného fyzického poškození."
+    },
+    "frogling-bell": {
+      "description": "Sesláním schopnosti nebo aplikováním buffu na spojence je na 10 sekund přivolán žabí učedník, který každé 2 sekundy zahraje jednu píseň. Písně jdou v pořadí uvedeném níže a toto pořadí je zachováno napříč různými učedníky: Píseň Bullbelly Blitz udělí nepřátelům poblíž 30 bodů magického poškození, zatímco spojencům poblíž poskytne 8% bonus k síle schopností a jejich útokům přidá magické poškození ve výši 25% z poškození daného útoku. Píseň Hotfeet Hustle poskytne spojencům poblíž 12% k rychlosti pohybu a 75% k odolnosti vůči zpomalení. Píseň Island Elixir vyléčí spojencům poblíž 40 bodů zdraví."
+    },
+    "frostburn-skull": {
+      "description": "Udělením magického nebo neredukovaného poškození nepříteli je na něj také na 4 sekundy aplikováno sečtení omrzlin. Tento debuff udílí základní poškození ve výši 10 bodů, přičemž každé další sečtení navyšuje zpomalení o 3% a přidává průběžné magické poškození rovné 10% z tvé inteligence."
+    },
+    "fundamental-threads": {
+      "description": "Automaticky vytváří 1 spojení s nejbližšími spojeneckými hrdiny v dosahu do 600 jednotek a všem poskytuje 8% k rychlosti pohybu. Když si obnovíš zdraví nebo manu, připojení spojenci získají 40% z této hodnoty. Spojení se přetrhne, když se od sebe vzdálíte více než 1000 jednotek."
+    },
+    "gatling-core": {
+      "description": "Vždy když zaútočíš, získáš sčitatelný bonus 20 bodů k rychlosti útoku. Bonus se může sečíst až 10×, ale je kompletně ztracen pohybem."
+    },
+    "gorgons-gem": {
+      "description": "100% z tvé základní síly je přeměněno na inteligenci. Mana tvoří štít proti veškerému poškození. Schopnosti obnovují manu ve výši 15% z uděleného poškození."
+    },
+    "grand-magus-staff": {
+      "description": "Kdykoli ty nebo spojenec v okruhu 800 jednotek použije schopnost, získáš na 10 sekund 1 sečtení zvídavosti. Zabití kapitána pomocí schopnosti se rovná 1 permanentnímu sečtení zvídavosti. Každé sečtení zvídavosti poskytuje 1 bod k základnímu poškození útoku, 0.5% k trvání buffů a debuffů a 2 jednotky k rozsahům schopností."
+    },
+    "gummy-vitamin": {
+      "description": "Když zaútočíš na nepřítele, vyvoláš 1 zombie, která udílí 20 bodů poškození dále navýšených o 10% z tvé síly a na bojišti zůstane 4 sekundy."
+    },
+    "jaw-of-the-vile": {
+      "description": "Poskytuje 18% k lifestealu. Za každých 10 zabitých creepů také poskytuje 1 bod k maximálnímu zdraví a za každého zabitého kapitána 10 bodů k maximálnímu zdraví."
+    },
+    "keen-beacon": {
+      "description": "Za každé 3 seslané schopnosti jsou k tobě shozeny 2 střílny, které svým dopadem udělí nepřátelům v okruhu 250 jednotek 50 bodů magického poškození a také je odhodí. Každá střílna vydrží na bojišti 9 sekund a vždy po 1 sekundě vystřelí raketu, která udělí magické poškození rovné 40 bodům dále navýšeným o 50% z tvé inteligence. 50% z tohoto poškození je navíc uděleno plošně v okruhu 200 jednotek kolem cíle."
+    },
+    "kings-pincer": {
+      "description": "Aplikováním debuffu na nepřítele je mu také do žil na 6 sekund vstříknut jed. Otrávení nepřátelé po smrti explodují, čímž dalším nepřátelům v okruhu 400 jednotek kolem sebe udělí magické poškození rovné 50 bodům dále navýšeným o 20% z hodnoty všech tvých atributů."
+    },
+    "lightning-generals-hat": {
+      "description": "Tvé 3 příští útoky po seslání schopnosti udělí poškození v rozsahu 300 jednotek rovné 10% z tvé maximální hodnoty many."
+    },
+    "loomkeepers-chausses": {
+      "description": "Stiskem klávesy pro aktivaci neutrálního předmětu získáš na 4 sekundy maximální rychlost pohybu a neviditelnost. Když v neviditelnosti projdeš nepřítelem, udělíš mu 150 bodů magického poškození. Cooldown činí 9 sekund."
+    },
+    "nightsilver-glaive": {
+      "description": "Tvé útoky vytváří hvězdice, které 3× přeskočí mezi nepřáteli v okruhu 500 jednotek a s každým přeskokem udělí o 50% nižší poškození."
+    },
+    "nishai-totem": {
+      "description": "Sesláním schopnosti jsou všichni nepřátelé v rozsahu 350 jednotek na 1.1 sekundy omráčeni a utrží 90 bodů poškození. Mrtvoly nepřátel zabitých tvými schopnostmi jsou také odhozeny, přičemž v letu udělí dalším nepřátelům magické poškození rovné 100 bodům dále navýšeným o 50% z tvé síly a na 1.1 sekundy je omráčí."
+    },
+    "nothl-spear": {
+      "description": "Zajišťuje, že nemáš manu a tvoje schopnosti spotřebovávají zdraví rovné 1.5× běžné spotřeby many. Také poskytuje bonus k regeneraci zdraví rovný 4% z tvé síly a zajišťuje, že tvé útoky 8 sekund spalují nepřátele 12 body magického poškození za sekundu. Hoření se dále sčítá."
+    },
+    "old-pebble": {
+      "description": "Po získání tohoto předmětu a následně vždy po dokončení bojového kola poporosteš o 7%, takže permanentně získáš 1 bod k brnění, 20 bodů k základnímu poškození útoku a 4 body k rychlosti pohybu, ale přijdeš o 5% z rychlosti útoku."
+    },
+    "olympian-gauntlets": {
+      "description": "Tvé útoky mají 50% šanci vypustit blesk schopnosti Arc Lightning, který udělí magické poškození rovné 10 bodům dále navýšeným o 50% z tvé inteligence a může přeskočit až mezi 6 nepřáteli v okruhu 450 jednotek."
+    },
+    "oyo-malt-draught": {
+      "description": "Poskytuje ti 20% k odolnosti vůči změně stavu. Každou 1 sekundu přepne mezi 25% bonusem k rychlosti pohybu a 10% redukcí rychlostí pohybu. Když tvé zdraví klesne pod 25%, získáš bonus k regeneraci ve výši 2% ze svého maximálního zdraví."
+    },
+    "paragons-hammer": {
+      "description": "Tvé útoky směřované na nepřátele udílí 20% z tvého poškození útoku v podobě bonusového neredukovaného poškození a poskytují ti sečtení horlivosti. Zatímco máš k dispozici sečtení horlivosti, můžeš útokem směřovaným na spojence jedno sečtení spotřebovat a spojence vyléčit 75% ze svého poškození útoku."
+    },
+    "phoenix-ash": {
+      "description": "Po smrti tě promění ve žhnoucí slunce, které spaluje nepřátele poblíž 40 body dále navýšenými o 100% z tvé síly. Toto poškození je udíleno jako magické každou sekundu. Slunce po 6 sekundách exploduje, čímž na 1.5 sekundy omráčí nepřátele poblíž a tebe oživí s plným zdravím a manou a obnovenými schopnostmi. Slunce má 10 čárek zdraví. Může se spustit jenom jednou za scénu."
+    },
+    "razzils-midas-tonic": {
+      "description": "Ze zabité jednotky vypadne měšec s 2 až 5 zlaťáky."
+    },
+    "rigwarls-backplate": {
+      "description": "Zajišťuje, že dostáváš o 10% nižší poškození ze stran a o 25% nižší poškození zezadu. Každé 3 sekundy a také vždy po utržení 200 bodů poškození zezadu vypustíš schopnost Quill Spray, která nepřátelům v rozsahu 650 jednotek udělí 40 bodů fyzického poškození. Tato schopnost se na nepřátelích může až 400× sečíst, přičemž každé sečtení trvá 14 sekund a navyšuje poškození dalších zásahů schopnosti Quill Spray o 15 bodů."
+    },
+    "rizzraks-saw": {
+      "description": "Sesláním schopnosti je kolem tebe roztočen extrémně ostrý pilový kotouč, který nepřátelům v rozsahu 325 jednotek udělí neredukované poškození rovné 100 bodům dále navýšeným o 10× tvého brnění a pokácí stromy, z nichž za každý udělí 16 bodů bonusového poškození. Když je na tebe zaútočeno, získáš na 10 sekundy sečtení schopnosti Reactive Armor. Sečtení můžeš mít maximálně 10 a každé z nich poskytuje 1 bodu k brnění a 0.5 bodu k regeneraci zdraví."
+    },
+    "rune-cache": {
+      "description": "Na začátku každé scény a každých 50 sekund na tebe aplikuje buff náhodné runy vylepšení s 100% účinností."
+    },
+    "shadow-priests-chasuble": {
+      "description": "Když ty nebo spojenec v rozsahu 700 jednotek utrží naráz více než 200 bodů poškození, je vyslán blesk schopnosti Shadow Wave, který zacílí tebe nebo spojence (podle toho, kdo utržil poškození) a následně až 5× přeskočí. Spojencům blesk vyléčí 125 bodů zdraví, zatímco nepřátelům udělí 125 bodů fyzického poškození. Spojenci také na 5 sekund získají 4 body k brnění, zatímco nepřátelé o 4 body brnění přijdou."
+    },
+    "shodo-tanto": {
+      "description": "Na nepřítele s nejvyšším zdravím v okruhu 700 jednotek je na 10.0 sekund aplikováno označení. Když poté na označeného nepřítele zaútočíš, udělíš jemu a všem nepřátelům v rozsahu 250 jednotek kolem něj 175% kritické poškození a na 0.6 sekundy je omráčíš. Označení může být aplikováno jednou za 4 sekundy."
+    },
+    "shopkeepers-favor": {
+      "description": "První 2 obnovení obchodu každou scénu jsou zdarma a nezvýší cenu dalších obnovení."
+    },
+    "side-gunner": {
+      "description": "Přidává k tobě 1 střelce, který každých 1.5 sekundy zaútočí na nepřítele a udělí mu poškození tvého útoku."
+    },
+    "skeletal-grimoire": {
+      "description": "Každé tebou provedené zabití vyvolá na 10 sekund kostěného válečníka nebo lučištníka. Kostění bojovníci nemají pána a nelze je ovládat. Kostěný válečník má 200 bodů zdraví a udílí 30 bodů poškození. Kostěný lučištník má 150 bodů zdraví a udílí 25 bodů poškození. Maximálně můžeš mít 20 kostěných bojovníků."
+    },
+    "slom-whistle": {
+      "description": "Přidává ti 2 jestřáby, kteří krouží kolem tebe a každé 3 sekundy se střemhlav vrhají na nepřátele poblíž, kterým tak udělí 5 bodů poškození dále navýšených o 75% z tvé síly a na 0.8 sekundy je nechají zakořenit."
+    },
+    "slyraks-heart": {
+      "description": "Po zabití 20 nepřátel tě na 15 sekund promění v draka s útoky na dálku. Zatímco máš podobu draka, získáváš 35 bodů k rychlosti pohybu, 300 jednotek k dosahu útoku a 150 jednotek k dosahům schopností. Tvé útoky také působí plošně s rozsahem 275 jednotek a 35% plošným poškozením."
+    },
+    "snowball-from-cobalt": {
+      "description": "Nepřátelé v okruhu 350 jednotek od tebe jsou zpomaleni o 10%, přichází o 40 bodů rychlosti útoku a dostávají o 10% vyšší fyzické poškození. Tvé útoky mají 20% šanci spustit schopnost Walrus Punch s 250% kritickým poškozením a 5% šanci spustit schopnost Walrus Kick se 150% kritickým poškozením."
+    },
+    "spectral-prowlers": {
+      "description": "Zajišťuje ti permanentní bezhmotný pohyb a 20% bonus k rychlosti pohybu. Jak se pohybuješ, zůstává za tebou 1 sekundu spektrální stopa, která spojencům zajišťuje bezhmotný pohyb a stejný bonus k rychlosti pohybu, jaký máš ty. Pokud však na stopu vstoupí nepřátelé, začnou každou sekundu dostávat neredukované poškození rovné 20 bodům navýšeným o 50% z tvé obratnosti."
+    },
+    "staff-of-the-scion": {
+      "description": "Zajišťuje, že každých 1.2 sekund je na nejbližšího nepřítele v okruhu 1200 jednotek vyslán blesk schopnosti Arcane Bolt. Blesky udílí magické poškození rovné 25 bodům dále navýšeným o 150% z tvé inteligence."
+    },
+    "stormcrafters-armor": {
+      "description": "Když utržíš poškození přesahující 15% z tvého maximálního zdraví, nepřátelé v okruhu 400 jednotek kolem tebe jsou odhozeni do vzdálenosti 50 jednotek za tento okruh a utrží magické poškození ve výši 100% z poškození uděleného tobě, které je dále navýšeno o poškození rovné 300% z tvé inteligence. Ty se také na 0.4 sekundy staneš nezranitelným."
+    },
+    "strygwyrs-tooth": {
+      "description": "Zabití nepřítele ti vyléčí 1% z maximálního zdraví. Sesláním první schopnosti dojde k pokřtění oblasti v rozsahu 600 jednotek kolem cíle pomocí krve schopnosti Blood Rite. Po 2.6 sekundy krev exploduje, čímž všem nepřátelům v rozsahu udělí neredukované poškození rovné 150 bodům dále navýšeným o 10% z tvého momentálního zdraví. Cooldown činí 10 sekund."
+    },
+    "trample-claws": {
+      "description": "Zajišťuje, že po 350 uražených jednotkách vzdálenosti utrží nepřátelé v okruhu 300 jednotek poškození ve výši 60% z tvého poškození útoku."
+    },
+    "ultimyr-hellchains": {
+      "description": "Aplikováním debuffu na nepřítele je na něj na 8 sekund použita schopnost Fatal Bonds. Kdykoli pak udělíš poškození nepříteli, na kterého tato schopnost působí, 15% z tohoto poškození je sdíleno s dalšími nepřáteli, na které schopnost působí."
+    },
+    "unicycle": {
+      "description": "Stiskem klávesy pro aktivaci neutrálního předmětu naskočíš na jednokolku. Směr jízdy je určován klikáním pravým tlačítkem myši, za jízdy můžeš útočit a používat schopnosti, a když přejedeš nepřítele, udělíš mu 200 bodů magického poškození. Z jednokolky seskočíš opětovným stiskem klávesy pro aktivaci neutrálního předmětu nebo příkazem k držení pozice / přerušení momentální akce."
+    },
+    "veil-of-avernus": {
+      "description": "Zajišťuje, že 20% z tvého maximálního zdraví je konvertováno na štít proti veškerému poškození. Každých 22 sekund je na tebe také použito silné odstranění a získáš nový štít. Když je štít plně spotřebován nebo nahrazen novým, vybuchne s rozsahem 675 jednotek a udělí nepřátelům poškození ve výši 80% ze své maximální hodnoty."
+    },
+    "voodoo-staff": {
+      "description": "Když použiješ svoji ultimátní schopnost, na tvé pozici je také na 7 sekund vytvořena smrtící warda, která útočí na nepřátele poblíž a udílí jim 75 bodů neredukovaného poškození. Tyto útoky mohou také až 6× přeskočit mezi nepřáteli v rozsahu 575 jednotek. Cooldown činí 20 sekund."
+    },
+    "xins-flame": {
+      "description": "Nepřátelé v okruhu 300 jednotek kolem tebe dostávají každou sekundu magické poškození rovné 50% z tvého primárního atributu. Když se teleportuješ nebo jsi přesunut spojeneckou schopností či předmětem, zanecháš na své původní pozici Fire Remnanta, který zde vydrží 60 sekund. Kliknutím pravým tlačítkem myši na Remnanta k němu tryskem doběhneš, čímž vynutíš jeho výbuch o rozsahu 450 jednotek. Všichni nepřátelé, kterými projdeš a které zasáhne výbuch, utrží magické poškození rovné 500% z tvého primárního atributu."
+    },
+    "yurneros-katana": {
+      "description": "Tvé útoky mají 15% šanci udělit kritické poškození, které je vypočteno jako 100% poškození útoku + 1% za každý bod tvé obratnosti. Zajišťuje, že tvůj příští útok spustí schopnost Swiftslash s trváním 2 sekundy, která ti poskytne 50 bodů k rychlosti útoku. Každý útok pod vlivem této schopnosti je kritický. Po skončení schopnosti jsi také 0.3 sekundy nezranitelný. Cooldown schopnosti Swiftslash je 15 sekund."
+    },
+    "zarukina-cape": {
+      "description": "Každý útok ti přidává sečtení, které na 6 sekund poskytuje 6% k rychlosti pohybu a 3% k uhýbání. Tvá rychlost pohybu také nemá strop."
+    },
+    "attunement-core": {
+      "description": "Schopnost Tempest Double může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Na kopii schopnosti se nevztahují žádná omezení a vydrží na bojišti o 6 sekund déle."
+    },
+    "blastfire-wraith": {
+      "description": "Schopnost Spark Wraith je pasivní a s každým 3. útokem vyšle přízrak na nepřítele nejblíže cíli tohoto útoku, kterému udělí 100% poškození."
+    },
+    "double-bubble": {
+      "description": "Schopnost Magnetic Field má 2 nabití a spojenci v kupoli získávají také 50 bodů k poškození útoku a 50 jednotek k dosahu útoku. Bonusy k rychlosti, poškození a dosahu útoku se mohou sčítat. Jednotky s útoky na blízko získají 25% z bonusu k dosahu útoku."
+    },
+    "flux-capacitor": {
+      "description": "Schopnost Flux udělí všem nepřátelům kolem oblasti odhození 2.0× poškození. Také navyšuje rozsah odhození schopnosti o 75 jednotek."
+    },
+    "bloody-banner": {
+      "description": "Schopnost Berserker's Call zůstává kolem Axeho aktivní 7 sekund a naštvává nepřátele, kteří se k němu přiblíží. Každý nově naštvaný nepřítel prodlouží trvání o 0.1 sekundy a poskytne Axemu 0.5 body k brnění. Útoky naštvaných nepřátel jsou pro účely schopnosti Counter Helix počítány za 2. Bonus k trvání je zastropován na 200% základního trvání."
+    },
+    "bloody-stew": {
+      "description": "Léčení a lifesteal schopnosti Battle Hunger také s 50% účinností působí na spojence v okruhu 600 jednotek od původního cíle."
+    },
+    "executioners-whetstone": {
+      "description": "Každý creep, kterého Axe zabije pomocí schopnosti Culling Blade, přidá 25 bodů neredukovaného poškození příští schopnosti Culling Blade použité poblíž kapitána nebo bosse. Bonusové poškození je uděleno všem nepřátelům, které schopnost zasáhne."
+    },
+    "raging-rotor": {
+      "description": "Schopnost Counter Helix může být aktivována spotřebováním 60 bodů many. Když je takto aktivována 5× v rámci 2 sekund, Axe se rozlítí – vzlétne a následující 3 sekundy začne schopnost Counter Helix používat automaticky každých 0.25 sekundy."
+    },
+    "bloated-bilesac": {
+      "description": "Kosmické hrůzy po smrti explodují, čímž všem nepřátelům v oblasti rovné rozsahu dopadu schopnosti Cosmic Horror udělí 100% z poškození dopadem a aplikují na ně 100% sečtení šílenství. Nepřátelé zasažení explozí jsou také na 0.2 sekundy zpomaleni o 100%. Na exploze menších kosmických hrůz se v porovnání s běžnými hrůzami vztahují 50% hodnoty poškození, sečtení šílenství a trvání zpomalení."
+    },
+    "curse-whistle": {
+      "description": "Spojenci zasažení řevem schopnosti Shriek of Shuggoth jsou vyléčeni hodnotou poškození a na 3 sekundy získají 40% bonus k fyzickému a magickému lifestealu. Na Bex se bonus vztahuje po celou dobu vyvolávání schopnosti."
+    },
+    "engorgers-orb": {
+      "description": "Schopnost Howling Mass může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Zatímco je schopnost aktivní, každý nepřítel, kterého Bex zabije v okruhu 600 jednotek, jí po zbytek trvání schopnosti poskytne bonus k rozsahům schopností ve výši 1 jednotek a také prodlouží trvání schopnosti Howling Mass (kapitáni o 1 sekundy a ostatní nepřátelé o 0.1 sekundy). Bonus k trvání je zastropován na 200% základního trvání."
+    },
+    "fertile-wraps": {
+      "description": "Nepřátelé, kteří zemřou pod vlivem schopnosti Eldritch Grasp, mají 65% šanci, že vytvoří kosmickou hrůzu. Vyžaduje, aby byla naučena schopnost Cosmic Horrors."
+    },
+    "arctic-coat": {
+      "description": "Schopnost Freezing Field může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Schopnost je zaměřována na cílový bod v dosahu 800 jednotek. Zatímco je schopnost aktivní, Crystal Maiden stojí na místě a pravým tlačítkem myši je možné posouvat pole schopnosti rychlostí 400 bodů."
+    },
+    "chilling-cane": {
+      "description": "Umožňuje přepnout schopnost Arcane Aura, takže ostatní schopnosti Crystal Maiden budou spotřebovávat o 20% více many, ale zároveň udílet o 20% vyšší poškození."
+    },
+    "frosty-locket": {
+      "description": "Schopnost Crystal Nova má globální dosah a spojenci v jejím rozsahu získají štít schopnosti Glacial Guard s hodnotou dle seslání, která je dále navýšena o 65% z poškození schopnosti Crystal Nova."
+    },
+    "miniature-igloo": {
+      "description": "Schopnost Frostbite trvá o 1 sekundu déle a může zacílit spojence. Když se tak stane, vyléčí mu 100% ze svého poškození a zajistí, že nepřátelé, kteří na něj zaútočí, jsou zmrazeni běžnými efekty schopnosti Frostbite na 50% z jejího trvání."
+    },
+    "damathryx-belt": {
+      "description": "Jednotky, na které působí schopnost Surge, jsou za každých 10 uražených jednotek vzdálenosti vyléčeny 1 body zdraví."
+    },
+    "ishkafels-kaleidoscope": {
+      "description": "Schopnost Ion Shell je možné zacílit na zem (ale ne na nepřátele), kde vytvoří kupoli, která o 20% zpomaluje nepřátele uvnitř. Na zemi však kupole vydrží jen 50% z běžného trvání."
+    },
+    "pocket-mirror": {
+      "description": "Schopnost Wall of Replica může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Kdykoli Dark Seer použije libovolnou schopnost, je vytvořena jeho replika od schopnosti Wall of Replica, která na bojišti vydrží 12 sekund a dostává 2× poškození co běžné repliky."
+    },
+    "quantum-knuckles": {
+      "description": "Každý nepřítel nasátý schopností Vacuum poskytne Dark Seerovi na 15 sekund 4 body k inteligenci. Zatímco je tento bonus aktivní, Dark Seerovy útoky se štěpí s 40% poškozením v oblasti o rozloze 125% rozsahu schopnosti Vacuum."
+    },
+    "gleaming-hammer": {
+      "description": "Schopnost Solar Guardian může být naučena na 1. úrovni. Kladivo schopnosti Celestial Hammer zůstane zaseknuté v zemi 10 sekund, nebo dokud ho Dawnbreaker nepřivolá pomocí schopnosti Converge. Zatímco je kladivo zaseknuté v zemi, vyzařuje auru schopnosti Solar Guardian s 50% rozsahem, jejíž pulzy udílí 40% poškození a poskytují 40% léčení. Schopnost Starbreaker lze použít, i když je kladivo zaseknuté v zemi."
+    },
+    "pulsar-explosion": {
+      "description": "Schopnost Solar Guardian může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Jakmile Dawnbreaker dopadne do cílové oblasti schopnosti Solar Guardian, do všech směrů jsou vyslána 8 kladiva schopnosti Celestial Hammer. Každé takové kladivo zůstane 1 sekundu zaseknuté v zemi, načež se vrátí k Dawnbreaker a zanechá za sebou ohnivou stopu. Dopad také zdvojnásobí maximální počet sečtení schopnosti Break of Dawn a všechna tato sečtení na 8 sekund poskytne."
+    },
+    "solar-battery": {
+      "description": "Schopnost Luminosity má aktivní komponent (s cooldownem 15 sekund a spotřebou many ve výši 25 bodů), který zajistí, že Dawnbreaker na 5 sekund získá 100 bodů k rychlosti útoku a každý její útok bude nabitý."
+    },
+    "sunward-armor": {
+      "description": "Když je na Dawnbreaker zaútočeno nebo utrží více než 100 bodů poškození od schopností, má 17% šanci na to provést odvetné zatočení schopnosti Starbreaker. Nabité útoky schopnosti Luminosity se také mění v údery schopnosti Starbreaker."
+    },
+    "dezun-charm": {
+      "description": "Když schopnost Shadow Wave vyléčí spojence, také mu na 6 sekund poskytne štít proti fyzickému poškození rovný 10× sečtení schopnosti Weave."
+    },
+    "gravediggers-cloak": {
+      "description": "Zatímco na jednotku působí schopnost Shallow Grave, zabitím nepřítele si vyléčí 1% ze svého maximálního zdraví."
+    },
+    "hexbloom-orchid": {
+      "description": "Útoky na nepřítele ovlivněného schopností Poison Touch mají 25% šanci, že udělí dodatečných 100 bodů fyzického poškození, opětovně aplikují sečtení schopnosti Weave a také schopnost Poison Touch rozšíří na všechny nepřátele v okruhu 450 jednotek."
+    },
+    "nothl-sigil": {
+      "description": "Schopnost Nothl Projection může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Dazzlova duše získá během schopnosti 50 bodů k rychlosti útoku a léčí tělu 20% z uděleného poškození."
+    },
+    "aviators-radio": {
+      "description": "Schopnost Call Down může být naučena na 1. úrovni. Když raketa schopnosti Homing Missile zasáhne svůj cíl, na pozici tohoto cíle je přivolán jeden raketový útok schopnosti Call Down s 75% poškozením a trváním zpomalení."
+    },
+    "napalm-array": {
+      "description": "Každá střela prvních několika (1) útoků schopnosti Flak Cannon za sebou na 4 sekundy zanechá ohnivou stopu, která nepřátelům každých 0.5 sekundy udělí 40% z Gyrocopterova poškození útoku."
+    },
+    "rocket-rig": {
+      "description": "Trvání schopnosti Rocket Barrage je o 1.5 sekundy delší. Schopnost je také možné s dosahem 815 jednotek zacílit na spojence nebo na zem. Je-li zacílen spojenec, salvy vypálí on. Je-li zacílena zem, salvy vypálí nezničitelná střílna."
+    },
+    "wingmans-badge": {
+      "description": "Schopnost Call Down může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Každý raketový útok schopnosti přivolá 2 letce, který přeletí přes bojiště a zasáhne všechny nepřátele v rozsahu schopností Rocket Barrage."
+    },
+    "bandits-net": {
+      "description": "Síť schopnosti Bushwhack nechá na místě dopadu na 9 sekund vyrůst strom. Také zajišťuje, že každý strom, který zasadíš, kolem sebe každé 3 sekundy vyvolá schopnost Bushwhack."
+    },
+    "conifer-caltrops": {
+      "description": "Schopnost Scurry po aktivaci a také vždy po uražení 400 jednotek vzdálenosti zasadí strom. Každý takový strom okamžitě vystřelí na nepřítele v okruhu 500 jednotek žalud schopnosti Acorn Shot, jehož počet přeskoků činí 25% z běžného počtu."
+    },
+    "seed-repeater": {
+      "description": "Tvé útoky mají 24% šanci vystřelit na cíl žalud schopnosti Acorn Shot."
+    },
+    "squirrel-scope": {
+      "description": "Schopnost Sharpshooter může být naučena na 1. úrovni, její maximální úroveň je navýšena o jednu a spotřebovává o 50% méně many. Zabití kapitána pomocí této schopnosti obnoví její cooldown a permanentně poskytne 2% bonus k síle schopností. Maximálně lze za scénu získat bonus od 5 kapitánů."
+    },
+    "buluphonts-aureal-halo": {
+      "description": "Schopnost Deafening Blast je vyslána do všech směrů a namísto odzbrojení nepřátele na 150% svého trvání zmate. Zmatení nepřátelé získají útoky na dálku, 100 bodů k rychlosti útoku a 25% k poškození a začnou útočit na své nejbližší spojence (případně sami na sebe)."
+    },
+    "gasters-focusing-lens": {
+      "description": "Schopnost Alacrity má o 3 sekund delší trvání a mění útoky na ohnivé koule. Ty po zasažení cíle pokračují v letu ještě dalších 700 jednotek a všem nepřátelům, kterými projdou, udílí 100% z poškození původního útoku a na 3 sekundy na ně aplikují průběžné poškození hořením schopnosti Sun Strike s 20% silou."
+    },
+    "sadrons-fourfold-splinter": {
+      "description": "Z cíle schopnosti Cold Snap vylétnou rampouchy, které mohou projít nepřáteli, čímž jim udělí 125% z poškození zmrazení a aplikují na ně 65% poškození a zpomalení schopnosti Ice Wall. Pokud cíl zemře, přeskočí schopnost Cold Snap na nejbližšího nepřítele v okruhu 625 jednotek."
+    },
+    "sol-apex-mirror": {
+      "description": "Schopnost Sun Strike má 2 nabití, rozsah 200 jednotek a prodlevu dopadu 0.5 sekundy. Použitím schopnosti je seslán dodatečný paprsek na pozici Invokera a jakmile paprsky dopadnou, všechny jednotky zasažené jedním z nich jsou teleportovány na pozici druhého. Všichni nepřátelé také utrží 75% poškození schopnosti Chaos Meteor a na 3 sekundy je na ně aplikováno průběžné poškození hořením schopnosti Chaos Meteor s 75% silou."
+    },
+    "taraks-triune-orb": {
+      "description": "Schopnost Chaos Meteor stáhne z vesmíru 2 dodatečné meteory, které dopadnou vedle toho prvního."
+    },
+    "celestial-saddle": {
+      "description": "Nepřátelé zasažení schopností Illuminate jsou také na 4 sekundy ovlivněni schopností Solar Bind. Spojenci zasažení schopností Illuminate na 4 sekundy získají 20% k rychlosti pohybu."
+    },
+    "prayer-beads": {
+      "description": "Schopnost Chakra Magic může ovlivnit až 1 další hrdiny."
+    },
+    "sanctified-shroud": {
+      "description": "Schopnost Blinding Light poskytuje spojencům ve svém rozsahu štít proti veškerému poškození o hodnotě rovné 75% z poškození schopnosti. Trvání štítu odpovídá 150% z trvání debuffu schopnosti."
+    },
+    "wizards-staff": {
+      "description": "Schopnost Spirit Form může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Zatímco má Keeper of the Light světelnou podobu, disponuje bezhmotným pohybem a nepřátelům v okruhu 250 jednotek kolem sebe každou sekundu udílí magické poškození rovné 10 bodům dále navýšeným o 15% ze své inteligence. Seslání schopnosti na 6 sekund navýší poškození a rozsah o 50%. Tento efekt se sčítá odděleně."
+    },
+    "adepts-talon": {
+      "description": "Schopnost Shodo Sai může vykrýt poškození libovolného typu. Útoky odstraňující označení také mají 50% lifesteal."
+    },
+    "kraws-old-faithful": {
+      "description": "Schopnost Raptor Dance může být naučena na 1. úrovni. Na útoky schopnosti Grappling Claw se vztahuje 100% lifesteal. Kez také na startovní pozici, po každých 250 jednotkách uražených přitahováním a po dosažení cíle zanechá své obrazy, které po 1.0 sekundě provedou jedno seknutí schopnosti Raptor Dance s 25% rozsahem a 100% poškozením."
+    },
+    "resonant-uchigatana": {
+      "description": "Šířka výpadu schopnosti Echo Slash je navýšena o 10 jednotek a každý výpad je po polovině prodlevy ozvěny následován ozvěnou směřující na opačnou stranu."
+    },
+    "shadowhawks-charm": {
+      "description": "Schopnost Raven's Veil může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Rozpínající se vlna kouře schopnosti poskytuje její buffy všem ovlivněným spojencům. Odstraněním debuffu označení je o 4 sekund redukován cooldown Kezovy schopnosti s nejdelším cooldownem a její zrcadlené schopnosti a Kez na 4 sekund získá neviditelnost schopnosti Raven's Veil."
+    },
+    "captains-wheel": {
+      "description": "Schopnost Ghostship může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Jakmile loď narazí, začne v rámci 300 jednotek kolem místa roztříštění po dobu 3 sekund každých 0.25 sekundy náhodně vyvolávat gejzíry schopnosti Torrent."
+    },
+    "claddish-cutlass": {
+      "description": "Schopnost Tidebringer má 2 nabití. Každý nepřítel, kterého zasáhne její rozštípnutí, poskytne Kunkkovi na 5 sekund 4% bonus k rychlosti pohybu a poškození. Může se až 10× sečíst."
+    },
+    "sea-legs": {
+      "description": "Zatímco na Kunkku působí schopnost X Marks the Spot, za každých 300 uražených jednotek vzdálenosti je vyvolán gejzír schopnosti Torrent s 75% poškozením."
+    },
+    "tiny-boat": {
+      "description": "Schopnost Ghostship může být naučena na 1. úrovni. S použitím schopnosti Torrent je jejím směrem vyslána malá loď schopnosti Ghostship, která dorazí s výbuchem gejzíru. Loď má v porovnání s běžnou 20% rozměry, udílí 20% z běžného poškození a spojeneckým hrdinům dává loknout rumu schopnosti Admiral's Rum s 20% silou a trváním."
+    },
+    "bottomless-gullet": {
+      "description": "Když schopnost Catchy Lick zabije svůj primární cíl, Largo permanentně získá 0.7 bodů k síle (4× od kapitánů) a na 10 sekund také štít proti veškerému poškození s hodnotou rovnou 5× jeho síly."
+    },
+    "frogling-flippers": {
+      "description": "Schopnost Frogstomp udílí o 1% vyšší poškození za každých 2 bodů Largovy síly."
+    },
+    "stomping-metronome": {
+      "description": "Schopnost Amphibian Rhapsody může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Kdykoli Largo během schopnosti zahraje píseň do rytmu, k náhodnému nepříteli v dosahu do 400 jednotek je hozen žabí učedník schopnosti Frogstomp, který provede jeden úder s 30% poškozením."
+    },
+    "swan-song-score": {
+      "description": "Nepřátelé, kteří zemřou se zbývajícím poškozením schopnosti Croak of Genius, vybuchnou, čímž 50% z tohoto zbývajícího poškození udělí nepřátelům v okruhu 350 jednotek."
+    },
+    "bronze-legion-emblem": {
+      "description": "Zatímco se v oblasti schopnosti Overwhelming Odds nachází nepřátelé, každé 3.0 sekundy náhodného z nich zasáhne schopnost Overwhelming Odds s 25% rozsahem, která poskytne 25% bonus k rychlosti útoku a hodnotě štítu (od předmětu Aghanim's Shard)."
+    },
+    "commanders-warhorn": {
+      "description": "Schopnost Gladiators, Unite! může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Schopnost po použití vyvolá 3 nezranitelné vojáky Kamenných Vrchů, kteří po dobu trvání schopnosti bojují v aréně. Základní poškození útoku každého vojáka je 20 bodů navýšených o 3× maximálního permanentního bonusu za použití pro Legion Commander a také o veškerý permanentní bonus, který už stihla nasbírat. Zabití provedená vojáky poskytují standardní efekty a bonusy schopnosti pro všechny spojence v aréně."
+    },
+    "pyrebrand": {
+      "description": "Schopnost Press the Attack poskytuje 1% k regeneraci dle maximálního zdraví a spaluje nepřátele v okruhu 600 jednotek průběžným magickým poškozením, které je rovno 100% z celkové regenerace zdraví jednotky, na niž schopnost působí."
+    },
+    "stonehall-gauntlet": {
+      "description": "Tvé útoky mají 25% šanci spustit schopnost Moment of Courage bez resetování jejího počitadla. Útoky spojeneckých hrdinů mají poloviční šanci spustit své vlastní protiútoky schopnosti Moment of Courage."
+    },
+    "brightest-core": {
+      "description": "Jakmile dopadne sloup ohně schopnosti Light Strike Array, směrem ke 7 nejbližším nepřátelům v dosahu Linina útoku jsou vyslány ohnivé koule, z nichž každá má stejnou rychlost jako její útočné projektily a udělí poškození všem nepřátelům, kterými proletí."
+    },
+    "dragon-wings": {
+      "description": "Schopnost Dragon Slave má o 100 jednotek větší dosah a za každých 250 uražených jednotek vzdálenosti vyvolá sloup ohně schopnosti Light Strike Array s 50% rozsahem a poškozením. Schopnost lze také seslat alternativně, takže Lina splyne s ohnivou vlnou a sveze se v ní až do cílové lokace. Zatímco se Lina veze, je nezranitelná a mimo mapu."
+    },
+    "smoldering-soul": {
+      "description": "Lininy útoky aplikují schopnost Slow Burn, přičemž procento poškození je určeno podle počtu sečtení schopnosti Fiery Soul (3% za každé sečtení)."
+    },
+    "splintered-bolt": {
+      "description": "Schopnost Laguna Blade může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Schopnost udílí o 200 vyšší poškození a kromě primárního blesku jsou také s 0.4sekundovými prodlevami vyslány 2 dodatečné blesky zacílené na nepřátele s nejvyšším zdravím v pomyslném kuželu před Linou. Pokud nejsou poblíž žádné vhodné cíle, mohou dodatečné blesky zasáhnout stejný cíl."
+    },
+    "porters-gauntlets": {
+      "description": "Marci schopností Dispose popadne všechny jednotky v okruhu 250 jednotek kolem vybrané a maximálně 4 sekundy je začne držet nad hlavou. Zatímco Marci někoho drží, schopnost Dispose je nahrazena schopností Throw, která odhodí všechny držené jednotky do vzdálenosti odhození schopnosti Dispose navýšené o 600 jednotek, kde udělí poškození schopnosti Dispose navýšené o 20 bodů za každého odhozeného nepřítele a také zpomalí nepřátele poblíž."
+    },
+    "royal-escort-sash": {
+      "description": "Mění schopnost Bodyguard na auru nevyžadující cíl, která působí na všechny spojence v okruhu 400 jednotek kolem Marci. Hodnota štítu je 175% ze základní hodnoty a štít je sdílen mezi všemi spojenci v rozsahu aury. Spojenci mohou štít obnovovat udílením poškození kapitánům."
+    },
+    "springstep-boots": {
+      "description": "Schopnost Unleash může být naučena na 1. úrovni. Pokud Marci disponuje schopností Unleash, po dopadu schopnosti Rebound provede sérii úderů schopnosti Unleash s 50% účinností. Pokud už má schopnost Unleash aktivní, je namísto toho o 3 sekundy prodlouženo její trvání."
+    },
+    "tempest-wraps": {
+      "description": "Schopnost Unleash může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Kdykoli Marci dokončí sérii úderů, získá na 2.5 sekund bonus k rychlosti pohybu ve výši 500 bodů, který ignoruje omezení maximální rychlosti pohybu. Každá nárazová vlna, která zasáhne nepřítele, také o 2 sekundy redukuje zbývající cooldowny všechny Marciiných schopností s výjimkou ultimátní."
+    },
+    "boomstick": {
+      "description": "Poté, co let kopí schopnosti Spear of Mars dosáhne konce, kopí exploduje, čímž udělí 150% ze svého poškození a odhodí nepřátele v rozsahu 600 jednotek. Nepřátelé jsou odhozeni o 200 jednotek a propíchnutí nepřátelé jsou odhozeni náhodnými směry. Kapitáni, které kopí propíchne po dosažení maximálního počtu propíchnutých kapitánů, explodují každý zvlášť. Jeden nepřítel však může být za jedno kopí zasažen pouze jednou explozí."
+    },
+    "colosseum": {
+      "description": "Schopnost Arena of Blood vytváří 2 soustředné zdi, z nich každá má své válečníky. Bonusy pro spojence se sčítají podle toho, uvnitř kolika zdí stojí."
+    },
+    "legion-standard": {
+      "description": "Zatímco je aktivní schopnost Bulwark, Mars je doprovázen 4 nezranitelnými válečníky. Vždy když je schopnost aktivována, válečníci změní svoji formaci (formace jdou v pořadí „podél Marse“, „čtverec kolem Marse“ a „V za Marsem“). Formace je také změněna, když Mars při aktivní schopnosti Bulwark použije schopnost Spear of Mars nebo God's Rebuke. Každý válečník jednou za sekundu zaútočí na nepřátele před sebou s poškozením Marsova útoku navýšeným o 75 bodů, nepřátele odhodí o 325 jednotek a také je na 1.0 sekundu zpomalí o 30%. Každý nepřítel může být za jeden útok zasažen jenom jedním z válečníků. Útoky válečníků nemohou být kritické, rozštípnout se, aplikovat lifesteal ani spustit modifikátory útoku."
+    },
+    "total-rebuke": {
+      "description": "Mars blinkne do cílové lokace schopnosti God's Rebuke a schopnost tam provede jak před sebou, tak za sebou."
+    },
+    "moonlit-fletching": {
+      "description": "Zabití kapitána nebo bosse pomocí schopnosti Sacred Arrow permanentně navýší poškození této schopnosti o 4%."
+    },
+    "moonstrider-saddle": {
+      "description": "Mirana je během skoku schopnosti Leap imunní vůči debuffům a poškození. Když dopadne, spojenci v okruhu 300 jednotek také získají bonusy schopnosti Leap, které jsou dále rozšířeny o 20% bonus k odolnosti vůči magii a neviditelnost schopnosti Moonlight Shadow. Neviditelnost má prodlevu zmizení dlouhou 1.0 sekundy a společně s bonusem k odolnosti vůči magii platí také na Miranu."
+    },
+    "starcallers-sight": {
+      "description": "Mění schopnost Starstorm na vyvolávanou s cílovou oblastí vzdálenou až 800 jednotek. Zatímco Mirana schopnost vyvolává (maximálně 4 sekund), každých 0.25 sekundy zasáhne náhodného nepřítele v oblasti jeden meteorit. Každý další sekundární cíl schopnosti Starstorm navyšuje počet meteoritů o jeden."
+    },
+    "sunburst-quiver": {
+      "description": "Schopnost Solar Flare může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Použitím schopnosti získá Mirana a její spojenci po dobu trvání 50% bonusové magické poškození a bonus k účinnosti předmětů od schopnosti Celestial Quiver."
+    },
+    "deadeye-flintlocks": {
+      "description": "Když se spustí schopnost Gunslinger, ze zasažených nepřátel vylétnou záhrobní kulky schopnosti Dead Shot s 50% poškozením. Cooldown činí 2 sekund."
+    },
+    "restless-round": {
+      "description": "Když schopnost Dead Shot zasáhne nepřítele, na místě, kde k zásahu došlo, je přivolán přízrak schopnosti The Calling, který zde začne 5 sekund kroužit. Přízrak zmizí po obkroužení jednoho celého kruhu, nebo po 2 útocích, které udílí poškození schopnosti The Calling a aplikují její umlčení. Na každého nepřítele může přízrak zaútočit jenom jednou. Zásah kapitána přivolá 3 přízraky. Vyžaduje, aby byla naučena schopnost The Calling."
+    },
+    "revenant-charm": {
+      "description": "Schopnost The Calling nevytváří kruh. Namísto toho jsou přízraky samostatné, nezranitelné a pronásledují okolní nepřátele rychlostí rovnou rozsahu schopnosti. Útoky každého přízraku udílí poškození schopnosti The Calling a aplikují její umlčení a zpomalení. Přízraky na bojišti vydrží stejně dlouho jako běžný kruh a útočí každých 1.75 sekundy."
+    },
+    "veilwalkers-shroud": {
+      "description": "Schopnost Pierce the Veil může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Zatímco je schopnost aktivní, Muerta má neomezený pohyb s 20% rychlostí. Každý zabitý nepřítel prodlouží trvání schopnosti o 0.10000 sekundy (kapitáni a bossové o 2 sekundy). Bonus k trvání je zastropován na 200% základního trvání."
+    },
+    "false-prophets-manuscripts": {
+      "description": "Schopnost False Promise může být naučena na 1. úrovni. Jakmile schopnost skončí na hrdinovi nebo spojenecký hrdina zemře a je oživen, získá po zbytek scény sčitatelný bonus 15% k rychlosti pohybu a 15% navýšení poškození. Oracle získá 1.5× bonusy."
+    },
+    "fatespinners-threads": {
+      "description": "Poškození snížené vlivem schopnosti Fate's Edict je také v 300% výši odráženo jako magické poškození na všechny nepřátele v rozsahu 900 jednotek kolem. Poškození schopnosti Purifying Flames je odráženo po běžných redukcích namísto v plné výši."
+    },
+    "flameweavers-spark": {
+      "description": "Kdykoli Oracle použije libovolnou ze svých schopností, je také použita schopnost Purifying Flames s 90% účinností."
+    },
+    "wheel-of-fortune": {
+      "description": "Schopnost Fortune's End má 35% šanci udělit všem zasaženým nepřátelům 400% kritické poškození."
+    },
+    "autocannon": {
+      "description": "Schopnost Mortimer Kisses může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Zatímco je schopnost aktivní, Snapfire každých 0.75 sekundy zasáhne nejbližšího nepřítele v okruhu 565 jednotek pomocí schopnosti Scatterblast."
+    },
+    "dragon-shells": {
+      "description": "Schopnost Mortimer Kisses může být naučena na 1. úrovni. Schopnost Scatterblast má 2 nabití. Nepřátelé zasažení schopností jsou odhozeni o 300 jednotek a je na ně aplikováno hoření od schopnosti Mortimer Kisses (trvání je určeno trváním kaluže lávy této schopnosti)."
+    },
+    "spread-shooter": {
+      "description": "Útoky schopnosti Lil' Shredder jsou vypáleny také na 2 další nepřátele."
+    },
+    "sugarsnaps": {
+      "description": "Poškození dopadem schopnosti Firesnap Cookie je navýšeno o 50% ze síly Snapfire a hodnotou tohoto poškození vyléčí zacíleného spojence. Spojenec také po dopadu na 2 sekund získá 40% k rychlosti pohybu."
+    },
+    "drum-magazine": {
+      "description": "Zatímco je aktivní schopnost Take Aim, každý Sniperův útok mu po dobu trvání schopnosti poskytne sčitatelný bonus 50 bodů k rychlosti útoku."
+    },
+    "flak-bombs": {
+      "description": "Nepřátelé, kteří zemřou pod vlivem schopnosti Shrapnel, explodují s rozsahem 325 jednotek, čímž na 1.0 sekundu omráčí další nepřátele a udělí jim 50% z poškození utrženého od schopnosti Shrapnel."
+    },
+    "sawed-off-barrel": {
+      "description": "Schopnost Headshot lze aktivovat, takže Sniper zaútočí na každého nepřítele v pomyslném 750stupňovém kuželu před sebou. Každý takto provedený útok má garantované spuštění schopnosti Headshot s 2.5× poškozením, 13× zpomalením a 65% z tohoto násobiče v podobě odhození. Cooldown činí 6 sekund a spotřeba many je 30 bodů."
+    },
+    "training-scope": {
+      "description": "Schopnost Assassinate může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Schopnost prostřelí cíl, takže 60% ze svého poškození udělí také v pomyslném kuželu za cílem. Každý kapitán zabitý pomocí této schopnosti (maximálně 5 za scénu) také Sniperovi permanentně přidá 3 body k obratnosti, 30 bodů k poškození této schopnosti a sníží trvání zaměření této schopnosti o 5%. Trvání zaměření může být maximálně sníženo o 50%."
+    },
+    "frenzied-whistle": {
+      "description": "Pokud má Spirit Breaker dostatek many, schopnost Charge of Darkness je po dosažení svého cíle automaticky znovu použita na náhodného platného nepřítele vzdáleného nejméně 2000 jednotek (případně na nejvzdálenějšího platného nepřítele, pokud žádný není v dostatečné vzdálenosti). Každé opětovné použití spotřebuje běžnou hodnotu many a nejvýše mohou být přidána 2 použití. Každé použití navíc zvýší Spirit Breakerovu rychlost pohybu o 25 bodů, přičemž tento bonus zmizí s koncem přebíhání."
+    },
+    "heavy-dice": {
+      "description": "Schopnost Greater Bash léčí Spirit Breakera 65% z uděleného poškození. Schopnost má také šanci rovnou 75% ze své šance na bash, že se zopakuje na jednom stejném nepříteli. Takto se může řetězit donekonečna."
+    },
+    "imperators-regalia": {
+      "description": "Za každých 480 jednotek uražených pod vlivem schopnosti Bulldoze za sebou Spirit Breaker zanechá temného klona. Jakmile se k němu poté na 190 jednotek přiblíží první nepřítel, klon na něj a na všechny nepřátele v okruhu 500 jednotek použije schopnost Greater Bash s 65% účinností a poté zmizí. Klon na bojišti vydrží čekat maximálně 40 sekund."
+    },
+    "planeshifting-gauntlets": {
+      "description": "Schopnost Nether Strike může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Spirit Breaker získá po použití schopnosti na 6 sekund éterickou podobu. Navzdory éterické podobě však může útočit, získává 95 bodů k rychlosti útoku, 95 bodů k rychlosti pohybu a 35% bonus k šanci na spuštění náhodných efektů."
+    },
+    "bombastic-ordnance": {
+      "description": "Schopnost Proximity Mines může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Když se Techies přiblíží na 50 jednotek k položené mině, tato mina okamžitě vybuchne a odhodí Techies o 450 jednotek směrem kupředu. Rozsah výbuchu je oproti normálu 100% a nepřátelé uvnitř něj jsou odhozeni o 350 jednotek směrem od dané miny."
+    },
+    "cluster-charge": {
+      "description": "Když vybuchne bomba schopnosti Sticky Bomb, jsou vypuštěny 2 další bomby, z nichž každá udělí o 50% nižší poškození."
+    },
+    "medic-spring": {
+      "description": "Navyšuje dosah schopnosti Blast Off! o 400 jednotek. Během přípravy schopnosti je také možné pravým tlačítkem myši přibrat spojenecké hrdiny v okruhu 300 jednotek, a tím je vzít jako pasažéry. Případně tito hrdinové mohou nastoupit sami kliknutím pravým tlačítkem myši na Techies. Pomocí podschopnosti Launch je možné přípravu okamžitě utnout. Jakmile poté Techies dopadnou, všichni pasažéři a spojenci zasažení explozí jsou vyléčeni 50% z poškození."
+    },
+    "spare-coil": {
+      "description": "Rozsah impulzu schopnosti Reactive Tazer je navýšen o 200 jednotek a impulz se opakuje každých 1.0 sekundy. Schopnost je také možné zacílit na zem, kde vytvoří cívku, která vysílá impulzy schopnosti Reactive Tazer po dvojnásobně delší dobu a s vypršením exploduje."
+    },
+    "barbed-plate": {
+      "description": "Schopnost Chakram může být naučena na 1. úrovni. Za každých 10 sečtení schopnosti Reactive Armor aktivních v jednu chvíli je vytvořen miniaturní pilový kotouč, který obíhá kolem Timbersawa a nepřátelům udílí neredukované poškození rovné 50% poškození zásahem schopnosti Chakram. Každý miniaturní kotouč může stejného nepřítele zasáhnout nejvýše jedenkrát za 0.5 sekundy."
+    },
+    "lifeline-chain": {
+      "description": "Použitím schopnosti Timber Chain získá Timbersaw na 13 sekund štít rovný 125% z jejího poškození. Schopnost může zacílit spojenecké hrdiny, kterým také poskytne štít."
+    },
+    "warped-saw": {
+      "description": "Schopnost Chakram může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Jakmile se Timbersaw schopnost naučí, získá také schopnost Twisted Chakram, která vystřelí vedlejší pilový kotouč nezávislý na hlavním. Vedlejší kotouč opíše trajektorii osmičky, udělí poškození a zpomalí všechny nepřátele, které zasáhne, a zase se vrátí k Timbersawovi."
+    },
+    "whirlwind-rig": {
+      "description": "Schopnost Timber Chain spustí schopnost Whirling Death s 65% silou, a to jak ve chvíli, kdy se řetěz přichytí, tak ve chvíli, kdy se Timbersaw přitáhne."
+    },
+    "berserkers-kit": {
+      "description": "Schopnost Whirling Axes provede na každého zasaženého nepřítele okamžitý útok s 50% poškozením a vždy aplikuje efekty schopnosti Berserker's Rage s 50% poškozením a trváním."
+    },
+    "hypnotic-salts": {
+      "description": "Schopnost Battle Trance může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Když během schopnosti Troll Warlord zabije nepřítele, její trvání je prodlouženo o 0.1 sekundy (o 2 sekundy za kapitána nebo bosse). Bonus k trvání je zastropován na 200% základního trvání."
+    },
+    "rage-band": {
+      "description": "Když Troll změní cíl, schopnost Fervor si zachová 50% ze svých sečtení. Když cíl schopnosti Fervor zemře, Troll provede jeden útok na dálku za každé sečtení této schopnosti, každý vyslaný na jiného náhodného nepřítele v dosahu útoku. Každý tento útok udělí 50% poškození."
+    },
+    "trick-hatchets": {
+      "description": "Po přehození na útoky na dálku Trollův první útok také až na 2 různé náhodné nepřátele v okruhu 875 jednotek vrhne po jedné sekeře schopnosti Whirling Axes (na dálku). Po přehození na útoky na blízko Trollův první útok také vypustí jednu sekeru schopnosti Whirling Axes (na blízko). Cooldown tohoto efektu činí 2.25 sekundy."
+    },
+    "bear-scouts-sash": {
+      "description": "Schopnost Fury Swipes má aktivní komponent (s cooldownem 20 sekund a spotřebou many ve výši 50 bodů), který na 10 sekund vyvolá 3 nezranitelná medvíďata. Medvíďata útočí na okolní nepřátele a aplikují na ně sečtení schopnosti Fury Swipes s 35% bonusem k poškození."
+    },
+    "dirty-claws": {
+      "description": "Schopnost Earthshock aplikuje na každého zasaženého nepřítele 2 sečtení schopnosti Fury Swipes a následně jim udělí bonusové magické poškození odvíjející se od počtu sečtení schopnosti Fury Swipes. Na samotnou schopnost Earthshock se také vztahuje 50% lifesteal kouzly."
+    },
+    "rampage-paws": {
+      "description": "Schopnost Enrage může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Když je schopnost aktivována, Ursa na své pozici vyvolá schopnost Earthshock. Tento efekt se opakuje každé 1.0 sekundy, zatímco je schopnost Enrage aktivní. Schopnost Earthshock má hodnoty poškození, zpomalení a rozsahu podle své momentální úrovně a nespotřebovává manu."
+    },
+    "sharp-shredders": {
+      "description": "Zatímco je aktivní schopnost Overpower, zabití nepřítele obnoví její trvání a poskytne Ursovi 1 další útoky této schopnosti."
+    },
+    "miasma-fang": {
+      "description": "Maximálně jednou za 5 sekund, když zemře nepřítel ovlivněný schopností Venomous Gale, se z jeho pozice rozšíří 500 jednotek široký prstenec schopnosti Poison Nova. Nepřátelé, kterých se prstenec dotkne, začnou každou sekundu po dobu 7 sekund dostávat magické poškození rovné poškození za tik schopnosti Venomous Gale a přijdou o 15% z odolnosti vůči magii."
+    },
+    "nesting-urn": {
+      "description": "Vytvořením morové wardy schopnosti Plague Ward se všechny wardy v rozsahu 200 jednotek spojí do jedné větší wardy s obnoveným trváním, 85% z jejich zkombinovaného maximálního zdraví a 85% z jejich zkombinovaného poškození."
+    },
+    "serpent-locket": {
+      "description": "Útoky spojenců, ke kterým je přichycen zplozenec schopnosti Snakekiss, okamžitě udílí 40% ze zbývajícího poškození schopnosti Poison Sting na cíli a spotřebovávají příslušný debuff. Pokud na cíl schopnost Poison Sting nepůsobí, útok ji aplikuje. Zplozenec se také může obětovat, čímž na „svého“ spojence aplikuje silné odstranění a odstraní 1 příštích debuffů aplikovaných nepřáteli."
+    },
+    "spiteblood-gland": {
+      "description": "Schopnost Noxious Plague může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Když Venomancer přijde v rámci 2.0 sekundy o více než 30% ze svého maximálního zdraví, použije na útočníka schopnost Noxious Plague, která udělí 50% ze svého počátečního a průběžného poškození. Může se spustit nejvýše jednou za 6 sekund. Venomancer dostává o 20% nižší poškození od nepřátel, na které působí schopnost Noxious Plague."
+    },
+    "aether-echoes": {
+      "description": "Schopnost Astral Step může být naučena na 1. úrovni. Kdykoli se Void Spirit teleportuje (včetně schopností Astral Step a Dissimilate), na startovní a cílové pozici teleportace zanechá Aether Remnanta natočeného směrem ke druhému Remnantovi. Tito Remnanti vydrží 4 sekund a vztahují se na ně 70% hodnoty poškození a trvání přitažení. Vyžaduje, aby byla naučena schopnost Aether Remnant."
+    },
+    "dimensional-blade": {
+      "description": "Schopnost Astral Step může být naučena na 1. úrovni a její maximální úroveň je navýšena o jednu. Po použití schopnosti se několik (3) Void Spiritových útoků rozštípne do vzdálenosti 700 jednotek před něj. Všichni nepřátelé v dosahu rozštípnutí jsou zasaženi útokem schopnosti Astral Step a zůstane v nich stopa prázdnoty."
+    },
+    "reverberating-gloves": {
+      "description": "Zatímco je aktivní štít schopnosti Resonant Pulse, Void Spirit získává bonus k rychlosti útoku rovný 50% z plné hodnoty štítu, a to i poté, co štít absorbuje nějaké poškození."
+    },
+    "rift-aid-kit": {
+      "description": "Navyšuje trvání zmizení schopnosti Dissimilate na 1.5 sekundy. Void Spirit také může do portálu přizvat spojence v okruhu 350 jednotek a schopnost otevře jeden portál vedle každého spojeneckého hrdiny, který poblíž není. Hrdinové, které s sebou Void Spirit vezme, vystoupí ze stejného portálu jako on a je jim vyléčeno 65% z poškození schopnosti."
+    },
+    "behemoths-sinew": {
+      "description": "Každý kapitán, boss nebo prastarý nepřítel zabitý pomocí schopnosti Powershot permanentně navýší její poškození o 8 bodů, a to i když zemře v rámci 3 sekund od chvíle, kdy ho schopnost zasáhla."
+    },
+    "bladed-fletchettes": {
+      "description": "Mění schopnost Windrun na globální auru působící na všechny spojenecké hrdiny. Kdykoli se Windranger nebo spojenec pomocí této schopnosti uhne útoku, Windranger na útočníka vystřelí šíp, který mu udělí 70% z poškození útoku a aplikuje modifikátory útoku."
+    },
+    "scattering-prism": {
+      "description": "Schopnost Focus Fire může být seslána na Windranger, čímž se z ní stane schopnost Whirlwind, během které Windranger útočí na náhodné nepřátele v dosahu svého útoku navýšeném o 150 jednotek. Schopnost vystřelí fixní počet útoků za sekundu, jednoho stejného nepřítele může zasáhnout každé 4 útoky a upřednostňuje hrdiny. V porovnání se schopností Focus Fire má schopnost Whirlwind 75% trvání."
+    },
+    "sunbreeze-twine": {
+      "description": "Windranger získá za každý cíl spoutaný schopností Shackleshot (včetně primárního) 20% navýšení poškození. Tento bonus trvá 8 sekund a creepové a stromy poskytují 10% z hodnoty."
+    }
+  }
+}

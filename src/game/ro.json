@@ -1,0 +1,21 @@
+{
+  "mode": "Bâlciul Nebuniei",
+  "achievement": "",
+  "heroes": {
+    "Bex & Bogg": "Bex și Bogg"
+  },
+  "items": {
+    "gatling-core": {
+      "description": "Posesorul obține o suprapunere de 20 viteză de atac de fiecare dată când atacă, până la un maxim de 10. Dacă se mișcă, acesta pierde toate suprapunerile."
+    },
+    "old-pebble": {
+      "description": "După ce este obținut și după fiecare rundă de lupte îndeplinită, posesorul crește cu 7% mai mare, obținând 1 armură, 20 daune de atac de bază 4 viteză de mișcare, dar pierde 5% viteză de atac."
+    },
+    "slyraks-heart": {
+      "description": "Posesorul se transformă într-un dragon cu atac la distanță timp de 15 s după ce ucide 20 inamici. Cât timp este dragon, acesta obține 35 viteză de mișcare, 300 distanță de atac și 150 distanță de invocare pentru abilități. De asemenea, atacurile acestuia cauzează 35% daune colaterale inamicilor aflați la o distanță de cel mult 275 unități."
+    },
+    "claddish-cutlass": {
+      "description": "Tidebringer obține 2 încărcături. Fiecare inamic lovit de Tidebringer acordă 4% daune de atac bonus și viteză de mișcare bonus timp de 5 secunde, iar bonusul se poate suprapune de cel mult 10 ori."
+    }
+  }
+}

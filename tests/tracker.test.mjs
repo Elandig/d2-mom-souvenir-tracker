@@ -1,4 +1,5 @@
 import { after, before, test } from 'node:test'
+import { readdir, readFile } from 'node:fs/promises'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
 import { preview } from 'vite'
@@ -165,7 +166,7 @@ test('recognize the 129-item regression grid', async (t) => {
 test('track a new souvenir as it moves from missing to collected', async (t) => {
   const page = await openTracker(t)
   await uploadGrid(page, [...missing, 'new-item'], true)
-  await page.getByText('1 unrecognized item.', { exact: false }).waitFor()
+  await page.getByText('Unrecognized items: 1.', { exact: false }).waitFor()
   assert.equal(await page.getByLabel('Grid size').inputValue(), '185')
   await saveScan(page, missing)
   await page.getByRole('button', { name: 'Edit Unrecognized item 1' }).click()
@@ -193,8 +194,8 @@ test('describe a souvenir while hovering its icon', async (t) => {
   const text = await tooltip.textContent()
   assert.match(text, /Brightest Core/)
   assert.doesNotMatch(text, /Missing|Collected/)
-  assert.match(text, /Light Strike Array shoots 7 fireballs at nearby enemies\./)
-  assert.match(text, /Lina exclusive/)
+  assert.match(text, /Light Strike Array lands, it shoots out 7 fireballs/)
+  assert.match(text, /Exclusive to Lina/)
   assert.equal(await tooltip.locator('.number').textContent(), '7')
   const box = await tooltip.boundingBox()
   const { width, height } = page.viewportSize()
@@ -208,4 +209,44 @@ test('describe a souvenir while hovering its icon', async (t) => {
   assert.match(await tooltip.textContent(), /Main pool/)
   await page.keyboard.press('Escape')
   await tooltip.waitFor({ state: 'detached' })
+})
+
+test('detect browser language and keep progress when switching languages', async (t) => {
+  const page = await browser.newPage({ locale: 'zh-CN' })
+  t.after(() => page.close())
+  page.setDefaultTimeout(10000)
+  const root = server.resolvedUrls.local[0]
+  await page.goto(root, { waitUntil: 'commit' })
+  await page.waitForURL(root + 'zh-hans/')
+  const search = page.getByRole('searchbox')
+  for (const name of ['斧王', 'Axe']) {
+    await search.fill(name)
+    await page.locator('.hero-row .row').getByText('斧王', { exact: true }).waitFor()
+  }
+  await page.locator('.hero-row .row').getByText('斧王', { exact: true }).click()
+  await page.locator('.choice').first().click()
+  await page.selectOption('.language', 'ru')
+  await page.waitForURL(root + 'ru/')
+  await page.goto(root, { waitUntil: 'commit' })
+  await page.waitForURL(root + 'ru/')
+  await page.locator('progress[value="1"]').waitFor()
+  assert.equal(await page.locator('h1').innerText(), 'Соберите все сувениры')
+  assert.equal(await page.title(), 'Трекер сувениров «Балагана безумия» в Dota 2')
+})
+
+test('supplemental descriptions keep the game values after catalogue updates', async () => {
+  const folder = new URL('../src/descriptions/', import.meta.url)
+  const values = (text) =>
+    Array.from(text.matchAll(/\d+(?:[.,]\d+)?|[%％]/g), ([v]) =>
+      /[%％]/.test(v) ? '%' : Number(v.replace(',', '.')),
+    ).sort()
+  for (const file of await readdir(folder)) {
+    const translations = JSON.parse(await readFile(new URL(file, folder), 'utf8'))
+    const game = JSON.parse(await readFile(new URL('../game/' + file, folder), 'utf8'))
+    for (const { id, description } of catalogue.items) {
+      if (!game.items[id]?.description) {
+        assert.deepEqual(values(translations[id]), values(description), file + ': ' + id)
+      }
+    }
+  }
 })

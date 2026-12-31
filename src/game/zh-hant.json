@@ -1,0 +1,126 @@
+{
+  "mode": "瘋狂遊樂園",
+  "achievement": "收集每件紀念品",
+  "heroes": {
+    "Arc Warden": "天穹守望者",
+    "Axe": "斧王",
+    "Bex & Bogg": "貝克絲與博格",
+    "Crystal Maiden": "冰晶聖女",
+    "Dark Seer": "黑暗賢者",
+    "Dawnbreaker": "破曉晨星",
+    "Dazzle": "戴佐",
+    "Gyrocopter": "自轉旋翼機",
+    "Hoodwink": "森海飛霞",
+    "Invoker": "召喚師",
+    "Keeper of the Light": "光之守衛",
+    "Kez": "卡斯隼",
+    "Kunkka": "昆卡",
+    "Largo": "喇呱",
+    "Legion Commander": "軍團指揮官",
+    "Lina": "莉娜",
+    "Marci": "瑪西",
+    "Mars": "馬爾斯",
+    "Mirana": "蜜拉娜",
+    "Muerta": "煞女亡靈",
+    "Oracle": "神諭使",
+    "Snapfire": "電炎絕手",
+    "Sniper": "狙擊手",
+    "Spirit Breaker": "裂魂人",
+    "Techies": "爆破技工隊",
+    "Timbersaw": "伐木機",
+    "Troll Warlord": "巨魔戰將",
+    "Ursa": "烏爾薩",
+    "Venomancer": "劇毒術士",
+    "Void Spirit": "虛空之靈",
+    "Windranger": "風行者"
+  },
+  "items": {
+    "admirals-cutlass": {
+      "name": "統帥的彎刀"
+    },
+    "aggrons-lucky-tibia": {
+      "name": "亞格隆的幸運脛骨",
+      "description": "在施放技能後，有 25% 機率能夠刷新。"
+    },
+    "aiushthas-pendant": {
+      "name": "愛由莎的墜飾",
+      "description": "擊殺單位時，該單位有 25% 機率會成為可控制的友方單位，擁有 25% 生命加成和 20 移動速度加成。復活單位會存活 10 秒。"
+    },
+    "claszureme-cloak": {
+      "name": "克拉錫利姆斗篷",
+      "description": "在受到傷害時提供 20% 機率獲得相位移動、無敵和 1000 移動速度，持續 1.5 秒，每次效果間隔 5 秒。"
+    },
+    "flightless-tachi": {
+      "name": "虛翼族太刀"
+    },
+    "frostburn-skull": {
+      "name": "霜凍骷髏"
+    },
+    "fundamental-threads": {
+      "name": "根本之線",
+      "description": "自動與 600 單位距離內最近的 1 個友方英雄鏈結，為雙方提供 8% 移動速度加成。當自身恢復生命或魔力時，鏈結的單位也獲得該恢復值的 40%。 當友方單位移開超過 1000 距離時，鏈結就會斷開。"
+    },
+    "gatling-core": {
+      "name": "格林核心",
+      "description": "每次攻擊時獲得一層 20 攻擊速度（最多 10 層）。移動會移除所有層數。"
+    },
+    "gorgons-gem": {
+      "name": "蛇妖寶石",
+      "description": "你的基礎力量有 100% 變成智力。魔力變成全傷害護盾。技能恢復魔力量等同於造成傷害的 15%。"
+    },
+    "gummy-vitamin": {
+      "name": "軟糖維他命",
+      "description": "攻擊敵人時產生 1 個殭屍，造成相當於自身力量 20 + 10% 的傷害，殭屍存活 4 秒。"
+    },
+    "nightsilver-glaive": {
+      "name": "銀夜飛刀",
+      "description": "攻擊會產生飛刀，在 500 距離內的敵人之間彈跳 3 次，每次彈跳造成傷害降低 50% 。"
+    },
+    "nishai-totem": {
+      "name": "尼西埃圖騰"
+    },
+    "old-pebble": {
+      "description": "獲得並每次完成戰鬥關卡時，會長大 7%，永久獲得 1 護甲、20 基礎攻擊傷害和 4 移動速度，但失去 5% 攻擊速度。"
+    },
+    "oyo-malt-draught": {
+      "name": "奧尤杜麥芽生啤",
+      "description": "獲得 20% 狀態抗性。 每 1 秒在 25% 移動速度加成和 10% 移動速度減緩之間切換。當生命低於 25% 時獲得 2% 最大生命恢復。"
+    },
+    "phoenix-ash": {
+      "name": "鳳凰灰燼"
+    },
+    "side-gunner": {
+      "name": "副砲手",
+      "description": "獲得 1 個副砲手，每 1.5 秒會隨著你的攻擊一起攻擊敵人。"
+    },
+    "slyraks-heart": {
+      "name": "斯萊瑞克之心",
+      "description": "擊殺 20 英雄後化身為遠程神龍，持續 15 秒。 化身為龍期間獲得 35 移動速度、300 攻擊距離和 150 技能施放距離。攻擊額外對 275 單位距離內的敵人造成 35% 濺傷傷害。"
+    },
+    "spectral-prowlers": {
+      "name": "幽影潛行者"
+    },
+    "staff-of-the-scion": {
+      "name": "天子法杖"
+    },
+    "stormcrafters-armor": {
+      "name": "風暴法師的護甲"
+    },
+    "strygwyrs-tooth": {
+      "name": "史德利古爾的牙齒",
+      "description": "擊殺一個單位時治療 1% 最大生命。 施放首次技能會在目標的 600 範圍內繪製一個血濺儀式。在延遲 2.6 秒後，血濺儀式對敵方造成 150 傷害 + 10% 目前生命轉純粹傷害。 冷卻：10 秒"
+    },
+    "trample-claws": {
+      "name": "踐踏之爪"
+    },
+    "zarukina-cape": {
+      "name": "扎魯吉娜披風"
+    },
+    "boomstick": {
+      "name": "炸裂散彈槍"
+    },
+    "colosseum": {
+      "name": "競技場"
+    }
+  }
+}

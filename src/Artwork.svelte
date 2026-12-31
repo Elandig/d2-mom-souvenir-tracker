@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { m } from './i18n'
   import type { Item } from './collection'
   import { describe } from './tooltip-state.svelte'
 
@@ -21,7 +22,7 @@
     class="art"
     class:fresh
     role="img"
-    aria-label={item.name + (fresh ? ' (new)' : '')}
+    aria-label={item.name + (fresh ? ' (' + m.new + ')' : '')}
     {@attach hover}
     style:background-position={((item.index % 16) / 15) * 100 +
       '% ' +

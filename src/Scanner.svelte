@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { m, fmt, scanMessage } from './i18n'
   import { onMount } from 'svelte'
   import ScannerWorker from './recognition/worker?worker'
   import { center, maxSlots, photoGrid, type Grid, type Point } from './recognition/grid'
@@ -39,7 +40,7 @@
   let calibrating = $state(false)
   let marks = $state<Point[]>([])
   let perspective = $state(false)
-  const corners = ['first icon in row 1', 'last icon in row 1', 'last icon in row 15', 'first icon in row 15']
+  const corners = [m.first, m.right, m.last, m.left]
   let grid = $state.raw<Grid>()
   let scan = $state<Scan>()
   let showAll = $state(false)
@@ -73,7 +74,7 @@
     worker.onmessage = ({ data }) => {
       busy = false
       if (data.error) {
-        error = data.error
+        error = scanMessage(data.error)
         calibrating = true
         grid = undefined
         marks = []
@@ -89,7 +90,7 @@
     worker.onerror = () => {
       busy = false
       failed = true
-      error = 'Unable to start the local scanner. Reload and try again.'
+      error = m.worker
     }
     const crops = Promise.all(
       local.map(async (item) => {
@@ -118,7 +119,7 @@
       .catch(() => {
         failed = true
         busy = false
-        error = 'Unable to read this image. Try a PNG or JPEG screenshot.'
+        error = m.read
       })
     return () => {
       worker.terminate()
@@ -152,7 +153,7 @@
       if (dx >= 10 && dy >= 10 && Math.abs(dx / dy - 1) < 0.25) grid = { ...first, dx, dy }
     } else return
     if (!grid) {
-      error = 'Those corners do not line up. Select the centers again.'
+      error = m.align
       marks = []
     }
   }
@@ -163,10 +164,10 @@
     const other = index < 0 ? undefined : scan.matches.find((m) => m.index === index)
     if (other) {
       other.index = current.index
-      other.reason = current.index < 0 ? 'Unrecognized item' : ''
+      other.reason = current.index < 0 ? m.unknownItem : ''
     }
     current.index = index
-    current.reason = index < 0 ? 'Unrecognized item' : ''
+    current.reason = index < 0 ? m.unknownItem : ''
     editing = -1
   }
 
@@ -175,13 +176,7 @@
   }
 
   function save() {
-    if (
-      lost &&
-      !confirm(
-        'This will mark ' + lost + ' previously collected souvenirs as missing. Replace your progress?',
-      )
-    )
-      return
+    if (lost && !confirm(fmt(m.replace, { n: lost }))) return
     if (!scan || !grid) return
     const next = new Set(selected)
     const updated = [...local]
@@ -198,8 +193,8 @@
       const image = thumbnail(images.full, center(grid, i))
       const id = 'local-' + crypto.getRandomValues(new Uint32Array(3)).join('-')
       let number = updated.length + 1
-      while (updated.some((item) => item.name === 'Unrecognized item ' + number)) number++
-      updated.push({ id, name: 'Unrecognized item ' + number, image, owner: '', main: [], flex: [] })
+      while (updated.some((item) => item.name === m.unknownItem + ' ' + number)) number++
+      updated.push({ id, name: m.unknownItem + ' ' + number, image, owner: '', main: [], flex: [] })
       if (i < scan.boundary) next.add(id)
     }
     apply(next, updated)
@@ -208,13 +203,13 @@
 
 <dialog bind:this={dialog} oncancel={close} aria-labelledby="scan-title">
   <div class="top">
-    <h2 id="scan-title">{calibrating ? 'Calibrate grid' : busy ? 'Scanning image' : 'Review scan'}</h2>
-    <button onclick={close} aria-label="Close scan"><Icon name="close" size={22} /></button>
+    <h2 id="scan-title">{calibrating ? m.calibrate : busy ? m.scanning : m.review}</h2>
+    <button onclick={close} aria-label={m.closeScan}><Icon name="close" size={22} /></button>
   </div>
   {#if busy}
     <div class="busy" role="status">
       <span></span>
-      Finding the grid and matching artwork locally…
+      {m.busy}
     </div>
   {:else if failed}
     <p class="alert" role="alert">{error}</p>
@@ -231,18 +226,18 @@
             error = ''
           }}
         />
-        Correct camera perspective
+        {m.perspective}
       </label>
       <p aria-live="polite">
-        {#if grid}Check that the circles line up with the icons.
+        {#if grid}{m.aligned}
         {:else if perspective}
-          {marks.length + 1} of 4. Tap the center of the <strong>{corners[marks.length]}</strong>.
+          {fmt(m.tap, { n: marks.length + 1, corner: corners[marks.length] })}
         {:else}
-          Select the center of the {marks.length ? 'rightmost icon in row 15' : 'top left icon'}.
+          {fmt(m.select, { corner: marks.length ? m.last : m.first })}
         {/if}
       </p>
-      <button class="canvas" onclick={calibrate} aria-label="Set grid corners on screenshot">
-        <img src={url} alt="Achievement screenshot" />
+      <button class="canvas" onclick={calibrate} aria-label={m.corners}>
+        <img src={url} alt={m.image} />
         <svg viewBox={'0 0 ' + width + ' ' + height} aria-hidden="true">
           {#if grid}
             {#each Array(scan?.matches.length ?? items.length) as _, i}
@@ -260,7 +255,7 @@
   {:else if scan && grid}
     <div class="results">
       <div class="preview">
-        <img src={url} alt="Scanned achievement" />
+        <img src={url} alt={m.scanned} />
         <button
           class="secondary"
           onclick={() => {
@@ -269,14 +264,14 @@
             grid = undefined
           }}
         >
-          Calibrate grid
+          {m.calibrate}
         </button>
         <div class="size">
-          <label>Grid size <input type="number" min="12" max={maxSlots} bind:value={slots} /></label>
+          <label>{m.size} <input type="number" min="12" max={maxSlots} bind:value={slots} /></label>
           {#if slots !== scan.matches.length}
             <button
               disabled={!slots || slots < 12 || slots > maxSlots || !Number.isInteger(slots)}
-              onclick={() => run(grid, slots)}>Rescan</button
+              onclick={() => run(grid, slots)}>{m.rescan}</button
             >
           {/if}
         </div>
@@ -284,9 +279,9 @@
       <div class="details-panel">
         <div class="numbers">
           <label>
-            Collected
+            {m.collected}
             <input
-              aria-label="Collected count"
+              aria-label={m.count}
               type="number"
               min="0"
               max={scan.matches.length}
@@ -298,48 +293,47 @@
             />
             / {scan.matches.length}
           </label>
-          <span>{scan.matches.length - scan.boundary} remaining</span>
+          <span>{fmt(m.remaining, { n: scan.matches.length - scan.boundary })}</span>
         </div>
         <p>
-          {stats.exclusiveCount} exclusive · {stats.sharedCount} shared · {stats.completed} heroes complete
+          {fmt(m.summary, { e: stats.exclusiveCount, s: stats.sharedCount, h: stats.completed })}
         </p>
         {#if scan.counter === null}
-          <p>Check the count against the game. Edit it above if needed.</p>
+          <p>{m.check}</p>
         {:else if scan.counter.total !== scan.matches.length}
           <p class="alert">
-            The screenshot appears to show {scan.counter.collected} / {scan.counter.total}. Check the grid
-            size before saving.
+            {fmt(m.wrongSize, { n: scan.counter.collected, total: scan.counter.total })}
           </p>
         {:else if mismatch}
           <p class="alert">
-            Screenshot reads {scan.counter.collected} / {scan.matches.length}.
-            <button onclick={() => adjust(scan!.counter!.collected)}>Use {scan.counter.collected}</button>
+            {fmt(m.reads, { n: scan.counter.collected, total: scan.matches.length })}
+            <button onclick={() => adjust(scan!.counter!.collected)}
+              >{fmt(m.use, { n: scan.counter.collected })}</button
+            >
           </p>
         {:else}
-          <p class="ok"><Icon name="check" size={17} /> Matches the visible progress counter</p>
+          <p class="ok"><Icon name="check" size={17} /> {m.matches}</p>
         {/if}
         {#if unknown}
           <p class="alert">
-            {unknown} unrecognized {unknown === 1 ? 'item' : 'items'}. Saving adds each icon to Local
-            souvenirs. You can name it and assign heroes there. Only small icon crops are stored.
+            {fmt(m.unrecognized, { n: unknown })}
           </p>
         {/if}
         {#if unseen}
           <p class="alert">
-            This scan missed {unseen}
-            {unseen === 1 ? 'item' : 'items'} from your list. Saved progress for these items stays unchanged.
+            {fmt(m.unseen, { n: unseen })}
           </p>
         {/if}
-        {#if lost}<p class="alert">{lost} previously collected will become missing.</p>{/if}
+        {#if lost}<p class="alert">{fmt(m.lost, { n: lost })}</p>{/if}
         <div class="review-heading">
-          <strong>{uncertain ? uncertain + ' to review' : 'No uncertain matches'}</strong>
-          <button onclick={() => (showAll = !showAll)}>{showAll ? 'Only uncertain' : 'Review all'}</button>
+          <strong>{uncertain ? fmt(m.uncertain, { n: uncertain }) : m.certain}</strong>
+          <button onclick={() => (showAll = !showAll)}>{showAll ? m.only : m.all}</button>
         </div>
         {#if uncertain || showAll}
-          <p>Choose a name to correct a match, or leave unfamiliar artwork unrecognized.</p>
+          <p>{m.correct}</p>
           <div class="reviews">
-            {#each scan.matches as m, i}
-              {#if showAll || m.reason}
+            {#each scan.matches as match, i}
+              {#if showAll || match.reason}
                 {@const pt = center(grid, i)}
                 {@const scale = 40 / (pt.dx * 0.77)}
                 <div class="review">
@@ -350,32 +344,34 @@
                     style:background-position={20 - pt.x * scale + 'px ' + (20 - pt.y * scale) + 'px'}
                   ></span>
                   <Icon name="swap" size={14} />
-                  {#if m.index < 0}
+                  {#if match.index < 0}
                     <span class="unknown">?</span>
                   {:else}
-                    <Artwork item={items[m.index]} />
+                    <Artwork item={items[match.index]} />
                   {/if}
                   <div>
                     <div>
                       #{i + 1}
-                      {i < scan.boundary ? 'Collected' : 'Missing'}
-                      {#if m.reason}<span class="alert">· {m.reason}</span>{/if}
+                      {i < scan.boundary ? m.collected : m.missing}
+                      {#if match.reason}<span class="alert">· {scanMessage(match.reason)}</span>{/if}
                       {#if editing === i || (!showAll && uncertain <= 10)}
                         <select
-                          value={m.index}
-                          aria-label={'Match for icon ' + (i + 1)}
+                          value={match.index}
+                          aria-label={fmt(m.match, { n: i + 1 })}
                           onchange={(e) => swap(i, Number(e.currentTarget.value))}
                         >
-                          <option value={-1}>Unrecognized item</option>
-                          {#if m.reason && m.index >= 0}
-                            <option value={m.alternative}>Swap with {items[m.alternative].name}</option>
+                          <option value={-1}>{m.unknownItem}</option>
+                          {#if match.reason && match.index >= 0}
+                            <option value={match.alternative}
+                              >{fmt(m.swap, { name: items[match.alternative].name })}</option
+                            >
                           {/if}
                           {#each alphabetical as item}<option value={item.index}>{item.name}</option>{/each}
                         </select>
                       {:else}
                         <button class="edit" onclick={() => (editing = i)}>
-                          {items[m.index]?.name ?? 'Unrecognized item'}
-                          <span>Change</span>
+                          {items[match.index]?.name ?? m.unknownItem}
+                          <span>{m.change}</span>
                         </button>
                       {/if}
                     </div>
@@ -389,7 +385,7 @@
     </div>
   {/if}
   <div class="bottom">
-    <button class="secondary" onclick={close}>Cancel</button>
+    <button class="secondary" onclick={close}>{m.cancel}</button>
     {#if calibrating && !busy}
       <button
         class="secondary"
@@ -399,11 +395,12 @@
           error = ''
         }}
       >
-        Start over
+        {m.start}
       </button>
-      <button class="primary" disabled={!grid} onclick={() => run(grid)}>Scan grid</button>
+      <button class="primary" disabled={!grid} onclick={() => run(grid)}>{m.scanGrid}</button>
     {:else if scan && !busy}
-      <button class="primary" disabled={slots !== scan.matches.length} onclick={save}>Save progress</button>
+      <button class="primary" disabled={slots !== scan.matches.length} onclick={save}>{m.saveProgress}</button
+      >
     {/if}
   </div>
   <Tooltip {catalogue} found={selected} />

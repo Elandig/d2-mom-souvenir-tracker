@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { m, fmt, heroName } from './i18n'
   import type { Collection } from './collection'
   import { tooltip, hideTooltip, highlight } from './tooltip-state.svelte'
   import Artwork from './Artwork.svelte'
@@ -26,7 +27,8 @@
     const { offsetWidth: width, offsetHeight: height } = popup
     const left = icon.left + icon.width / 2 - width / 2
     const above = icon.top - height - gap
-    popup.style.left = Math.max(gap, Math.min(left, document.documentElement.clientWidth - width - gap)) + 'px'
+    popup.style.left =
+      Math.max(gap, Math.min(left, document.documentElement.clientWidth - width - gap)) + 'px'
     popup.style.top =
       (above >= gap ? above : Math.max(gap, Math.min(icon.bottom + gap, innerHeight - height - gap))) + 'px'
   })
@@ -54,7 +56,7 @@
         <div>
           <strong>{item.name}</strong>
           {#if got}
-            <span class="status"><Icon name="check" size={13} />Collected</span>
+            <span class="status"><Icon name="check" size={13} />{m.collected}</span>
           {/if}
         </div>
       </div>
@@ -65,15 +67,15 @@
       {#if owner}
         <div class="source owner">
           <Portrait index={owner.index} />
-          <span><b>{owner.name}</b> exclusive</span>
+          <span>{fmt(m.owner, { hero: heroName(owner.name) })}</span>
         </div>
       {:else if shared}
         <div class="source">
           {#each ['main', 'flex'] as const as pool}
             {#if shared[pool].length}
               <p>
-                <b>{pool === 'main' ? 'Main' : 'Flex'} pool</b>
-                {shared[pool].map((hero) => hero.name).join(', ')}
+                <b>{pool === 'main' ? m.mainPool : m.flexPool}</b>
+                {shared[pool].map((hero) => heroName(hero.name)).join(', ')}
               </p>
             {/if}
           {/each}
@@ -89,7 +91,8 @@
     inset: auto;
     margin: 0;
     padding: 0;
-    width: min(330px, calc(100vw - 24px));
+    width: min(390px, calc(100vw - 24px));
+    overflow-wrap: anywhere;
     overflow: hidden;
     pointer-events: none;
     color: #d5dce5;

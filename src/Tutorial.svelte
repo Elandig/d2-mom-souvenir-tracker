@@ -1,75 +1,69 @@
 <script lang="ts">
+  import { game, m } from './i18n'
   import { onMount } from 'svelte'
   import Icon from './Icon.svelte'
 
   let { close, choose, camera }: { close: () => void; choose: () => void; camera: () => void } = $props()
+  const achievement = game.achievement || m.achievement + ' (Collect every souvenir)'
   let dialog: HTMLDialogElement
   onMount(() => dialog.showModal())
 </script>
 
+{#snippet instruction(text: string, values: Record<string, string>)}
+  {#each text.split(/\{(\w+)\}/) as part, i}
+    {#if i % 2 === 0}{part}
+    {:else if ['F12', 'mac', 'win', 'paste', 'ctrl'].includes(part)}<kbd>{values[part]}</kbd>
+    {:else}<strong>{values[part]}</strong>{/if}
+  {/each}
+{/snippet}
+
 <dialog bind:this={dialog} oncancel={close} aria-labelledby="how-to-scan">
   <div class="title">
-    <h2 id="how-to-scan">How to scan</h2>
-    <button aria-label="Close tutorial" onclick={close}><Icon name="close" size={21} /></button>
+    <h2 id="how-to-scan">{m.help}</h2>
+    <button aria-label={m.closeHelp} onclick={close}><Icon name="close" size={21} /></button>
   </div>
   <div class="steps">
     <ol>
       <li>
-        <h3>Open the souvenir grid</h3>
-        In Midway of Madness, find
-        <strong>Collect every souvenir</strong>
-        under Achievements. Hover over the info icon next to your progress.
+        <h3>{m.openGrid}</h3>
+        {@render instruction(m.openHelp, { achievement })}
         <div class="example">
-          <img
-            src="./tutorial/achievement.png"
-            alt="The info icon just to the right of the progress count"
-            width="440"
-            height="94"
-          />
+          <img src="./tutorial/achievement.png" alt={m.infoAlt} width="440" height="94" />
         </div>
       </li>
       <li>
-        <h3>Capture the grid</h3>
-        Keep all 12 columns and the whole last row visible.
+        <h3>{m.capture}</h3>
+        {m.visible}
         <dl>
-          <dt>Phone</dt>
+          <dt>{m.phone}</dt>
           <dd>
-            Choose <b>Use camera</b>. Hold your phone upright and parallel to the monitor. Fill the frame with
-            the grid and avoid glare. For tilted photos, use <b>Calibrate grid</b> to mark the corners.
+            {@render instruction(m.phoneHelp, { camera: m.camera, calibrate: m.calibrate })}
           </dd>
           <dt>Steam</dt>
           <dd>
-            With the overlay enabled, press <kbd>F12</kbd> (default). Find the image under <b>View</b> in
-            <b>Recordings &amp; Screenshots</b>.
+            {@render instruction(m.steamHelp, { F12: 'F12' })}
           </dd>
           <dt>Windows</dt>
           <dd>
-            Press <kbd>Win + Shift + S</kbd> and drag around the grid. Paste here with <kbd>Ctrl + V</kbd>.
+            {@render instruction(m.windows, { win: 'Win + Shift + S', paste: 'Ctrl + V' })}
           </dd>
           <dt>macOS</dt>
           <dd>
-            Press <kbd>Shift + Cmd + 3</kbd> to save the full screen. Add <kbd>Control</kbd> to copy it, then
-            paste with <kbd>Cmd + V</kbd>.
+            {@render instruction(m.mac, { mac: 'Shift + Cmd + 3', ctrl: 'Control', paste: 'Cmd + V' })}
           </dd>
         </dl>
       </li>
       <li>
-        <h3>Scan and save</h3>
-        Upload your image, paste it or drop it here. Check the count and flagged matches, then select<strong
-          >Save progress</strong
-        >. Name unfamiliar icons under <strong>Local souvenirs</strong>.
+        <h3>{m.scanSave}</h3>
+        {@render instruction(m.saveHelp, { save: m.saveProgress, local: m.local })}
       </li>
     </ol>
-    <img
-      class="grid"
-      src="./tutorial/grid.webp"
-      alt="Example of the full souvenir grid with colored icons first and gray icons last"
-    />
+    <img class="grid" src="./tutorial/grid.webp" alt={m.gridAlt} />
   </div>
   <div class="bottom">
-    <button class="secondary" onclick={close}>Close</button>
-    <button class="primary camera" onclick={camera}><Icon name="camera" />Use camera</button>
-    <button class="primary desktop" onclick={choose}><Icon name="scan" />Scan screenshot</button>
+    <button class="secondary" onclick={close}>{m.close}</button>
+    <button class="primary camera" onclick={camera}><Icon name="camera" />{m.camera}</button>
+    <button class="primary desktop" onclick={choose}><Icon name="scan" />{m.scan}</button>
   </div>
 </dialog>
 

@@ -1,0 +1,532 @@
+{
+  "mode": "La Folle allée centrale",
+  "achievement": "Obtenez tous les souvenirs",
+  "heroes": {},
+  "items": {
+    "admirals-cutlass": {
+      "description": "Votre prochaine attaque inflige 35 + 150 % de votre force sous forme de dégâts bonus et 150 % de dégâts coniques dans une zone de 775 de long et 550 de large. Temps de recharge : 10.0 s"
+    },
+    "aggrons-lucky-tibia": {
+      "name": "Lucky Tibia d'Aggron",
+      "description": "Après l'utilisation d'une capacité, celle-ci a 25 % de chances d'être réinitialisée."
+    },
+    "aiushthas-pendant": {
+      "description": "Lorsque vous tuez une unité, elle a 25 % de chances de revenir en tant qu'unité alliée incontrôlable avec 25 % de PV bonus et 20 de vitesse de déplacement bonus. L'unité réanimée vivra pendant 10 s."
+    },
+    "axe": {
+      "description": "Toutes les 5 attaques que vous effectuez ou subissez, vous tournoyez et infligez 50 % de vos dégâts d'attaque sous forme de dégâts purs aux unités ennemies dans un rayon de 275 unités."
+    },
+    "aziyog-scythe": {
+      "description": "Quand vous tuez une unité ennemie, vous obtenez des dégâts coniques dont la portée augmente de 35 unités par victime (4 fois pour les capitaines). Chaque prolongement dure 8 secondes. Les attaques au corps à corps infligent 40 % de leurs dégâts en dégâts coniques."
+    },
+    "azwraiths-spear": {
+      "description": "Vos attaques ont 40 % de chances de créer une illusion qui attaque votre cible pendant 7 s. Les illusions infligent 40 % de dégâts et subissent 300 % des dégâts. Elles ont 9 % de chances de créer des illusions qui durent deux fois moins longtemps. Jusqu'à 6 illusions peuvent exister simultanément."
+    },
+    "ball-of-light": {
+      "description": "Invoque un esprit toutes les 2 s, jusqu'à 3 esprits. Les esprits explosent au contact des capitaines et infligent 125 points de dégâts + 20 % de vos attributs cumulés. Ils traversent les unités normales et leur infligent 50 % de leurs dégâts d'explosion."
+    },
+    "bright-feather": {
+      "description": "L'utilisation d'une capacité ciblant une unité déclenche un faisceau de 1000 unités devant vous. Chaque seconde, il inflige aux unités ennemies 60 + 100 % de votre force sous forme de dégâts magiques et soigne les unités alliées de 30 + 50 % de votre force sous forme de PV. Durée : 3 s. Temps de recharge : 7 s."
+    },
+    "calming-mask": {
+      "description": "Restez immobile sans attaquer ni lancer de capacité pendant 0.5 s pour vous transformer en Healing Ward. Sous cette forme, vous et les unités alliées dans un rayon de 400 unités récupérez 4 % de vos PV max. par seconde."
+    },
+    "chaotic-sacrifice": {
+      "description": "Au début d'un niveau, à votre mort ou à la mort d'une unité héroïque alliée, invoque un golem contrôlable pendant 360 s. Le golem a 500 PV max., 5 de régénération de PV, 8 d'armure et inflige 50 de dégâts d'attaque."
+    },
+    "circlet-of-the-omniscience": {
+      "description": "Si vous soignez une unité, les unités ennemies situées dans un rayon de 450 unités reçoivent des dégâts magiques égaux à 75 % des soins prodigués. La régénération de PV bonus compte aussi comme des soins."
+    },
+    "claszureme-cloak": {
+      "description": "Accorde 20 % de chances de pouvoir traverser les obstacles, d'invulnérabilité et 1000 de vitesse de déplacement pendant 1.5 s lorsque l'unité porteuse subit des dégâts, une fois toutes les 5 secondes."
+    },
+    "explosive-boots": {
+      "description": "Pose une Proximity Mine tous les 1000 unités parcourues. Les mines sont amorcées après 1 s et explosent lorsqu'une unité ennemie se trouve à moins de 175 unités, infligeant 200 de dégâts magiques aux unités ennemies dans un rayon de 300 unités. Elles reçoivent un effet négatif cumulable de réduction de résistance à la magie de 10 % pendant 5 s."
+    },
+    "fishing-pole": {
+      "description": "Bloque 20 des dégâts physiques de chaque attaque. Chaque fois que vous subissez 600 de dégâts, une dissipation forte vous est appliquée. Si vous tuez un capitaine, ou qu'un capitaine meurt avec l'un de vos effets négatifs, un poisson apparaitra. Mangez un poisson pour obtenir 5 de portée d'attaque et 2 de dégâts bloqués de façon permanente."
+    },
+    "flightless-tachi": {
+      "description": "Les attaques appliquent un saignement cumulable aux unités ennemies équivalents à 4 % des dégâts de l'attaque d'origine sous forme de dégâts physiques pendant 7 s."
+    },
+    "frogling-bell": {
+      "description": "Lancer un sort ou appliquer un effet positif à une unité alliée invoque un Frogling pendant 10 s. Il joue un morceau toutes les 2 s. Chaque nouveau Frogling joue le morceau suivant dans l'ordre : Bullbelly Blitz : inflige 30 points de dégâts magiques aux unités ennemies proches et confère aux unités héroïques alliées un bonus de dégâts magiques égal à 25 % de leurs dégâts d'attaque et 8 % d'amplification des sorts. Hotfeet Hustle : confère aux unités alliées 12 % de vitesse de déplacement et 75 % de résistance au ralentissement. Island Elixir : soigne de 40 PV les unités héroïques alliées."
+    },
+    "frostburn-skull": {
+      "description": "Quand on inflige des dégâts magiques ou purs à une unité ennemie, une charge de Frostbite est appliquée pendant 4 s. L'effet négatif inflige 10 de dégâts de base, et chaque charge la ralentit de 3 % et lui inflige l'équivalent de 10 % de votre intelligence en dégâts magiques supplémentaires par seconde."
+    },
+    "fundamental-threads": {
+      "description": "Se lie automatiquement aux 1 unités héroïques alliées les plus proches à moins de 600 unités et accorde à chacune (et à elle-même) 8 % de vitesse de déplacement bonus. Lorsque vous restaurez de la santé ou du mana, l'unité liée récupère 40 % de ce montant. La liaison se rompt lorsque l'unité alliée s'éloigne de plus de 1000 unités."
+    },
+    "gatling-core": {
+      "description": "Vous gagnez un cumul de 20 de vitesse d'attaque à chaque attaque (jusqu'à un max. de 10). Tous les cumuls sont retirés si vous vous déplacez."
+    },
+    "gorgons-gem": {
+      "description": "100 % de votre force de base devient de l'intelligence. Le mana devient une protection contre tous les dégâts. Les sorts restaurent du mana équivalent à 15 % des dégâts qu'ils infligent."
+    },
+    "grand-magus-staff": {
+      "description": "Chaque fois que vous ou une unité alliée située dans un rayon de 800 unités lancez une capacité, vous gagnez 1 de Curiosity pendant 10 s. Si vous tuez un capitaine avec une capacité, vous obtenez 1 de Curiosité permanente. Chaque Curiosity accorde 1 de dégâts d'attaque de base, 0.5 % de durée des effets positifs et négatifs, et 2 de bonus de zone d'effet."
+    },
+    "gummy-vitamin": {
+      "description": "Lorsque vous attaquez une unité ennemie, fait apparaitre 1 zombie(s) qui infligent 20 + 10 % de votre force en dégâts et durent 4 s."
+    },
+    "jaw-of-the-vile": {
+      "description": "Accorde 18 % de vol de vie. Vous gagnez définitivement 1 PV max. tous les 10 creeps tués, et 10 PV max. pour chaque capitaine tué."
+    },
+    "keen-beacon": {
+      "description": "Tous les 3 sorts lancés, 2 tourelles sont larguées autour de vous. Le largage inflige 50 de dégâts magiques aux unités ennemies dans un rayon de 250 unités et les repousse. Chaque tourelle tire un missile toutes les 1 s pendant 9 s. Les missiles infligent 40 + 50 % de votre intelligence en dégâts magiques, et 50 % de ce montant aux unités ennemies dans un rayon de 200 unités."
+    },
+    "kings-pincer": {
+      "description": "Quand vous appliquez un effet négatif à une unité ennemie, du venin lui est injecté pendant 6 s. Les unités ennemies envenimées explosent à leur mort et infligent 50 + 20 % du montant total de vos attributs en dégâts magiques aux unités ennemies situées dans un rayon de 400 unités."
+    },
+    "lightning-generals-hat": {
+      "description": "Après l'utilisation d'une capacité, vos 3 prochaines attaques infligent des dégâts dans un rayon de 300 égaux à 10 % de votre mana max."
+    },
+    "loomkeepers-chausses": {
+      "description": "Appuyez sur la touche de votre objet neutre pour obtenir la vitesse de déplacement max. et devenir invisible pendant 4 s. Traverser des unités inflige 150 dégâts magiques à chaque unité ennemie que vous touchez. Temps de recharge : 9s"
+    },
+    "nightsilver-glaive": {
+      "description": "Vos attaques créent des lames qui rebondissent 3 fois entre les unités ennemies situées à moins de 500 de portée, leur infligeant 50 % de dégâts en moins à chaque rebond."
+    },
+    "nishai-totem": {
+      "description": "L'utilisation d'une capacité étourdit les unités ennemies à moins de 350 de portée pendant 1.1 secondes et inflige 90 de dégâts. Les victimes produites par vos capacités sont projetées au loin et infligent l'équivalent 100 + 50 % de votre force en dégâts magiques aux unites ennemies qu'elles traversent, les étourdissant pendant 1.1 secondes."
+    },
+    "nothl-spear": {
+      "description": "Vous n'avez plus de mana. Vos capacités ont un cout en PV égal à 1.5 fois leur cout en mana. Vous gagnez de la régénération de PV égale à 4 % de votre force. Vos attaques brulent les unités ennemies et leur infligent 12 de dégâts magiques par seconde pendant 8 s. Chaque attaque ajoute une charge."
+    },
+    "old-pebble": {
+      "description": "Chaque obtention de l'objet et chaque fois que vous terminez un niveau de combat, vous grandissez de 7 % et vous gagnez définitivement 1 d'armure, 20 de dégâts d'attaque de base et 4 de vitesse de déplacement, mais vous perdez 5 % de vitesse d'attaque."
+    },
+    "olympian-gauntlets": {
+      "description": "Vos attaques ont 50 % de chances de créer une instance d'Arc Lightning qui inflige 10 + 50 % de votre intelligence en dégâts magiques et rebondit sur 6 unités ennemies au maximum dans un rayon de 450 unités."
+    },
+    "oyo-malt-draught": {
+      "description": "Gagnez 20 % de résistance aux statuts. Alterne entre un bonus de vitesse de déplacement de 25 % et un ralentissement de 10 % de la vitesse de déplacement toutes les 1 s. Lorsque les PV sont inférieurs à 25 %, gagnez 2 % de régénération de PV max."
+    },
+    "paragons-hammer": {
+      "description": "Vos attaques infligent aux cibles ennemies 20 % de vos dégâts d'attaque sous forme de dégâts purs bonus et accordent une charge de Zeal. Tant que vous avez Zeal, vous pouvez attaquer une unité alliée pour consommer une charge et lui rendre des PV équivalents à 75 % de vos dégâts d'attaque."
+    },
+    "phoenix-ash": {
+      "description": "À votre mort, devenez un soleil ardent qui brule les unités ennemies à proximité et leur inflige l'équivalent 40 + 100 % de votre force en dégâts magiques par seconde. Après 6 secondes, le soleil explose, étourdit les unités ennemies à proximité pendant 1.5 secondes et vous ressuscite avec tous vos PV, tout votre mana et vos capacités rechargées. Le soleil possède 10 segments de barre de vie. Ne peut se déclencher qu'une seule fois par niveau."
+    },
+    "razzils-midas-tonic": {
+      "description": "Tuer une unité fait tomber un sac d'or qui octroie entre 2 et 5 d'or."
+    },
+    "rigwarls-backplate": {
+      "description": "Subit 10 % de dégâts en moins sur les côtés et 25 % de dégâts en moins par derrière. Toutes les 3 s, et tous les 200 de dégâts subis par derrière, un Quill Spray est libéré, ce qui inflige 40 de dégâts physiques aux unités ennemies dans un rayon de 650 unités. Chaque coup ajoute 15 de dégâts aux instances de Quill Spray suivantes sur la même unité ennemie pendant 14 s, jusqu'à 400."
+    },
+    "rizzraks-saw": {
+      "description": "L'utilisation d'une capacité fait tournoyer des lames extrêmement tranchantes autour de vous qui infligent 100 + 10 fois votre armure en dégâts purs aux adversaires dans un rayon de 325 unités et abattent les arbres, avec 16 de dégâts bonus par arbre. En cas d'attaque reçue, accorde une charge de Reactive Armor pendant 10 s, jusqu'à 10 charges. Chaque charge accorde 1 points d'armure et 0.5 de régénération de PV."
+    },
+    "rune-cache": {
+      "description": "Vous obtenez un effet de rune de Power au hasard avec 100 % d'efficacité au début de chaque niveau, puis toutes les 50 secondes."
+    },
+    "shadow-priests-chasuble": {
+      "description": "Quand vous ou une unité alliée dans un rayon de 700 unités subissez plus de 200 de dégâts en un seul coup, vous lancez une Shadow Wave vers l'unité touchée. Elle rebondit jusqu'à 5 fois. Les unités alliées touchées récupèrent 125 PV et les unités ennemies touchées subissent 125 de dégâts physiques. Les unités alliées touchées gagnent 4 d'armure et les unités ennemies touchées en perdent autant pendant 5 s."
+    },
+    "shodo-tanto": {
+      "description": "La cible ennemie avec le plus de PV dans un rayon de 700 unités est marquée pendant 10.0 s. Attaquer la cible marquée inflige 175 % de dégâts critiques et l'étourdit pendant 0.6 s, ainsi que tous les adversaires dans un rayon de 250 unités. La prochaine marque s'applique après 4 s."
+    },
+    "shopkeepers-favor": {
+      "description": "Le premier ou les 2 premiers renouvèlements de l'échoppe pour chaque niveau sont gratuits et n'augmentent pas le prix du renouvèlement."
+    },
+    "side-gunner": {
+      "description": "Vous obtenez 1 Side Gunner(s) qui attaquent les unités ennemies avec votre attaque toutes les 1.5 s."
+    },
+    "skeletal-grimoire": {
+      "description": "Chaque élimination ressuscite un squelette guerrier ou archer pendant 10 s. Les squelettes combattent seuls et ne peuvent pas être contrôlés. Les squelettes guerriers ont 200 PV et infligent 30 de dégâts. Les squelettes archers ont 150 PV et infligent 25 de dégâts. Squelettes max. : 20"
+    },
+    "slyraks-heart": {
+      "description": "Votre unité est transformée en Dragon attaquant à distance après avoir tué 20 unités ennemies pendant 15 s. Tant qu'elle est un dragon, elle obtient 35 de vitesse de déplacement, 300 de portée d'attaque et 150 de portée d'incantation des capacités. De plus, ses attaques infligent 35 % de dégâts de zone aux unités ennemies situées à moins de 275 unités."
+    },
+    "snowball-from-cobalt": {
+      "description": "Les unités ennemies dans un rayon de 350 unités sont ralenties de 10 %, perdent 40 de vitesse d'attaque et subissent 10 % de dégâts physiques supplémentaires. Vos attaques ont 20 % de chances d'infliger une instance de Walrus Punch avec 250 % des dégâts critiques, et 5 % de chances d'infliger Walrus Kick avec 150 % de dégâts critiques."
+    },
+    "spectral-prowlers": {
+      "description": "Vous obtenez le déplacement libre de façon permanente et gagnez 20 % de vitesse de déplacement. Vos déplacements laissez derrière vous une trainée spectrale qui dure 1 s. Les unités alliées sur la trainée peuvent aussi traverser les obstacles et elles gagnent la même vitesse de déplacement. Les unités ennemies sur la trainée subissent des dégâts purs par seconde équivalents à 20 + 50 % de votre agilité."
+    },
+    "staff-of-the-scion": {
+      "description": "Toutes les 1.2 s, un éclair d'Arcane Bolt est lancé sur l'unité ennemie la plus proche dans un rayon de 1200 unités. L'éclair inflige 25 + 150 % de votre intelligence en dégâts magiques."
+    },
+    "stormcrafters-armor": {
+      "description": "Si vous subissez des dégâts supérieurs à 15 % de vos PV max., les unités ennemies à moins de 400 unités sont repoussées de 50 unités au delà du rayon, et elles subissent des dégâts équivalents à 100 % de ce montant plus 300 % de votre intelligence sous forme de dégâts magiques. Vous devenez invulnérable pendant 0.4 s."
+    },
+    "strygwyrs-tooth": {
+      "description": "L'élimination d'une unité soigne de 1 % des PV max. L'utilisation de votre première capacité trace une instance de Blood Rite de 600 de rayon sur la cible. Après 2.6 s, elle inflige l'équivalent de 150 + 10 % de vos PV actuels en dégâts purs aux unités ennemies dans le dessin. Temps de recharge : 10 s"
+    },
+    "trample-claws": {
+      "description": "Déplacez-vous de 350 unités pour infliger des dégâts aux unités ennemies à proximité équivalents à 60 % de vos dégâts d'attaque dans une zone d'effet de 300."
+    },
+    "ultimyr-hellchains": {
+      "description": "Appliquer un effet négatif à une unité ennemie la lie par Fatal Bonds pendant 8 s. Quand vous infligez des dégâts à une unité ennemie liée, toutes les autres unités ennemies que vous avez liées subissent 15 % de ces dégâts."
+    },
+    "unicycle": {
+      "name": "Monocycle",
+      "description": "Appuyez sur la touche de votre objet neutre pour monter sur un monocycle. Pendant que vous pédalerez, vous tournerez brusquement vers l'endroit où vous aurez cliqué. Vous pouvez toujours utiliser des attaques et des sorts, et renverser les unités ennemies en leur infligeant 200 de dégâts magiques à l'impact. Appuyez sur la touche de votre objet neutre, sur Arrêter ou sur Maintenir pour descendre."
+    },
+    "veil-of-avernus": {
+      "description": "20 % de vos PV max. sont convertis en une protection contre tous les dégâts. Toutes les 22 secondes, vous recevez une dissipation forte et une nouvelle protection. Lorsqu'une protection est entièrement épuisée ou remplacée, elle explose et inflige des dégâts équivalents à 80 % du maximum de la protection aux unités ennemies dans un rayon de 675."
+    },
+    "voodoo-staff": {
+      "description": "Lancer votre capacité ultime invoque une Death Ward à votre position pendant 7 s. Elle inflige 75 points de dégâts purs aux unités ennemies proches et ses attaques rebondissent jusqu'à 6 fois entre les unités ennemies dans un rayon de 575 unités. Temps de recharge : 20."
+    },
+    "xins-flame": {
+      "description": "Les adversaires à moins de 300 unités de vous subissent 50 % de votre attribut principal en dégâts magiques par seconde. Lorsque vous vous téléportez ou qu'un sort ou une unité alliée vous déplace, vous laissez derrière vous un Fire Remnant qui dure 60 s. Faites un clic droit sur le Remnant pour foncer vers lui et exploser dans un rayon de 450 unités. Toutes les unités ennemies que vous traversez et qui sont prises dans l'explosion subissent 500 % de votre attribut principal en dégâts magiques."
+    },
+    "yurneros-katana": {
+      "description": "Vos attaques ont 15 % de chances d'infliger un coup critique. Le coup critique inflige 100 % de dégâts + 1 % par point d'agilité. Votre prochaine attaque déclenchera Swiftslash pendant 2 s et accordera 50 de vitesse d'attaque. Chaque attaque de Swiftslash inflige un coup critique. Vous êtes invulnérable pendant 0.3 s après la fin de l'effet. Temps de recharge : 15 s"
+    },
+    "zarukina-cape": {
+      "description": "Chaque attaque accorde une charge qui donne 6 % de vitesse de déplacement et 3 % d'évasion pendant 6 s. Votre vitesse de déplacement n'est pas plafonnée."
+    },
+    "attunement-core": {
+      "description": "Tempest Double peut être apprise au niveau 1 et son niveau maximal augmente de 1. Tempest Double dure 6 s de plus et toutes ses pénalités sont supprimées."
+    },
+    "blastfire-wraith": {
+      "description": "Spark Wraith devient une capacité passive. Toutes les 3 attaques, une instance de Spark Wraith infligeant 100 % des dégâts est lancée sur l'unité ennemie la plus proche de votre cible."
+    },
+    "double-bubble": {
+      "description": "Magnetic Field a 2 charges. Le bonus de vitesse d'attaque de Magnetic Field est cumulable, et chaque instance de Magnetic Field accorde également +50 de dégâts d'attaque et +50 de portée d'attaque cumulables. Les unités au corps à corps reçoivent 25 % du bonus de portée d'attaque."
+    },
+    "flux-capacitor": {
+      "description": "Flux inflige 2.0× de dégâts à toutes les unités ennemies autour de la zone de repoussement. Augmente le rayon de repoussement de Flux de 75."
+    },
+    "bloody-banner": {
+      "description": "Berserker's Call reste active autour d'Axe pendant 7 s et provoque les unités ennemies qui s'approchent. Chaque nouvelle unité ennemie provoquée prolonge sa durée de 0.1 s et accorde à Axe un bonus de 0.5 points d'armure. Chaque attaque d'une unité provoquée compte comme 2 attaques pour le déclenchement de Counter Helix. La durée bonus est plafonnée à 200 % de la durée de base."
+    },
+    "bloody-stew": {
+      "description": "Les soins et le vol de vie de Battle Hunger restaurent aussi des PV aux unités alliées dans un rayon de 600 unités autour de l'unité affectée, avec une efficacité de 50 %."
+    },
+    "executioners-whetstone": {
+      "description": "Chaque creep qu'Axe élimine avec Culling Blade ajoute 25 points de dégâts purs à la prochaine instance de Culling Blade qui touche une cible près d'un capitaine ou d'un boss. Ces dégâts supplémentaires sont infligés à toutes les unités ennemies touchées."
+    },
+    "raging-rotor": {
+      "description": "Counter Helix peut être activée pour 60 points de mana. Si elle est activée 5 fois dans un délai de 2 s, Axe plonge dans une frénésie : il s'envole et lance automatiquement Counter Helix toutes les 0.25 s pendant 3 s."
+    },
+    "bloated-bilesac": {
+      "description": "Les instances de Cosmic Horrors explosent à leur mort en infligeant 100 % des dégâts de l'impact et en appliquant Madness à toutes les unités ennemies dans leur rayon d'impact. Les unités ennemies touchées sont ralenties de 100 % pendant 0.2 s. Les instances mineures de Cosmic Horrors explosent avec 50 % des dégâts, de la durée de ralentissement et de l'application de Madness."
+    },
+    "engorgers-orb": {
+      "description": "The Howling Mass peut être apprise au niveau 1 et gagne +1 niveau max. Tant que la capacité est active, chaque unité ennemie tuée par Bex dans un rayon de 600 unités accorde +1 de bonus de rayon pour le reste de la durée de The Howling Mass et prolonge celle-ci de 1 s pour les capitaines ou de 0.1 s pour les autres unités. La durée bonus est plafonnée à 200 % de la durée de base."
+    },
+    "fertile-wraps": {
+      "description": "Les unités ennemies qui meurent sous l'effet d'Eldritch Grasp ont 65 % de chances de faire apparaitre une instance de Cosmic Horrors. Nécessite d'avoir appris la capacité Cosmic Horrors."
+    },
+    "arctic-coat": {
+      "description": "Freezing Field peut être apprise au niveau 1 et gagne +1 niveau max. Freezing Field devient une capacité à ciblage de zone avec une portée d'incantation de 800. Tant qu'elle est active, Crystal Maiden reste sur place et un clic droit déplace Freezing Field vers ce point à une vitesse de 400."
+    },
+    "chilling-cane": {
+      "description": "Après l'apprentissage d'Arcane Aura, une capacité activable/désactivable est acquise. Quand elle est activée, les sorts de Crystal Maiden coutent 20 % de mana en plus, mais ils infligent 20 % de dégâts supplémentaires."
+    },
+    "frosty-locket": {
+      "description": "Crystal Nova a une portée d'incantation globale. Les unités alliées dans la zone de Crystal Nova reçoivent la protection Glacial Guard lors de l'utilisation, ainsi que 65 % des dégâts de Crystal Nova."
+    },
+    "damathryx-belt": {
+      "description": "Les unités affectées par Surge récupèrent 1 PV toutes les 10 unités parcourues."
+    },
+    "ishkafels-kaleidoscope": {
+      "description": "Ion Shell peut cibler le sol, ce qui crée une instance d'Ion Shell à cet endroit, qui dure 50 % aussi longtemps, mais ne peut plus cibler les adversaires. Les cibles ennemies à l'intérieur de l'une de vos Ion Shell sont ralenties de 20 %."
+    },
+    "pocket-mirror": {
+      "description": "Wall of Replica peut être apprise au niveau 1 et gagne +1 niveau max. Chaque fois que vous lancez un sort, une illusion de Wall of Replica de vous-même est créée et dure 12 s. Ces illusions subissent 2× plus de dégâts que les illusions de Wall of Replica."
+    },
+    "quantum-knuckles": {
+      "description": "Chaque cible ennemie attirée par Vacuum accorde 4 points d'intelligence pendant 15 s. Tant que l'effet est actif, vos attaques infligent des dégâts coniques équivalents à 40 % de leurs dégâts, dans une zone de 125 % de la taille du rayon de Vacuum."
+    },
+    "gleaming-hammer": {
+      "description": "Solar Guardian peut être apprise au niveau 1. Celestial Hammer reste au sol pendant 10 secondes, ou jusqu'à ce que Dawnbreaker le rappelle avec Converge. Tant qu'il est au sol, il émet une aura de Solar Guardian avec 50 % du rayon de Solar Guardian, et produit une impulsion infligeant 40 % des dégâts et des soins de Solar Guardian. Starbreaker peut être utilisée tant que le marteau est au sol."
+    },
+    "pulsar-explosion": {
+      "description": "Solar Guardian peut être apprise au niveau 1 et gagne +1 niveau max. Lorsque Dawnbreaker atterrit avec Solar Guardian, 8 instances de Celestial Hammer sont lancées dans toutes les directions. Chaque marteau reste au sol pendant 1 seconde, puis retourne vers Dawnbreaker en laissant une trainée brulante derrière lui. L'atterrissage double également le nombre de charges max. de Break of Dawn, les renouvèle toutes et les maintient pendant 8 secondes."
+    },
+    "solar-battery": {
+      "description": "Luminosity peut être lancée pour 25 de mana avec un délai de récupération de 15 secondes. Pendant 5 s, Dawnbreaker gagne 100 de vitesse d'attaque et chaque attaque constitue une attaque améliorée de Luminosity."
+    },
+    "sunward-armor": {
+      "description": "Lorsque Dawnbreaker est attaquée, ou lorsqu'elle subit plus de 100 de dégâts des sorts, elle a 17 % de chances de contrattaquer avec une frappe de Starbreaker. L'attaque chargée de Luminosity devient le coup final de Starbreaker."
+    },
+    "dezun-charm": {
+      "description": "Quand Shadow Wave soigne une unité alliée, elle lui confère aussi une protection physique qui dure 6 s et bloque 10 points de dégâts par charge de Weave dont elle dispose."
+    },
+    "gravediggers-cloak": {
+      "description": "Une unité sous l'effet de Shallow Grave récupère 1 % de ses PV max. chaque fois qu'elle élimine une unité ennemie."
+    },
+    "hexbloom-orchid": {
+      "description": "Les attaques contre une unité affectée par Poison Touch ont 25 % de chances d'infliger 100 de dégâts physiques supplémentaires, de réappliquer Weave à la cible et de propager Poison Touch à toutes les unités ennemies dans un rayon de 450 unités."
+    },
+    "nothl-sigil": {
+      "description": "Nothl Projection peut être apprise au niveau 1 et son niveau maximal augmente de 1. L'âme de Dazzle gagne +50 de vitesse d'attaque et ses attaques soignent son corps d'un montant de PV égal à 20 % des dégâts infligés."
+    },
+    "aviators-radio": {
+      "description": "Call Down peut être apprise dès le niveau 1. Lorsque Homing Missile touche sa cible, la capacité déclenche une seule frappe de Call Down à l'emplacement de la cible. La frappe inflige 75 % des dégâts habituels et applique la même proportion à la durée du ralentissement."
+    },
+    "napalm-array": {
+      "description": "Chaque tir de(s) 1 première(s) attaque(s) de Flak Cannon laisse une trainée de feu sur son trajet pendant 4 secondes et inflige 40 % des dégâts d'attaque de Gyrocopter aux adversaires sur son passage toutes les 0.5 secondes."
+    },
+    "rocket-rig": {
+      "description": "Rocket Barrage dure 1.5 seconde(s) de plus. Rocket Barrage cible désormais une unité alliée ou le sol, avec une portée d'incantation de 815. Cibler une unité alliée lui fait tirer la salve. Cibler le sol déploie une tourelle qui tire la salve et qui est invulnérable aux attaques ennemies."
+    },
+    "wingmans-badge": {
+      "description": "Call Down peut être apprise au niveau 1 et gagne +1 niveau max. Chaque frappe de Call Down invoque 2 pilotes qui survolent le champ de bataille et touchent chaque adversaire à portée avec Rocket Barrage."
+    },
+    "bandits-net": {
+      "description": "Le filet de Bushwhack fait aussi pousser un arbre là où il atterrit, l'arbre apparait pendant 9 secondes. Chaque arbre que vous plantez est une mine de Bushwhack qui explose dans la zone toutes les 3 secondes."
+    },
+    "conifer-caltrops": {
+      "description": "Tant que Scurry est active, vous plantez instantanément un arbre, puis de nouveau toutes les 400 unités de distance parcourue. L'arbre tire immédiatement un Acorn Shot sur une unité ennemie située dans un rayon de 500 unités. Le tir effectue 25 % des rebonds d'Acorn Shot."
+    },
+    "seed-repeater": {
+      "description": "Vos attaques ont 24 % de chances de tirer un Acorn Shot sur la cible."
+    },
+    "buluphonts-aureal-halo": {
+      "description": "Deafening Blast se déclenche dans toutes les directions. Au lieu d'être désarmées, les unités ennemies sont confuses pendant 150 % de la durée du désarmement. Les unités ennemies confuses attaquent désormais à distance, gagnent 100 de vitesse d'attaque et 25 % de dégâts bonus, et attaquent leur unité alliée la plus proche, ou elles s'attaquent elles-mêmes s'il n'y en a aucune."
+    },
+    "gasters-focusing-lens": {
+      "description": "Alacrity dure 3 s de plus et transforme les attaques en boules de feu. Les boules de feu touchent leur cible et continuent leur trajectoire sur 700 unités pour infliger 100 % des dégâts initiaux à chaque unité ennemie et leur infliger chaque seconde des dégâts de brulure équivalant à 20 % des dégâts de Sun Strike pendant 3 secondes."
+    },
+    "sadrons-fourfold-splinter": {
+      "description": "Cold Snap fait jaillir des stalactites de glace de sa cible, infligeant 125 % des dégâts de gel aux unités ennemies qu'elles traversent et appliquant 65 % des dégâts et du ralentissement d'Ice Wall. Si la cible meurt, Cold Snap rebondit vers l'unité ennemie la plus proche dans un rayon de 625 unités."
+    },
+    "sol-apex-mirror": {
+      "description": "Sun Strike obtient 2 charges et 200 de rayon, et atterrit après 0.5 secondes. L'utilisation de Sun Strike déclenche aussi une instance de Sun Strike à la position d'Invoker. À son atterrissage, toutes les unités dans la zone d'effet d'une des instances de Sun Strike sont téléportées vers l'autre instance. Toutes les unités ennemies touchées subissent 75 % des dégâts de Chaos Meteor et brulent pendant 3 secondes."
+    },
+    "taraks-triune-orb": {
+      "description": "Chaos Meteor fait tomber 2 météores supplémentaires en plus du premier."
+    },
+    "celestial-saddle": {
+      "description": "Les unités ennemies touchées par Illuminate sont affectées par Solar Bind pendant 4 s. Les unités alliées touchées par Illuminate gagnent 20 % de vitesse de déplacement pendant 4 s."
+    },
+    "prayer-beads": {
+      "description": "Chakra Magic affecte 1 unités héroïques supplémentaires."
+    },
+    "sanctified-shroud": {
+      "description": "Blinding Light accorde aux unités alliées dans sa zone d'effet une protection qui bloque tous les dégâts, égale à 75 % des dégâts de Blinding Light. La protection dure 150 % de la durée de l'effet négatif de Blinding Light."
+    },
+    "wizards-staff": {
+      "description": "Spirit Form peut être apprise au niveau 1 et gagne +1 niveau max. Quand il prend la forme de Spirit Form, Keeper of the Light traverse les obstacles et inflige 10 + 15 % de son intelligence en dégâts magiques par seconde aux unités ennemies situées dans un rayon de 250 unités. Chaque fois qu'il lance un sort, les dégâts et le rayon augmentent de 50 % pendant 6 s. Cumulable indépendamment."
+    },
+    "adepts-talon": {
+      "description": "Shodo Sai peut parer n'importe quel type de dégâts. Les attaques qui provoquent le déclenchement d'une marque de parade ont 50 % de vol de vie."
+    },
+    "kraws-old-faithful": {
+      "description": "Raptor Dance peut être apprise dès le niveau 1. L'attaque de Grappling Claw bénéficie de 100 % de vol de vie. Grappling Claw laisse des images à votre point de départ, toutes les 250 unités parcourues et à votre point d'arrivée. Après 1.0 s, chaque image effectue une frappe de Raptor Dance à une distance de 25 % de son rayon qui inflige 100 % de ses dégâts."
+    },
+    "resonant-uchigatana": {
+      "description": "La largeur d'Echo Slash est augmentée de 10. Chaque frappe d'Echo Slash est suivie, un demi-intervalle de frappe plus tard, d'un écho qui tranche vers l'arrière depuis l'endroit où Kez a commencé."
+    },
+    "shadowhawks-charm": {
+      "description": "Raven's Veil peut être apprise au niveau 1 et gagne +1 niveau max. Raven's Veil accorde également son effet positif aux unités alliées lorsque la fumée se propage. Le déclenchement d'une marque réduit le temps de recharge le plus long de toutes les capacités de Kez ainsi que celui de la capacité associée de 4 s, et accorde 4 s d'invisibilité."
+    },
+    "captains-wheel": {
+      "description": "Ghostship peut être apprise au niveau 1 et elle gagne +1 niveau max. Quand Ghostship s'écrase, des instances deTorrents jaillissent à des points aléatoires dans un rayon de 300 autour du lieu de l'impact, toutes les 0.25 secondes pendant 3 secondes."
+    },
+    "claddish-cutlass": {
+      "description": "Tidebringer obtient 2 charges. Chaque unité ennemie touchée par les dégâts coniques de Tidebringer accorde 4 % de vitesse de déplacement et de dégâts bonus pendant 5 secondes. Cet effet peut se cumuler jusqu'à 10 fois."
+    },
+    "sea-legs": {
+      "description": "Sous l'emprise de X Marks the Spot, vous déclencherez une instance de Torrent pour chaque 300 de distance parcourue qui infligera 75 % de ses dégâts."
+    },
+    "tiny-boat": {
+      "description": "Ghostship peut être apprise dès le niveau 1. Lancer Torrent envoie une petite instance de Ghostship vers le Torrent. Le bateau s'écrase au moment où le Torrent jaillit. Il fait 20 % de la taille de Ghostship, inflige 20 % de ses dégâts aux unités ennemies qu'il traverse et accorde aux unités héroïques alliées 20 % de l'effet du Rhum et de sa durée."
+    },
+    "bottomless-gullet": {
+      "description": "Quand Catchy Lick élimine sa cible principale, Largo gagne définitivement 0.7 points de force (ce bonus est multiplié par 4 pour les capitaines) et obtient pendant 10 s une protection qui bloque un montant de dégâts de tous types égal à 5 fois sa force."
+    },
+    "frogling-flippers": {
+      "description": "Frogstomp inflige 1 % de dégâts supplémentaires pour chaque tranche de 2 de force que possède Largo."
+    },
+    "stomping-metronome": {
+      "description": "Amphibian Rhapsody peut être apprise au niveau 1 et son niveau maximal augmente de 1. Chaque fois que Largo joue un morceau en rythme pendant Amphibian Rhapsody, il envoie une pulsation de Frogstomp sur une unité ennemie aléatoire dans un rayon de 400 unités. La pulsation inflige 30 % des dégâts de Frogstomp."
+    },
+    "swan-song-score": {
+      "description": "Les unités ennemies qui meurent alors qu'il leur reste des dégâts à subir de Croak of Genius explosent, infligeant 50 % des dégâts restants aux unités ennemies dans un rayon de 350 unités."
+    },
+    "bronze-legion-emblem": {
+      "description": "Tant que des unités ennemies se trouvent dans le rayon d'Overwhelming Odds, toutes les 3.0 secondes, une instance d'Overwhelming Odds à 25 % de sa taille frappe une unité ennemie au hasard dans la zone. Elle accorde 25 % de sa vitesse d'attaque et de la protection qu'elle accorderait avec l'Aghanim's Shard."
+    },
+    "commanders-warhorn": {
+      "description": "Gladiators, Unite! peut être apprise au niveau 1 et gagne +1 niveau max. Gladiators Unite! invoque 3 soldats de Pierrefort invulnérables qui combattent les adversaires dans l'arène créée pendant sa durée. Les dégâts d'attaque de base de chaque soldat sont de 20, plus 3 fois les dégâts permanents max. de Gladiators Unite! par utilisation pour Legion Commander, plus tous les dégâts bonus permanents que Legion Commander a obtenus grâce à Gladiators Unite! Les éliminations réalisées par les soldats accordent les récompenses de Gladiators Unite! à toutes les unités alliées présentes dans l'arène."
+    },
+    "pyrebrand": {
+      "description": "Press the Attack accorde 1 % de régénération de PV max. et brule les unités ennemies à moins de 600 unités de portée, leur infligeant des dégâts magiques par seconde équivalents à 100 % de la régénération de PV totale de l'unité renforcée."
+    },
+    "stonehall-gauntlet": {
+      "description": "Vos attaques ont 25 % de chances de déclencher Moment of Courage sans réinitialiser votre compteur. Les attaques des unités héroïques alliées ont deux fois moins de chances de déclencher leur propre contrattaque de Moment of Courage."
+    },
+    "brightest-core": {
+      "description": "Quand Light Strike Array touche terre, elle projette 7 boules de feu vers les unités ennemies les plus proches qui se trouvent à portée d'attaque de Lina. Chaque boule de feu vole à la vitesse des projectiles d'attaque de Lina et attaque toutes les unités ennemies qu'elle traverse."
+    },
+    "dragon-wings": {
+      "description": "Dragon Slave gagne 100 de portée d'incantation. Toutes les 250 unités qu'il parcourt, il lance une instance de Light Strike Array de 50 % de rayon qui inflige 50 % de dégâts. Lorsque Dragon Slave est en utilisation secondaire, Lina le chevauche jusqu'à la position ciblée et elle est invulnérable et hors du monde jusqu'à son arrivée."
+    },
+    "smoldering-soul": {
+      "description": "Les attaques de Lina appliquent Slow Burn en fonction de leurs dégâts, avec 3 % de puissance par charge de Fiery Soul."
+    },
+    "splintered-bolt": {
+      "description": "Laguna Blade peut être apprise au niveau 1 et gagne +1 niveau max. Laguna Blade inflige 200 de dégâts supplémentaires. Son utilisation lance aussi 2 éclairs supplémentaires toutes les 0.4 secondes sur les unités ennemies qui ont le plus de PV dans un cône devant Lina. Les éclairs supplémentaires peuvent toucher la même cible si aucune autre cible n'est à proximité."
+    },
+    "porters-gauntlets": {
+      "description": "Dispose saisit toutes les unités dans un rayon de 250 unités autour de la cible et les maintient en l'air jusqu'à 4 s. Tant que vous les tenez, Throw remplace Dispose. Throw projette toutes les unités saisies jusqu'à la distance de projection de Dispose, augmentée de 600 unités. Les unités ennemies dans la zone d'atterrissage subissent le ralentissement et les dégâts de Dispose, plus 20 points de dégâts par unité ennemie projetée."
+    },
+    "royal-escort-sash": {
+      "description": "Bodyguard n'a plus besoin de cible pour être utilisée et devient une aura, qui s'applique à toutes les unités alliées à proximité dans un rayon de 400 autour de Marci. La protection est entièrement partagée et équivaut à 175 % de sa valeur de base. Les unités alliées peuvent regénérer la protection en infligeant des dégâts aux capitaines."
+    },
+    "springstep-boots": {
+      "description": "Unleash peut être apprise au niveau 1. Si Marci a amélioré Unleash, après avoir atterri avec Rebound, elle obtient un combo de Fury avec 50 % d'efficacité. Si Unleash est déjà active, sa durée est prolongée de 3 secondes."
+    },
+    "tempest-wraps": {
+      "description": "Unleash peut être apprise au niveau 1, puis gagne +1 niveau max. Chaque fois que Marci termine un combo, elle gagne 500 de vitesse de déplacement pendant 2.5 secondes. Cette vitesse bonus ignore la limite de vitesse de déplacement. Chaque impulsion d'Unleash qui touche une unité ennemie réduit de 2 secondes le temps de recharge restant des capacités de Marci autres que l'ultime."
+    },
+    "boomstick": {
+      "description": "En fin de course, Spear of Mars explose et inflige 150 % de ses dégâts aux unités ennemies dans un rayon de 600. L'explosion les repousse de 200 unités. Les unités touchées par Skewer sont projetées dans des directions aux hasard. Les capitaines touchés après que Spear of Mars a empalé son nombre maximal de capitaines explosent individuellement. Une unité ennemie ne peut être touchée que par une seule explosion par occurrence de Spear of Mars."
+    },
+    "colosseum": {
+      "description": "Arena of Blood dresse 2 murs concentriques. Chaque mur dispose de ses propres lances. Les bonus de tous les murs à l'intérieur desquels se trouve une unité se cumulent."
+    },
+    "legion-standard": {
+      "description": "Tant que Bulwark est active, 4 soldats invulnérables accompagnent Mars en formation. La formation alterne entre une ligne sur ses flancs, un carré autour de lui et un V derrière lui à chaque activation de Bulwark. Elle alterne également lorsque Mars utilise Spear of Mars ou God's Rebuke pendant que Bulwark est active. Une fois par seconde, chaque soldat attaque toutes les unités ennemies devant lui, leur inflige les dégâts d'attaque de Mars plus 75 points de dégâts, les repousse de 325 et les ralentit de 30 % pendant 1.0 s. Chaque unité ennemie n'est touchée que par un seul soldat par attaque. Les attaques des soldats ne peuvent pas infliger de coups critiques, de dégâts coniques, de vol de vie ni provoquer de déclenchement d'effets d'attaque."
+    },
+    "total-rebuke": {
+      "description": "Mars se téléporte au point ciblé par God's Rebuke et frappe devant et derrière lui avec God's Rebuke."
+    },
+    "moonlit-fletching": {
+      "description": "Tuer un Capitaine ou un Boss avec Sacred Arrow augmente de façon permanente les dégâts de Sacred Arrow de 4 %."
+    },
+    "moonstrider-saddle": {
+      "description": "Pendant Leap, Mirana est insensible aux effets négatifs et aux dégâts. À l'atterrissage, les unités alliées dans un rayon de 300 unités bénéficient aussi des bonus de Leap. Mirana et ces unités bénéficient de Moonlight Shadow et de 20 % de résistance à la magie tant que les bonus de Leap sont actifs. L'invisibilité de Moonlight Shadow prend effet au bout de 1.0 s. L'invisibilité est conservée après que la cible attaque ou lance un sort."
+    },
+    "starcallers-sight": {
+      "description": "Starstorm devient une capacité canalisée qui cible une zone jusqu'à 800 unités de distance. Pendant la canalisation, qui dure jusqu'à 4 s, un météore frappe une unité ennemie aléatoire dans la zone toutes les 0.25 s. Chaque cible secondaire de Starstorm ajoute un météore à chaque frappe."
+    },
+    "sunburst-quiver": {
+      "description": "Solar Flare peut être apprise au niveau 1 et son niveau maximal augmente de 1. Pendant Solar Flare, les attaques de Mirana et des unités alliées bénéficient de 50 % des bonus de dégâts magiques et de puissance des objets de Celestial Quiver."
+    },
+    "restless-round": {
+      "description": "Lorsque Dead Shot touche une unité ennemie, un fantôme surgit et tourne autour de l'endroit où elle a été touchée pendant 5 secondes maximum. Il disparait après un tour complet ou après avoir porté 2 coup(s) qui infligent les dégâts et la réduction au silence de The Calling aux unités ennemies ciblées. Chaque cible ennemie ne peut être attaquée qu'une seule fois par fantôme. 3 fantômes surgissent si un capitaine est touché. Nécessite la capacité The Calling."
+    },
+    "revenant-charm": {
+      "description": "The Calling ne forme plus d'anneau. À la place, ses fantômes se dressent sous forme d'esprits invulnérables qui traquent les unités ennemies à proximité, se déplaçant à une vitesse égale au rayon de The Calling. Chaque attaque d'un fantôme inflige les dégâts de The Calling et applique son silence et son ralentissement. Les fantômes durent aussi longtemps que The Calling et attaquent toutes les 1.75 secondes."
+    },
+    "veilwalkers-shroud": {
+      "description": "Pierce the Veil peut être apprise au niveau 1 et gagne +1 niveau max. Tant que Pierce the Veil est active, Muerta gagne 20 % de vitesse de déplacement et peut voler dans les airs. Chaque élimination prolonge Pierce the Veil de 0.10000 s, ou de 2 s pour les capitaines et les boss. La durée bonus est plafonnée à 200 % de la durée de base."
+    },
+    "false-prophets-manuscripts": {
+      "description": "False Promise peut être apprise au niveau 1. Quand False Promise prend fin sur une unité héroïque ou chaque fois qu'une unité héroïque alliée meurt puis qu'elle est réanimée, celle-ci gagne 15 % de vitesse de déplacement et 15 % d'amplification des dégâts jusqu'à la fin du niveau. Ces bonus sont cumulables. Oracle reçoit 1.5× ces bonus."
+    },
+    "fatespinners-threads": {
+      "description": "Les dégâts réduits par Fate's Edict sont également renvoyés à hauteur de 300 % du montant réduit, sous forme de dégâts magiques, à toutes les unités ennemies dans un rayon de 900 de l'unité alliée. Les dégâts de Purifying Flames sont renvoyés selon les valeurs normales de réduction des dégâts au lieu du montant total."
+    },
+    "flameweavers-spark": {
+      "description": "Chaque fois qu'Oracle utilise l'une de ses autres capacités, il utilise aussi Purifying Flames avec 90 % d'efficacité."
+    },
+    "wheel-of-fortune": {
+      "name": "La Roue de Fortune",
+      "description": "Fortune's End a 35 % de chances d'infliger un coup critique de 400 % de dégâts à toutes les unités ennemies touchées."
+    },
+    "autocannon": {
+      "description": "Mortimer Kisses peut être apprise au niveau 1 et son niveau maximal augmente de 1. Tant que Mortimer Kisses est active, Snapfire lance Scatterblast sur l'unité ennemie la plus proche dans un rayon de 565 toutes les 0.75 s."
+    },
+    "dragon-shells": {
+      "description": "Mortimer Kisses peut être apprise au niveau 1. Scatterblast gagne 2 charges. Les unités ennemies touchées sont repoussées de 300 unités et brulées par le magma de Mortimer Kisses pendant toute la durée des flaques."
+    },
+    "spread-shooter": {
+      "description": "Les attaques de Lil' Shredder tirent également sur 2 cibles ennemies supplémentaires."
+    },
+    "drum-magazine": {
+      "description": "Quand Take Aim est actif, chaque tir de Sniper accorde 50 de vitesse d'attaque supplémentaire pendant la durée de la capacité. Cet effet peut se cumuler."
+    },
+    "flak-bombs": {
+      "description": "Les unités ennemies qui meurent sous l'effet de Shrapnel explosent. Ce faisant, elles étourdissent les unités ennemies dans un rayon de 325 unités pendant 1.0 s et leur infligent 50 % des dégâts de Shrapnel qu'elles ont subis."
+    },
+    "training-scope": {
+      "description": "Assassinate peut être apprise au niveau 1 et gagne +1 niveau max. Assassinate traverse la cible et frappe une zone en forme de cone derrière celle-ci, ce qui inflige 60 % de ses dégâts à toute unité s'y trouvant. Chaque capitaine tué par Assassinate (avec un maximum de 5 capitaines éliminés par niveau) accorde de façon permanente à Sniper +3 d'agilité, +30 de dégâts d'Assassinate et 5 % de réduction du délai d'utilisation de la capacité jusqu'à un plafond de 5."
+    },
+    "frenzied-whistle": {
+      "description": "Après avoir atteint sa cible, Charge of Darkness se relance automatiquement sur une unité ennemie valide aléatoire située à une distance d'au moins 2000 (ou sur l'unité ennemie valide la plus éloignée si aucune n'est aussi loin), tant que Spirit Breaker dispose de suffisamment de mana. Chaque relance coute la même quantité de mana que Charge of Darkness, jusqu'à 2 charges supplémentaires. Chaque charge supplémentaire augmente la vitesse de déplacement de Spirit Breaker de 25 jusqu'à la fin de l'enchainement."
+    },
+    "imperators-regalia": {
+      "description": "Pour chaque tranche de 480 unités parcourues sous l'effet de Bulldoze, Spirit Breaker laisse derrière lui un Spirit Clone. La première fois qu'une unité ennemie s'approche à moins de 190 unités d'un clone, celui-ci applique une instance de Greater Bash avec 65 % d'efficacité à toutes les unités ennemies situées dans un rayon de 500 unités, puis meurt. Durée max. des clones : 40 s."
+    },
+    "bombastic-ordnance": {
+      "description": "Les Proximity Mines peuvent être apprises au niveau 1 et gagnent +1 niveau max. Lorsque les Techies marchent à moins de 50 unités d'une de leurs Proximity Mines, celle-ci explose instantanément et les propulse de 450 unités vers l'avant. La zone de l'explosion est réduite à 100 % de la normale, et les unités ennemies prises à l'intérieur sont repoussées de 350 unités loin de la mine."
+    },
+    "cluster-charge": {
+      "description": "Quand une Sticky Bomb explose, elle libère 2 Sticky Bombs supplémentaires, infligeant chacune 50 % de dégâts en moins."
+    },
+    "medic-spring": {
+      "description": "Blast Off! gagne 400 de portée d'incantation. Pendant son lancement, faites un clic droit sur des unités héroïques alliées dans un rayon de 300 de portée pour les embarquer, ou demandez aux membres de votre équipe de faire un clic droit sur les Techies pour monter à bord. Utilisez Launch pour mettre fin à la préparation plus tôt. Les unités alliées embarquées sont transportées avec eux. À l'atterrissage, les Techies, les unités alliées transportées et les unités alliées prises dans l'explosion récupèrent des PV à hauteur de 50 % des dégâts de Blast Off!."
+    },
+    "spare-coil": {
+      "description": "Le rayon d'explosion de Reactive Tazer est augmenté de 200 et l'explosion électrocute périodiquement les unités ennemies à proximité dans le rayon d'explosion de Reactive Tazer toutes les 1.0 seconde(s). Reactive Tazer peut aussi cibler le sol pour placer une bobine Tesla qui électrocute les adversaires et dure deux fois plus longtemps que la durée de Reactive Tazer, puis explose à son expiration."
+    },
+    "barbed-plate": {
+      "description": "Chakram peut être apprise au niveau 1. Tous les 10 cumuls actifs de Reactive Armor, un chakram miniature orbite autour de Timbersaw. Il inflige aux unités ennemies sur son passage 50 % des dégâts de passage de Chakram sous forme de dégâts purs. Chaque chakram peut toucher une même unité ennemie une fois toutes les 0.5 s."
+    },
+    "lifeline-chain": {
+      "description": "L'utilisation de Timber Chain accorde à Timbersaw une protection égale à 125 % des dégâts de Timber Chain pendant 13 secondes. De plus, Timber Chain peut cibler les unités héroïques alliées, leur accordant également la protection."
+    },
+    "warped-saw": {
+      "description": "Chakram peut être apprise au niveau 1 et gagne +1 niveau max. L'apprentissage accorde Twisted Chakram, une capacité qui lance un second Chakram indépendant sur une trajectoire courbe qui revient vers Timbersaw. Les unités ennemies sur son passage subissent des dégâts et sont ralenties."
+    },
+    "whirlwind-rig": {
+      "description": "Timber Chain provoque le déclenchement de Whirling Death à 65 % de puissance quand elle accroche un arbre, puis à nouveau à l'arrivée de Timbersaw."
+    },
+    "hypnotic-salts": {
+      "description": "Battle Trance peut être apprise au niveau 1 et gagne +1 niveau max. Quand Troll Warlord élimine une unité ennemie pendant Battle Trance, la durée de la capacité augmente de 0.1 s, ou de 2 s pour les capitaines et les boss. La durée bonus est plafonnée à 200 % de la durée de base."
+    },
+    "rage-band": {
+      "description": "Fervor conserve 50 % de ses charges quand Troll Warlord change de cible. Quand sa cible sous l'effet de Fervor meurt, il lance une attaque à distance par charge de Fervor. Chaque attaque vise une unité ennemie différente choisie au hasard à portée d'attaque et inflige 50 % de dégâts."
+    },
+    "trick-hatchets": {
+      "description": "Après le passage en forme à distance, la première attaque de Troll Warlord lance aussi une Whirling Axe (à distance) sur chacune des unités ennemies sélectionnées au hasard, jusqu'à 2 unités différentes dans un rayon de 875. Après le passage au corps à corps, sa première attaque lance une Whirling Axe (corps à corps) qui tournoie autour de lui. Temps de recharge : 2.25 s"
+    },
+    "bear-scouts-sash": {
+      "description": "Fury Swipes peut être lancée pour 50 points de mana avec un temps de recharge de 20 s. Elle invoque 3 oursons invulnérables pendant 10 s. Les oursons attaquent les unités ennemies proches et appliquent Fury Swipes, infligeant 35 % des dégâts supplémentaires de Fury Swipes d'Ursa."
+    },
+    "dirty-claws": {
+      "description": "Earthshock applique 2 charge(s) de Fury Swipes à chaque unité ennemie à laquelle elle inflige des dégâts, puis inflige des dégâts magiques supplémentaires égaux aux dégâts supplémentaires de Fury Swipes sur cette unité. Earthshock bénéficie de 50 % de vol de vie pour les sorts."
+    },
+    "rampage-paws": {
+      "description": "Enrage peut être apprise au niveau 1 et son niveau maximal augmente de 1. Lorsqu'Enrage est utilisée, Ursa déclenche une instance d'Earthshock à sa position, puis à nouveau toutes les 1.0 s tant qu'elle est active. Earthshock conserve ses dégâts, son ralentissement et son rayon actuels et ne coute pas de mana."
+    },
+    "sharp-shredders": {
+      "description": "Tant qu'Overpower est active, éliminer une unité ennemie réinitialise la durée d'Overpower et confère 1 attaque(s) supplémentaire(s) d'Overpower."
+    },
+    "miasma-fang": {
+      "description": "Une fois toutes les 5 s, quand une unité ennemie affectée par Venomous Gale meurt, un anneau de Poison Nova se propage depuis le point où elle est morte jusqu'à 500 unités. Les unités ennemies touchées subissent chaque seconde des dégâts magiques équivalents aux dégâts par occurrence de Venomous Gale et perdent 15 % de résistance à la magie pendant 7 s."
+    },
+    "nesting-urn": {
+      "description": "Quand vous lancez Plague Ward, les autres Plague Wards dans un rayon de 200 unités sont absorbées par une Plague Ward supérieure. Sa durée est réinitialisée et elle bénéficie de 85 % de leurs PV max. combinés et de 85 % de leurs dégâts combinés."
+    },
+    "serpent-locket": {
+      "description": "Les attaques des unités alliées sous l'effet de Snakekiss infligent instantanément 40 % des dégâts restants de Poison Sting sur la cible et consomment cet effet. Si la cible n'est pas affectée par Poison Sting, l'attaque lui applique cet effet. Snakekiss effectue également une dissipation forte des 1 prochains effets négatifs appliqués à sa cible par des unités ennemies, puis prend fin."
+    },
+    "spiteblood-gland": {
+      "description": "Noxious Plague peut être apprise au niveau 1 et son niveau maximal augmente de 1. Toutes les 6 s, quand Venomancer perd plus de 30 % de ses PV max. en 2.0 s, il transmet Noxious Plague à l'unité qui l'a attaqué. Cette peste inflige 50 % de ses dégâts à l'impact et de ses dégâts par seconde. Venomancer subit 20 % de dégâts en moins de la part des unités ennemies affectées par sa Noxious Plague."
+    },
+    "aether-echoes": {
+      "description": "Astral Step peut être apprise au niveau 1. Chaque fois que Void Spirit se téléporte, y compris avec Astral Step ou Dissimilate, il laisse un Aether Remnant au point de départ et au point d'arrivée, face à face. Ces Remnants durent 4 s et bénéficient de 70 % des dégâts et de la durée d'attraction d'Aether Remnant. Nécessite d'avoir appris Aether Remnant."
+    },
+    "dimensional-blade": {
+      "description": "Astral Step peut être apprise au niveau 1 et son niveau maximal augmente de 1. Après avoir lancé Astral Step, Void Spirit infligent des dégâts coniques sur 700 unités devant lui avec ses 3 prochaines attaques. Toutes les unités ennemies dans le cône sont touchées et marquées par Astral Step."
+    },
+    "reverberating-gloves": {
+      "description": "Tant que la protection de Resonant Pulse est active, Void Spirit gagne un bonus de vitesse d'attaque égal à 50 % de la capacité initiale de la protection, même si celle-ci subit des dégâts."
+    },
+    "rift-aid-kit": {
+      "description": "Augmente la durée de la phase de Dissimilate à 1.5 secondes. Void Spirit peut charger dans Dissimilate les unités alliées situées dans un rayon de 350 unités. De plus, ouvre un portail à côté de chaque unité héroïque alliée qui n'est pas à proximité. Les unités alliées chargées voyagent avec lui jusqu'au portail de sortie et, en sortant, reçoivent toutes un soin équivalent à 65 % des dégâts de Dissimilate."
+    },
+    "behemoths-sinew": {
+      "description": "Les dégâts de Powershot augmentent de façon permanente de 8 points si une unité d'élite, un capitaine ou un boss meurt dans les 3 s après avoir été touché par Powershot."
+    },
+    "bladed-fletchettes": {
+      "description": "Windrun est maintenant une aura globale qui affecte toutes les unités héroïques alliées. Chaque fois que Windranger ou une unité alliée sous l'effet de Windrun esquive une attaque, elle tire une flèche dans le dos de l'unité attaquante, infligeant 70 % des dégâts d'attaque et appliquant les modificateurs d'attaque."
+    },
+    "scattering-prism": {
+      "description": "Lancez Focus Fire sur l'unité porteuse pour déclencher Whirlwind. Elle tire alors sur plusieurs unités ennemies au hasard dans son rayon d'attaque + 150, au lieu d'une seule cible. Whirlwind lance un nombre fixe d'attaques par seconde, ne peut toucher une même unité ennemie qu'une fois tous les 4 tirs et cible en priorité les unités héroïques. Whirlwind dure 75 % de la durée de Focus Fire."
+    },
+    "sunbreeze-twine": {
+      "description": "Pour chaque cible touchée par Shackleshot, y compris la cible principale, Windranger gagne 20 % d'amplification des dégâts pendant 8 s. Les creeps et les arbres confèrent 10 % du bonus."
+    }
+  }
+}

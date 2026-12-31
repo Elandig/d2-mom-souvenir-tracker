@@ -10,6 +10,8 @@ The tracker recognizes 184 bundled souvenirs. After a game update, check **Grid 
 
 Heroes are ranked by the total number of missing exclusives and shared souvenirs in their main and flex pools. Ties favor more missing exclusives, then more shared items in the main pool.
 
+The tracker starts in your browser’s language. The language selector saves your preference without changing your collection. Souvenir names match the game. Descriptions use Valve’s translations where available and tracker translations for the rest.
+
 Images are processed on your device. This browser’s localStorage holds progress, custom mappings and small icon crops for local souvenirs. Full screenshots and photos are never stored by the tracker.
 
 ## Development
@@ -30,7 +32,10 @@ The catalogue and images are bundled. To refresh them, use Python with Beautiful
 ```sh
 python3 scripts/extract.py /path/to/catalogue.mhtml
 python3 scripts/order.py "/path/to/dota 2 beta"
+python3 scripts/localize.py "/path/to/dota 2 beta"
 ```
+
+Keep supplemental descriptions in `src/descriptions/` keyed by souvenir ID. Refreshing game data leaves them intact. Official descriptions always take priority.
 
 ## License
 

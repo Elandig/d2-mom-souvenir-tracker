@@ -1,0 +1,735 @@
+{
+  "mode": "Circo de la Locura",
+  "achievement": "Consigue todos los Souvenirs",
+  "heroes": {
+    "Bex & Bogg": "Bex y Bogg"
+  },
+  "items": {
+    "admirals-cutlass": {
+      "name": "Alfanje del Almirante",
+      "description": "Tu siguiente ataque inflige 35 + un 150 % de tu fuerza como daño adicional y tiene un 150 % de daño por Hendidura en un área de 775 de largo y 550 de ancho. Tiempo de recarga: 10.0 s. En inglés: Admiral's Cutlass ."
+    },
+    "aggrons-lucky-tibia": {
+      "name": "Tibia de la Suerte de Aggron",
+      "description": "Tras lanzar una habilidad, esta tiene un 25 % de probabilidad de restablecerse. En inglés: Aggron's Lucky Tibia ."
+    },
+    "aiushthas-pendant": {
+      "name": "Colgante de Aiushtha",
+      "description": "Al matar a una unidad, hay un 25 % de probabilidad de que regrese como una unidad aliada no controlable con un 25 % de vida adicional y 20 de velocidad de movimiento adicional. La unidad revivida vive durante 10 s. En inglés: Aiushtha's Pendant ."
+    },
+    "axe": {
+      "name": "Hacha",
+      "description": "Cada 5 veces que ataques o recibas ataques, giras e infliges un 50 % de tu daño de ataque como daño puro a los enemigos en un radio de 275 unidades. En inglés: Axe ."
+    },
+    "aziyog-scythe": {
+      "name": "Guadaña de Aziyog",
+      "description": "Matar a un enemigo otorga Hendidura, que aumenta 35 unidades por cada enemigo eliminado (4 veces en el caso de los capitanes). Cada ampliación dura 8 s. Los ataques cuerpo a cuerpo provocan Hendidura con un 40 % del daño. En inglés: Aziyog Scythe ."
+    },
+    "azwraiths-spear": {
+      "name": "Lanza de Azwraith",
+      "description": "Tus ataques tienen un 40 % de probabilidad de crear una ilusión que ataca a tu objetivo durante 7 s. Las ilusiones infligen un 40 % de daño y reciben un 300 % de daño. Las ilusiones tienen un 9 % de probabilidad de crear ilusiones con la mitad de duración. Pueden existir hasta 6 ilusiones a la vez. En inglés: Azwraith's Spear ."
+    },
+    "ball-of-light": {
+      "name": "Bola de Luz",
+      "description": "Invoca un espíritu cada 2 s, hasta un máximo de 3. Los espíritus explotan al chocar contra capitanes, infligiendo 125 + un 20 % de tus atributos combinados como daño, y atraviesan a las unidades normales infligiendo un 50 % de su daño de explosión. En inglés: Ball of Light ."
+    },
+    "bright-feather": {
+      "name": "Pluma Brillante",
+      "description": "Al lanzar una habilidad con unidad como objetivo, se desata un rayo de 1000 unidades en la dirección en la que estás mirando, que inflige 60 + 100 % de tu fuerza como daño mágico por segundo a los enemigos y cura 30 + 50 % de tu fuerza como vida por segundo a los aliados. El rayo dura 3 s y tiene un tiempo de recarga de 7 s. En inglés: Bright Feather ."
+    },
+    "calming-mask": {
+      "name": "Máscara Calmante",
+      "description": "Permanecer sin moverte, atacar ni lanzar habilidades durante 0.5 s te convierte en un Guardián Sanador. Mientras eres un guardián, tú y los aliados en un radio de 400 unidades os curáis un 4 % de vuestra vida máxima por segundo. En inglés: Calming Mask ."
+    },
+    "chaotic-sacrifice": {
+      "name": "Sacrificio Caótico",
+      "description": "Al empezar una fase, al morir o cuando muere un héroe aliado, invocas un gólem controlable que dura 360 s. El gólem tiene 500 de vida máxima, 5 de regeneración de vida y 8 de armadura, e inflige 50 de daño de ataque. En inglés: Chaotic Sacrifice ."
+    },
+    "circlet-of-the-omniscience": {
+      "name": "Tiara de la Omnisciencia",
+      "description": "Curar a una unidad inflige a los enemigos en un radio de 450 unidades daño mágico equivalente al 75 % de la curación. La regeneración de vida adicional también cuenta como curación. En inglés: Circlet of the Omniscience ."
+    },
+    "claszureme-cloak": {
+      "name": "Capa de Claszureme",
+      "description": "Otorga un 20 % de probabilidad de obtener movimiento en fase, invulnerabilidad y 1000 de velocidad de movimiento durante 1.5 s al recibir daño, una vez cada 5 s. En inglés: Claszureme Cloak ."
+    },
+    "explosive-boots": {
+      "name": "Botas Explosivas",
+      "description": "Coloca una Mina de Proximidad cada 1000 unidades que te muevas. Las minas se arman tras 1 s y explotan cuando un enemigo se acerca a 175 unidades de ellas, infligiendo 200 de daño mágico a los enemigos en un radio de 300 unidades. Los enemigos alcanzados reciben un efecto negativo acumulable de reducción de la resistencia a la magia del 10 % durante 5 s. En inglés: Explosive Boots ."
+    },
+    "fishing-pole": {
+      "name": "Caña de Pescar",
+      "description": "Bloquea 20 de daño físico de cada ataque. Cada 600 de daño que recibes te aplica una disipación fuerte. Si matas a un capitán, o si un capitán muere con uno de tus efectos negativos aplicado, aparece un pescado. Al comerte el pescado, consigues permanentemente 5 de alcance de ataque y 2 de bloqueo de daño. En inglés: Fishing Pole ."
+    },
+    "flightless-tachi": {
+      "name": "Tachi de los No Voladores",
+      "description": "Los ataques aplican un sangrado acumulable a los enemigos que inflige un 4 % del daño del ataque original como daño físico por segundo durante 7 s. En inglés: Flightless Tachi ."
+    },
+    "frogling-bell": {
+      "name": "Campana de Ranita",
+      "description": "Lanzar un hechizo o aplicar un efecto positivo a un aliado invoca una ranita durante 10 s que toca una canción cada 2 s. Cada nueva ranita toca la siguiente canción por turnos: Arremetida Barrigona: inflige 30 de daño mágico a los enemigos cercanos y otorga a los héroes aliados un 25 % del daño de ataque como daño mágico adicional y un 8 % de amplificación de hechizos. Frenesí de Pies Calientes: otorga a los aliados un 12 % de velocidad de movimiento y un 75 % de resistencia a la ralentización. Elixir Isleño: cura 40 a los héroes aliados. En inglés: Frogling Bell ."
+    },
+    "frostburn-skull": {
+      "name": "Calavera de Escarcha Tóxica",
+      "description": "Infligir daño mágico o puro a un enemigo le aplica una acumulación de Congelación durante 4 s. El efecto negativo inflige 10 de daño base, y cada acumulación ralentiza un 3 % e inflige un 10 % de tu inteligencia como daño mágico adicional por segundo. En inglés: Frostburn Skull ."
+    },
+    "fundamental-threads": {
+      "name": "Hilos Fundamentales",
+      "description": "Te vinculas automáticamente a los 1 héroes aliados más cercanos en un radio de 600 unidades, otorgando un 8 % de velocidad de movimiento adicional a ambos. Cuando restauras vida o maná, la unidad vinculada recibe un 40 % de esa cantidad. El vínculo se rompe cuando la unidad aliada se aleja a más de 1000 de distancia. En inglés: Fundamental Threads ."
+    },
+    "gatling-core": {
+      "name": "Núcleo Multicañón",
+      "description": "Obtienes una acumulación de 20 de velocidad de ataque cada vez que atacas (hasta un máximo de 10). Moverte elimina todas las acumulaciones. En inglés: Gatling Core ."
+    },
+    "gorgons-gem": {
+      "name": "Gema de la Gorgona",
+      "description": "Un 100 % de tu fuerza base se convierte en inteligencia. El maná se convierte en una barrera contra todo daño. Los hechizos restauran maná equivalente al 15 % del daño que infligen. En inglés: Gorgon's Gem ."
+    },
+    "grand-magus-staff": {
+      "name": "Bastón del Gran Magus",
+      "description": "Cuando tú o una unidad aliada en un radio de 800 unidades lanzáis una habilidad, obtienes 1 de Curiosidad durante 10 s. Al matar a un capitán con una habilidad, obtienes 1 de Curiosidad permanentemente. Cada curiosidad concede 1 de daño de ataque base, un 0.5 % de duración de los efectos positivos y negativos y una bonificación de 2 de área de efecto. En inglés: Grand Magus Staff ."
+    },
+    "gummy-vitamin": {
+      "name": "Vitamina de Gominola",
+      "description": "Al atacar a un enemigo, invoca 1 zombi(s) que inflige(n) 20 + un 10 % de tu fuerza como daño y dura(n) 4 s. En inglés: Gummy Vitamin ."
+    },
+    "jaw-of-the-vile": {
+      "name": "Mandíbula del Vil",
+      "description": "Otorga un 18 % de robo de vida. Obtienes permanentemente 1 de vida máxima por cada 10 creeps que mates y 10 de vida máxima por cada capitán que mates. En inglés: Jaw of the Vile ."
+    },
+    "keen-beacon": {
+      "name": "Baliza Ingeniosa",
+      "description": "Cada vez que lances 3 hechizos, aparecen 2 torretas a tu alrededor. Al caer, infligen 50 de daño mágico a los enemigos en un radio de 250 unidades y hacen que retrocedan. Las torretas disparan un misil cada 1 s durante 9 s. Los misiles infligen 40 + 50 % de tu inteligencia como daño mágico y un 50 % de esa cantidad a los enemigos en un radio de 200 unidades. En inglés: Keen Beacon ."
+    },
+    "kings-pincer": {
+      "name": "Pinza del Rey",
+      "description": "Aplicar un efecto negativo a un enemigo le inyecta veneno durante 6 s. Los enemigos envenenados explotan al morir, infligiendo 50 + 20 % de tus atributos combinados como daño mágico a los enemigos en un radio de 400 unidades. En inglés: King's Pincer ."
+    },
+    "lightning-generals-hat": {
+      "name": "Sombrero del General de los Rayos",
+      "description": "Tras lanzar una habilidad, tus 3 ataques siguientes infligirán daño en un radio de 300 equivalente al 10 % de tu maná máximo. En inglés: Lightning General's Hat ."
+    },
+    "loomkeepers-chausses": {
+      "name": "Calzas del Tejedor",
+      "description": "Pulsa la tecla de objeto neutral para obtener la velocidad de movimiento máxima y volverte invisible durante 4 s. Atravesar unidades inflige 150 de daño mágico a cada enemigo al que toques. Tiempo de recarga: 9 s. En inglés: Loomkeeper's Chausses ."
+    },
+    "nightsilver-glaive": {
+      "name": "Guja de Nightsilver",
+      "description": "Tus ataques lanzan gujas que rebotan 3 veces entre los enemigos en un alcance de 500, infligiendo un 50 % menos de daño por rebote. En inglés: Nightsilver Glaive ."
+    },
+    "nishai-totem": {
+      "name": "Tótem de Nishai",
+      "description": "Lanzar una habilidad aturde a los enemigos que estén a 350 de distancia máxima durante 1.1 s y les inflige 90 de daño. Los enemigos a los que mates con tus habilidades salen volando, infligiendo 100 + 50 % de tu fuerza como daño mágico a los enemigos que atraviesen y aturdiéndolos durante 1.1 s. En inglés: Nishai Totem ."
+    },
+    "nothl-spear": {
+      "name": "Lanza de Nothl",
+      "description": "Dejas de tener maná. Tus habilidades tienen un coste de vida de 1.5 veces su coste de maná. Tu vida se regenera una cantidad equivalente al 4 % de tu fuerza. Tus ataques queman a los enemigos, infligiéndoles 12 de daño mágico por segundo durante 8 s. Cada ataque añade una acumulación. En inglés: Nothl Spear ."
+    },
+    "old-pebble": {
+      "name": "Guijarro Viejo",
+      "description": "Al conseguirlo y siempre que completes una fase de combate, te vuelves un 7 % más grande, lo que te otorga permanentemente 1 de armadura, 20 de daño de ataque base y 4 de velocidad de movimiento, pero te hace perder un 5 % de velocidad de ataque. En inglés: Old Pebble ."
+    },
+    "olympian-gauntlets": {
+      "name": "Guanteletes Olímpicos",
+      "description": "Tus ataques tienen una probabilidad del 50 % de liberar un Arco Eléctrico que inflige 10 + un 50 % de tu inteligencia como daño mágico y salta de un enemigo a otro un máximo de 6 veces en un radio de 450 unidades. En inglés: Olympian Gauntlets ."
+    },
+    "oyo-malt-draught": {
+      "name": "Trago de Malta de Oyo",
+      "description": "Obtienes un 20 % de resistencia a efectos negativos. Alterna entre una bonificación de velocidad de movimiento del 25 % y una ralentización de velocidad de movimiento del 10 % cada 1 s. Cuando tienes menos de un 25 % de vida, obtienes un 2 % de regeneración de vida máxima. En inglés: Oyo Malt Draught ."
+    },
+    "paragons-hammer": {
+      "name": "Martillo del Dechado",
+      "description": "Tus ataques contra enemigos infligen un 20 % de tu daño de ataque como daño puro adicional y otorgan una acumulación de Celo. Mientras tengas Celo, puedes atacar a los aliados para consumir una acumulación y curarlos por un 75 % de tu daño de ataque. En inglés: Paragon's Hammer ."
+    },
+    "phoenix-ash": {
+      "name": "Ceniza de Fénix",
+      "description": "Al morir, te conviertes en un sol ardiente que quema a los enemigos cercanos, infligiéndoles 40 + un 100 % de tu fuerza como daño mágico por segundo. Tras 6 s, el sol explota, aturdiendo a los enemigos cercanos durante 1.5 s y reviviéndote con la vida y el maná al máximo y las habilidades restablecidas. El sol tiene 10 marcas de vida. Solo se puede activar una vez por fase. En inglés: Phoenix Ash ."
+    },
+    "razzils-midas-tonic": {
+      "name": "Tónico de Midas de Razzil",
+      "description": "Al matar a una unidad, aparece una bolsa de oro que concede entre 2 y 5 de oro. En inglés: Razzil's Midas Tonic ."
+    },
+    "rigwarls-backplate": {
+      "name": "Espaldar de Rigwarl",
+      "description": "Recibes un 10 % menos de daño por los costados y un 25 % menos de daño por la espalda. Cada 3 s y cada vez que recibas 200 de daño por la espalda, se libera una Lluvia de Espinas que inflige 40 de daño físico a los enemigos en un radio de 650 unidades. Cada impacto añade 15 de daño a las Lluvias de Espinas posteriores en ese enemigo durante 14 s, hasta un máximo de 400. En inglés: Rigwarl's Backplate ."
+    },
+    "rizzraks-saw": {
+      "name": "Sierra de Rizzrak",
+      "description": "Lanzar una habilidad hace girar filos extremadamente afilados a tu alrededor, infligiendo 100 + 10 veces tu armadura como daño puro a los enemigos en un radio de 325 unidades y talando árboles, con 16 de daño adicional por árbol. Recibir un ataque otorga una acumulación de Armadura Reactiva durante 10 s, hasta un máximo de 10 acumulaciones. Cada acumulación otorga 1 de armadura y 0.5 de regeneración de vida. En inglés: Rizzrak's Saw ."
+    },
+    "rune-cache": {
+      "name": "Alijo de Runas",
+      "description": "Obtienes el efecto de una Runa de Poder al azar con un 100 % de efectividad al inicio de cada fase y cada 50 s. En inglés: Rune Cache ."
+    },
+    "shadow-priests-chasuble": {
+      "name": "Casulla del Sacerdote Sombrío",
+      "description": "Cuando tú o un aliado en un radio de 700 unidades recibís más de 200 de daño de golpe, liberas una Onda Sombría hacia esa unidad que rebota hasta 5 veces. Los aliados alcanzados se curan 125 y los enemigos alcanzados reciben 125 de daño físico. Los aliados alcanzados obtienen 4 de armadura y los enemigos alcanzados pierden 4 de armadura durante 5 s. En inglés: Shadow Priest's Chasuble ."
+    },
+    "shodo-tanto": {
+      "name": "Tanto de los Shodo",
+      "description": "Marca al enemigo con más vida en un radio de 700 unidades durante 10.0 s. Atacar al objetivo marcado le inflige un 175 % de daño crítico y lo aturde durante 0.6 s, así como a todos los enemigos en un radio de 250 unidades. La siguiente marca se aplica tras 4 s. En inglés: Shodo Tanto ."
+    },
+    "shopkeepers-favor": {
+      "name": "Favor del Tendero",
+      "description": "Las primeras renovaciones (2) de la tienda en cada fase son gratuitas y no aumentan el precio de renovación. En inglés: Shopkeeper's Favor ."
+    },
+    "side-gunner": {
+      "name": "Artillero Lateral",
+      "description": "Obtienes 1 artillero(s) lateral(es) que ataca(n) a los enemigos con tu ataque cada 1.5 s. En inglés: Side Gunner ."
+    },
+    "skeletal-grimoire": {
+      "name": "Grimorio Esquelético",
+      "description": "Por cada enemigo eliminado, aparece un guerrero esqueleto o un esqueleto arquero durante 10 s. Los esqueletos luchan por su cuenta y no se pueden controlar. Los guerreros esqueletos tienen 200 de vida e infligen 30 de daño. Los esqueletos arqueros tienen 150 de vida e infligen 25 de daño. Esqueltos máximos: 20. En inglés: Skeletal Grimoire ."
+    },
+    "slom-whistle": {
+      "name": "Silbato de Slom"
+    },
+    "slyraks-heart": {
+      "name": "Corazón de Slyrak",
+      "description": "Tras matar a 20 enemigos, te transformas en un dragón a distancia durante 15 s. Mientras eres un dragón, obtienes 35 de velocidad de movimiento, 300 de alcance de ataque y 150 de alcance de lanzamiento de habilidades. Además, tus ataques infligen un 35 % de daño en área a los enemigos en un radio de 275 unidades. En inglés: Slyrak's Heart ."
+    },
+    "snowball-from-cobalt": {
+      "name": "Bola de Nieve de Cobalto",
+      "description": "Los enemigos en un radio de 350 unidades quedan ralentizados un 10 %, pierden 40 de velocidad de ataque y reciben un 10 % más de daño físico. Tus ataques tienen un 20 % de probabilidad de lanzar un Puñetazo de Morsa con un impacto crítico del 250 %, y un 5 % de probabilidad de lanzar una Patada de Morsa con un impacto crítico del 150 %. En inglés: Snowball from Cobalt ."
+    },
+    "spectral-prowlers": {
+      "name": "Merodeadores Espectrales",
+      "description": "Obtienes movimiento en fase permanente y un 20 % de velocidad de movimiento. Al moverte, dejas un rastro espectral que dura 1 s. Los aliados sobre el rastro obtienen movimiento en fase y la misma velocidad de movimiento. Los enemigos sobre el rastro reciben 20 + un 50 % de tu agilidad como daño puro por segundo. En inglés: Spectral Prowlers ."
+    },
+    "staff-of-the-scion": {
+      "name": "Bastón del Vástago",
+      "description": "Cada 1.2 s, lanza un Proyectil Arcano al enemigo más cercano en un radio de 1200 unidades. El proyectil inflige 25 + 150 % de tu inteligencia como daño mágico. En inglés: Staff of the Scion ."
+    },
+    "stormcrafters-armor": {
+      "name": "Armadura del Creatormentas",
+      "description": "Recibir más daño que un 15 % de tu vida máxima empuja a los enemigos en un radio de 400 unidades hasta 50 unidades más allá de ese alcance y les inflige un 100 % de esa cantidad más un 300 % de tu inteligencia como daño mágico. Te vuelves invulnerable durante 0.4 s. En inglés: Stormcrafter's Armor ."
+    },
+    "strygwyrs-tooth": {
+      "name": "Diente de Strygwyr",
+      "description": "Te cura un 1 % de vida máxima al matar a una unidad. Lanzar tu primera habilidad dibuja un Rito de Sangre con un radio de 600 en su objetivo. Tras 2.6 s, inflige 150 + un 10 % de tu vida actual como daño puro a los enemigos que estén dentro. Tiempo de recarga: 10 s. En inglés: Strygwyr's Tooth ."
+    },
+    "trample-claws": {
+      "name": "Garras de Pisoteo",
+      "description": "Moverte 350 unidades inflige a los enemigos cercanos un 60 % de tu daño de ataque en un área de efecto de 300. En inglés: Trample Claws ."
+    },
+    "ultimyr-hellchains": {
+      "name": "Cadenas Infernales de Ultimyr",
+      "description": "Aplicar un efecto negativo a un enemigo le aplica Ataduras Funestas durante 8 s. Cuando infliges daño a un enemigo que esté afectado por Ataduras Funestas, todos los demás enemigos a los que hayas aplicado Ataduras Funestas reciben un 15 % de ese daño. En inglés: Ultimyr Hellchains ."
+    },
+    "unicycle": {
+      "name": "Monociclo",
+      "description": "Pulsa la tecla de objeto neutral para subirte a un monociclo. Mientras montas, giras bruscamente hacia donde hagas clic, puedes seguir atacando y lanzando hechizos, y atraviesas a los enemigos infligiendo 200 de daño mágico a cada enemigo al que golpees. Pulsa la tecla de objeto neutral, «Cancelar acción actual» o «Mantener la posición» para bajarte. En inglés: Unicycle ."
+    },
+    "veil-of-avernus": {
+      "name": "Velo del Averno",
+      "description": "El 20 % de tu vida máxima se convierte en una barrera contra todo daño. Cada 22 s, recibes una disipación fuerte y una nueva barrera. Cuando se agota por completo o se sustituye una barrera, explota e inflige un daño equivalente al 80 % del máximo de la barrera a los enemigos en un radio de 675. En inglés: Veil of Avernus ."
+    },
+    "voodoo-staff": {
+      "name": "Bastón Vudú",
+      "description": "Lanzar tu habilidad definitiva invoca un Guardián de la Muerte en tu ubicación durante 7 s. El guardián ataca a los enemigos cercanos infligiendo 75 de daño puro, y sus ataques rebotan hasta 6 veces entre enemigos en un radio de 575 unidades. Tiempo de recarga: 20 s. En inglés: Voodoo Staff ."
+    },
+    "xins-flame": {
+      "name": "Llama de Xin",
+      "description": "Los enemigos en un radio de 300 unidades a tu alrededor reciben un 50 % de tu atributo principal como daño mágico por segundo. Cuando te teletransportas o te desplaza un hechizo u objeto aliado, dejas un Remanente de Fuego de ti mismo que dura 60 s. Haz clic derecho en el remanente para lanzarte hacia él y explotar en un radio de 450 unidades. Todos los enemigos que atravieses y los que queden atrapados en la explosión reciben un 500 % de tu atributo principal como daño mágico. En inglés: Xin's Flame ."
+    },
+    "yurneros-katana": {
+      "name": "Katana de Yurnero",
+      "description": "Tus ataques tienen una probabilidad del 15 % de activar Impacto Crítico, que inflige el 100 % + el 1 % de daño por punto de agilidad. Tu próximo ataque activa un Tajo Rápido durante 2 s que te otorga 50 de velocidad de ataque. Cada ataque de Tajo Rápido activa Impacto Crítico. Eres invulnerable durante 0.3 s tras finalizar. Tiempo de recarga: 15 s. En inglés: Yurnero's Katana ."
+    },
+    "zarukina-cape": {
+      "name": "Capa de Zaru'Kina",
+      "description": "Cada ataque concede una acumulación que otorga un 6 % de velocidad de movimiento y un 3 % de evasión durante 6 s. Tu velocidad de movimiento no tiene límite. En inglés: Zaru'Kina Cape ."
+    },
+    "attunement-core": {
+      "name": "Núcleo de Sintonía",
+      "description": "Puedes aprender Duplicado de la Tempestad en el nivel 1 y la habilidad obtiene +1 nivel máximo. Duplicado de la Tempestad ya no tiene penalizaciones y dura 6 s más. En inglés: Attunement Core ."
+    },
+    "blastfire-wraith": {
+      "name": "Espectro Explosivo",
+      "description": "Espectro Centelleante se convierte en una habilidad pasiva. Cada 3 ataques lanza un Espectro Centelleante que inflige un 100 % de daño al enemigo más cercano a tu objetivo. En inglés: Blastfire Wraith ."
+    },
+    "double-bubble": {
+      "name": "Doble Burbuja",
+      "description": "Campo Magnético tiene 2 cargas. La bonificación de velocidad de ataque de Campo Magnético se acumula consigo misma, y cada Campo Magnético también otorga +50 de daño de ataque y +50 de alcance de ataque acumulables. Las unidades cuerpo a cuerpo reciben un 25 % de la bonificación de alcance de ataque. En inglés: Double Bubble ."
+    },
+    "flux-capacitor": {
+      "name": "Condensador de Flujo",
+      "description": "Flujo inflige 2.0 veces de daño a todos los enemigos alrededor del área de retroceso. Aumenta el radio de retroceso de Flujo en 75. En inglés: Flux Capacitor ."
+    },
+    "bloody-banner": {
+      "name": "Estandarte Sangriento",
+      "description": "Llamada del Berserker permanece activa alrededor de Axe durante 7 s, provocando a los enemigos que se le acerquen. Cada nuevo enemigo provocado prolonga la duración 0.1 s y otorga a Axe 0.5 de armadura adicional. Los ataques de los enemigos provocados cuentan como 2 ataques para Contraataque Espiral. La duración adicional está limitada al 200 % de la duración base. En inglés: Bloody Banner ."
+    },
+    "bloody-stew": {
+      "name": "Estofado Sangriento",
+      "description": "La curación y el robo de vida de Sed de Batalla también restauran vida a los aliados en un radio de 600 unidades de la unidad afectada con una eficiencia del 50 %. En inglés: Bloody Stew ."
+    },
+    "executioners-whetstone": {
+      "name": "Piedra de Afilar del Verdugo",
+      "description": "Cada creep que Axe mata con Hoja Selectiva añade 25 de daño puro a su siguiente Hoja Selectiva que impacte cerca de un capitán o jefe. Esa Hoja Selectiva inflige el daño adicional a todos los enemigos a los que alcance. En inglés: Executioner's Whetstone ."
+    },
+    "raging-rotor": {
+      "name": "Rotor Furioso",
+      "description": "Contraataque Espiral se puede activar por 60 de maná. Activarlo 5 veces en 2 s hace que Axe entre en frenesí: alza el vuelo y ejecuta Contraataque Espiral automáticamente cada 0.25 s durante 3 s. En inglés: Raging Rotor ."
+    },
+    "bloated-bilesac": {
+      "name": "Vesícula Hinchada",
+      "description": "Horrores Cósmicos explota al morir, infligiendo un 100 % de su daño de impacto y Locura a todos los enemigos en su radio de impacto. Los enemigos alcanzados quedan ralentizados un 100 % durante 0.2 s. Los horrores menores explotan por un 50 % del daño, Locura y duración de la ralentización. En inglés: Bloated Bilesac ."
+    },
+    "curse-whistle": {
+      "name": "Silbato Maldito"
+    },
+    "engorgers-orb": {
+      "name": "Orbe del Glotón",
+      "description": "Puedes aprender La Masa Aullante en el nivel 1 y la habilidad gana +1 nivel máximo. Mientras La Masa Aullante está activa, cada enemigo que Bex mate en un radio de 600 unidades otorga +1 de área de efecto adicional durante el resto de La Masa Aullante y prolonga su duración 1 s en el caso de capitanes o 0.1 s en el resto de unidades. La duración adicional está limitada al 200 % de la duración base. En inglés: Engorger's Orb ."
+    },
+    "fertile-wraps": {
+      "name": "Envolturas Fértiles",
+      "description": "Los enemigos que mueran bajo los efectos de Agarre Sobrenatural tienen una probabilidad del 65 % de generar un Horror Cósmico. Requiere haber aprendido Horrores Cósmicos. En inglés: Fertile Wraps ."
+    },
+    "arctic-coat": {
+      "name": "Abrigo Ártico",
+      "description": "Puedes aprender Campo Congelante en el nivel 1 y la habilidad gana +1 nivel máximo. Campo Congelante se convierte en habilidad de punto objetivo con un alcance de lanzamiento de 800. Cuando está activa, Crystal Maiden permanece quieta y hacer clic derecho mueve el campo hacia ese punto a una velocidad de 400. En inglés: Arctic Coat ."
+    },
+    "chilling-cane": {
+      "name": "Bastón Gélido",
+      "description": "Al aprender Aura Arcana, obtienes una habilidad alternable. Cuando está activada, los hechizos de Crystal Maiden cuestan un 20 % más de maná, pero infligen un 20 % más de daño. En inglés: Chilling Cane ."
+    },
+    "frosty-locket": {
+      "name": "Medallón Helado",
+      "description": "Explosión Cristalina tiene alcance de lanzamiento global. Los aliados en el área de Explosión Cristalina reciben la barrera de Guardia Glacial del lanzamiento y el 65 % del daño de Explosión Cristalina. En inglés: Frosty Locket ."
+    },
+    "miniature-igloo": {
+      "name": "Iglú en Miniatura"
+    },
+    "damathryx-belt": {
+      "name": "Cinturón de Damathryx",
+      "description": "Las unidades afectadas por Subidón se curan 1 de vida cada 10 unidades que se desplazan. En inglés: Damathryx's Belt ."
+    },
+    "ishkafels-kaleidoscope": {
+      "name": "Caleidoscopio de Ishkafel",
+      "description": "Caparazón Iónico puede tener el suelo como objetivo, lo que crea un Caparazón Iónico en esa ubicación con una duración del 50 % del de la habilidad original, pero ya no puede tener enemigos como objetivo. Los enemigos que estén dentro de cualquier Caparazón Iónico quedan ralentizados un 20 %. En inglés: Ishkafel's Kaleidoscope ."
+    },
+    "pocket-mirror": {
+      "name": "Espejo de Bolsillo",
+      "description": "Puedes aprender Muro de las Réplicas en el nivel 1 y la habilidad gana +1 nivel máximo. Siempre que lances un hechizo, creas una ilusión de Muro de las Réplicas de ti mismo que dura 12 s. Estas ilusiones reciben 2 veces el daño de las ilusiones de Muro de las Réplicas. En inglés: Pocket Mirror ."
+    },
+    "quantum-knuckles": {
+      "name": "Puños Cuánticos",
+      "description": "Cada enemigo atraído por Succión otorga 4 de inteligencia durante 15 s. Mientras permanece activo, tus ataques aplican Hendidura por un 40 % de su daño en un área del 125 % del radio de Succión. En inglés: Quantum Knuckles ."
+    },
+    "gleaming-hammer": {
+      "name": "Martillo Reluciente",
+      "description": "Puedes aprender Guardiana Solar en el nivel 1. Martillo Celestial permanece en el suelo durante 10 s, o hasta que Dawnbreaker lo recupere con Convergencia. Mientras está en el suelo, irradia un aura de Guardiana Solar con un 50 % del radio de Guardiana Solar, emitiendo pulsos por un 40 % del daño y la curación de Guardiana Solar. Se puede lanzar Quebrantaestrellas mientras el martillo está en el suelo. En inglés: Gleaming Hammer ."
+    },
+    "pulsar-explosion": {
+      "name": "Explosión de Púlsar",
+      "description": "Puedes aprender Guardiana Solar en el nivel 1 y la habilidad gana +1 nivel máximo. Cuando Dawnbreaker aterriza con Guardiana Solar, salen disparados 8 Martillos Celestiales en todas direcciones. Cada martillo permanece en el suelo durante 1 s y luego regresa hasta Dawnbreaker dejando un rastro ardiente. Aterrizar también duplica las acumulaciones máximas de Amanecer, las llena y las mantiene durante 8 s. En inglés: Pulsar Explosion ."
+    },
+    "solar-battery": {
+      "name": "Batería Solar",
+      "description": "Luminosidad se puede lanzar por 25 de maná con un tiempo de recarga de 15 s. Durante 5 s, Dawnbreaker obtiene 100 de velocidad de ataque y cada ataque es un ataque potenciado de Luminosidad. En inglés: Solar Battery ."
+    },
+    "sunward-armor": {
+      "name": "Armadura del Alba",
+      "description": "Al recibir un ataque o más de 100 de daño por hechizos, Dawnbreaker tiene una probabilidad del 17 % de contraatacar con un barrido de Quebrantaestrellas. El ataque cargado de Luminosidad pasa a ser un golpe de Quebrantaestrellas. En inglés: Sunward Armor ."
+    },
+    "dezun-charm": {
+      "name": "Amuleto de Dezún",
+      "description": "Cuando Onda Sombría cura a un aliado, también le otorga una barrera contra daño físico equivalente a 10 veces sus acumulaciones de Tejer durante 6 s. En inglés: Dezun Charm ."
+    },
+    "gravediggers-cloak": {
+      "name": "Capa del Sepulturero",
+      "description": "Mientras una unidad está bajo los efectos de Tumba Vacía, se cura un 1 % de su vida máxima cada vez que mata a una unidad enemiga. En inglés: Gravedigger's Cloak ."
+    },
+    "hexbloom-orchid": {
+      "name": "Orquídea del Florecer Maldito",
+      "description": "Los ataques contra una unidad que esté afectada por Toque Venenoso tienen un 25 % de probabilidad de infligir 100 de daño físico adicional, volver a aplicar Tejer al objetivo y propagar Toque Venenoso a todos los enemigos en un radio de 450 unidades. En inglés: Hexbloom Orchid ."
+    },
+    "nothl-sigil": {
+      "name": "Sello de Nothl",
+      "description": "Puedes aprender Proyección de Nothl en el nivel 1 y la habilidad gana +1 nivel máximo. El alma de Dazzle obtiene +50 de velocidad de ataque y sus ataques curan el cuerpo por un 20 % del daño infligido. En inglés: Nothl Sigil ."
+    },
+    "aviators-radio": {
+      "name": "Radio del Aviador",
+      "description": "Puedes aprender Bombardeo en el nivel 1. Cuando Misil Buscador alcanza a su objetivo, lanza un único impacto de Bombardeo en la ubicación del objetivo con un 75 % de su daño y duración de la ralentización. En inglés: Aviator's Radio ."
+    },
+    "napalm-array": {
+      "name": "Batería de Napalm",
+      "description": "Cada disparo de los primeros ataques de Cañón Antiaéreo (1) deja un rastro de fuego a su paso durante 4 s, infligiendo un 40 % del daño de ataque de Gyrocopter a los enemigos que estén en él cada 0.5 s. En inglés: Napalm Array ."
+    },
+    "rocket-rig": {
+      "name": "Plataforma de Cohetes",
+      "description": "Andanada de Cohetes dura 1.5 s más. Andanada de Cohetes puede seleccionar aliados o el suelo como objetivo con un alcance de lanzamiento de 815. Seleccionar a un aliado hace que dispare la andanada. Seleccionar el suelo despliega una torreta invulnerable a los enemigos que dispara la andanada. En inglés: Rocket Rig ."
+    },
+    "wingmans-badge": {
+      "name": "Insignia del Escolta",
+      "description": "Bombardeo se puede aprender en el nivel 1 y la habilidad gana +1 nivel máximo. Cada impacto de Bombardeo invoca 2 pilotos de escolta que sobrevuelan el campo de batalla y atacan a todos los enemigos a su alcance con Andanada de Cohetes. En inglés: Wingman's Badge ."
+    },
+    "bandits-net": {
+      "name": "Red de la Bandida",
+      "description": "La red de Emboscada también hace crecer un árbol que dura 9 s donde aterriza. Cada árbol que plantas es una mina de Emboscada que explota a su alrededor cada 3 s. En inglés: Bandit's Net ."
+    },
+    "conifer-caltrops": {
+      "name": "Abrojo Arbóreo",
+      "description": "Mientras Escabullida está activa, plantas un árbol al instante y otro cada 400 de distancia recorrida. El árbol dispara inmediatamente un Bellotazo a un enemigo en un radio de 500 unidades que rebota un 25 % de las veces de Bellotazo. En inglés: Conifer Caltrops ."
+    },
+    "seed-repeater": {
+      "name": "Repetidor de Semillas",
+      "description": "Tus ataques tienen una probabilidad del 24 % de lanzar un Bellotazo al objetivo. En inglés: Seed Repeater ."
+    },
+    "squirrel-scope": {
+      "name": "Mira de la Ardilla"
+    },
+    "buluphonts-aureal-halo": {
+      "name": "Halo Áureo de Buluphont",
+      "description": "Explosión Ensordecedora se dispara en todas direcciones. En lugar de quedar desarmados, los enemigos quedan confundidos durante un 150 % de la duración del desarme. Los enemigos confundidos pasan a atacar a distancia, obtienen 100 de velocidad de ataque y un 25 % de daño adicional, y atacan a su aliado más cercano, o a sí mismos si no tienen aliados. En inglés: Buluphont's Aureal Halo ."
+    },
+    "gasters-focusing-lens": {
+      "name": "Lente de Enfoque de Gaster",
+      "description": "Presteza dura 3 s más y hace que los ataques se conviertan en bolas de fuego. Las bolas de fuego alcanzan a su objetivo y siguen avanzando 700 unidades, infligiendo un 100 % del daño del ataque original a cada enemigo y quemándolos por un 20 % del daño de Impacto Solar por segundo durante 3 s. En inglés: Gaster's Focusing Lens ."
+    },
+    "sadrons-fourfold-splinter": {
+      "name": "Astilla Cuádruple de Sadron",
+      "description": "Ola de Frío hace que salgan carámbanos disparados de su objetivo, infligiendo un 125 % del daño por congelación a los enemigos que atraviesen y aplicando un 65 % del daño y la ralentización de Muro de Hielo. Si el objetivo muere, Ola de Frío salta al enemigo más cercano en un radio de 625 unidades. En inglés: Sadron's Fourfold Splinter ."
+    },
+    "sol-apex-mirror": {
+      "name": "Espejo del Ápice Solar",
+      "description": "Impacto Solar obtiene 2 cargas, 200 de radio y aterriza tras 0.5 s. Lanzar Impacto Solar también activa otro en la posición de Invoker. Al impactar, todas las unidades que estén dentro de cada Impacto Solar se teletransportan al otro. Todos los enemigos alcanzados reciben un 75 % del daño de Meteorito del Caos y arden durante 3 s. En inglés: Sol Apex Mirror ."
+    },
+    "taraks-triune-orb": {
+      "name": "Orbe Trino de Tarak",
+      "description": "Meteorito del Caos hace caer 2 meteoritos adicionales junto al primero. En inglés: Tarak's Triune Orb ."
+    },
+    "celestial-saddle": {
+      "name": "Montura Celestial",
+      "description": "Los enemigos a los que alcanza Iluminar quedan afectados por Vínculo Solar durante 4 s. Los aliados a los que alcanza Iluminar obtienen un 20 % de velocidad de movimiento durante 4 s. En inglés: Celestial Saddle ."
+    },
+    "prayer-beads": {
+      "name": "Cuentas de Oración",
+      "description": "Magia de los Chakra afecta a 1 héroes adicionales. En inglés: Prayer Beads ."
+    },
+    "sanctified-shroud": {
+      "name": "Sudario Santificado",
+      "description": "Luz Cegadora otorga a los aliados en su área de efecto una barrera contra todo daño equivalente al 75 % del daño de Luz Cegadora. La barrera dura un 150 % de la duración del efecto negativo de Luz Cegadora. En inglés: Sanctified Shroud ."
+    },
+    "wizards-staff": {
+      "name": "Bastón del Mago",
+      "description": "Puedes aprender Forma Espiritual en el nivel 1 y la habilidad gana +1 nivel máximo. Mientras está en Forma Espiritual, Keeper of the Light tiene movimiento en fase e inflige 10 + un 15 % de su inteligencia como daño mágico por segundo a los enemigos en un radio de 250 unidades. Lanzar un hechizo aumenta el daño y el radio en un 50 % durante 6 s. Se acumula de forma independiente. En inglés: Wizard's Staff ."
+    },
+    "adepts-talon": {
+      "name": "Garra del Adepto",
+      "description": "Sai de los Shodo puede bloquear cualquier tipo de daño. Los ataques que activen una marca de bloqueo tienen un 50 % de robo de vida. En inglés: Adept's Talon ."
+    },
+    "kraws-old-faithful": {
+      "name": "La Vieja Fiel de Kraw",
+      "description": "Puedes aprender Danza del Ave Rapaz en el nivel 1. El ataque de Garra Garfio tiene un 100 % de robo de vida. Lanzar Garra Garfio deja una imagen en tu posición inicial, cada 250 de distancia recorrida y donde aterrizas. Tras 1.0 s, cada imagen ejecuta un golpe de Danza del Ave Rapaz con un 25 % de su radio y un 100 % de su daño. En inglés: Kraw's Old Faithful ."
+    },
+    "resonant-uchigatana": {
+      "name": "Uchigatana Resonante",
+      "description": "La amplitud de Corte Resonante aumenta en 10. Cada ataque de Corte Resonante va seguido, medio intervalo de golpe después, por un eco que corta hacia atrás desde el punto de partida de Kez. En inglés: Resonant Uchigatana ."
+    },
+    "shadowhawks-charm": {
+      "name": "Amuleto del Halcón Sombrío",
+      "description": "Puedes aprender Velo del Cuervo en el nivel 1 y la habilidad gana +1 nivel máximo. Velo del Cuervo también otorga su efecto positivo a los aliados a medida que se propaga. Activar una marca reduce en 4 s el tiempo de recarga de la habilidad de Kez con el tiempo de recarga más largo y el de su habilidad emparejada, y otorga 4 s de invisibilidad de Velo del Cuervo. En inglés: Shadowhawk's Charm ."
+    },
+    "captains-wheel": {
+      "name": "Timón del Capitán",
+      "description": "Puedes aprender Barco Fantasma en el nivel 1 y la habilidad gana +1 nivel máximo. Cuando Barco Fantasma se estrella, surgen Torrentes en lugares aleatorios a una distancia máxima de 300 del naufragio cada 0.25 s durante 3 s. En inglés: Captain's Wheel ."
+    },
+    "claddish-cutlass": {
+      "name": "Sable Claddiense",
+      "description": "Clamamareas obtiene 2 cargas. Cada enemigo hendido por Clamamareas otorga un 4 % de velocidad de movimiento y daño adicionales durante 5 s, acumulándose hasta 10 veces. En inglés: Claddish Cutlass ."
+    },
+    "sea-legs": {
+      "name": "Piernas de Mar",
+      "description": "Mientras te afecta La X Señala el Lugar, cada 300 de distancia que te mueves, invocas un Torrente en tu ubicación que inflige el 75 % de su daño original. En inglés: Sea Legs ."
+    },
+    "tiny-boat": {
+      "name": "Barquito",
+      "description": "Puedes aprender Barco Fantasma en el nivel 1. Lanzar Torrente envía un pequeño Barco Fantasma hacia el torrente que naufraga al entrar en erupción. El barco tiene un 20 % del tamaño de Barco Fantasma, inflige un 20 % de su daño a los enemigos que atraviesa y otorga a los héroes aliados un 20 % del efecto y la duración de su Ron. En inglés: Tiny Boat ."
+    },
+    "bottomless-gullet": {
+      "name": "Garganta Sin Fondo",
+      "description": "Cuando Lametón Pegajoso mata a su objetivo principal, Largo obtiene permanentemente 0.7 de fuerza (4 veces con capitanes) y una barrera que bloquea todo tipo de daño equivalente a 5 veces su fuerza durante 10 s. En inglés: Bottomless Gullet ."
+    },
+    "frogling-flippers": {
+      "name": "Aletas de Ranita",
+      "description": "Pisotón de Rana inflige un 1 % más de daño por cada 2 de fuerza que tenga Largo. En inglés: Frogling Flippers ."
+    },
+    "stomping-metronome": {
+      "name": "Metrónomo Pisoteador",
+      "description": "Puedes aprender Rapsodia Anfibia en el nivel 1 y la habilidad gana +1 nivel máximo. Siempre que Largo toca una canción al ritmo durante Rapsodia Anfibia, sale disparado un Pisotón de Rana de un solo pulso que inflige un 30 % del daño de Pisotón de Rana hacia un enemigo aleatorio en un radio de 400 unidades. En inglés: Stomping Metronome ."
+    },
+    "swan-song-score": {
+      "name": "Partitura del Canto del Cisne",
+      "description": "Los enemigos que mueran cuando aún les quede daño pendiente de Croar del Genio explotan e infligen un 50 % del daño restante a los enemigos que estén en un radio de 350 unidades. En inglés: Swan Song Score ."
+    },
+    "bronze-legion-emblem": {
+      "name": "Emblema de la Legión de Bronce",
+      "description": "Mientras haya enemigos en el radio de Probabilidades Adversas, cada 3.0 s, unas Probabilidades Adversas con un tamaño del 25 % alcanzan a un enemigo en ese radio. Otorga un 25 % de su velocidad de ataque y de la barrera del Fragmento de Aghanim. En inglés: Bronze Legion Emblem ."
+    },
+    "commanders-warhorn": {
+      "name": "Cuerno de Guerra de la Comandante",
+      "description": "Puedes aprender ¡Gladiadores, Uníos! en el nivel 1 y la habilidad gana +1 nivel máximo. ¡Gladiadores, Uníos! invoca 3 soldados de Stonehall invulnerables que luchan contra los enemigos dentro de su arena mientras dura el efecto. El daño de ataque base de cada soldado es de 20 + 3 veces el daño permanente máximo de ¡Gladiadores, Uníos! por lanzamiento para Legion Commander, además de todo el daño permanente adicional que haya obtenido Legion Commander de ¡Gladiadores, Uníos! Las víctimas de los soldados otorgan las recompensas de ¡Gladiadores, Uníos! a todos los aliados que haya en la arena. En inglés: Commander's Warhorn ."
+    },
+    "pyrebrand": {
+      "name": "Marca de Fuego",
+      "description": "Intensificar el Ataque otorga un 1 % de regeneración de vida máxima y quema a los enemigos en un radio de 600, infligiéndoles daño mágico por segundo equivalente al 100 % de la regeneración de vida total de la unidad afectada. En inglés: Pyrebrand ."
+    },
+    "stonehall-gauntlet": {
+      "name": "Guantelete de Stonehall",
+      "description": "Tus ataques tienen un 25 % de probabilidad de activar Momento de Coraje sin restablecer su contador. Los ataques de los héroes aliados tienen la mitad de esa probabilidad de activar su propio contraataque de Momento de Coraje. En inglés: Stonehall Gauntlet ."
+    },
+    "brightest-core": {
+      "name": "Núcleo Más Brillante",
+      "description": "Cuando Impacto de Luz Solar impacta, dispara 7 bolas de fuego hacia los enemigos más cercanos dentro del alcance de ataque de Lina. Cada bola de fuego vuela a la velocidad de los proyectiles de ataque de Lina y ataca a todos los enemigos que atraviesa. En inglés: Brightest Core ."
+    },
+    "dragon-wings": {
+      "name": "Alas de Dragón",
+      "description": "Esclavo Dracónico obtiene 100 de alcance de lanzamiento. Cada 250 unidades que recorre Esclavo Dracónico, invoca un Impacto de Luz Solar con un 50 % de radio y daño. Mientras Esclavo Dracónico está en modo de lanzamiento alternativo, Lina se desplaza en su interior hasta la ubicación objetivo, permaneciendo invulnerable y oculta hasta que llega. En inglés: Dragon Wings ."
+    },
+    "smoldering-soul": {
+      "name": "Alma Incandescente",
+      "description": "Los ataques de Lina aplican A Fuego Lento según su daño, con un 3 % de potencia por cada acumulación de Alma Ígnea. En inglés: Smoldering Soul ."
+    },
+    "splintered-bolt": {
+      "name": "Rayo Fragmentado",
+      "description": "Puedes aprender Hoja de Laguna en el nivel 1 y la habilidad gana +1 nivel máximo. Hoja de Laguna inflige 200 más de daño. Al lanzarla, también dispara 2 rayos adicionales a los enemigos con más vida en un cono frente a Lina, uno cada 0.4 s. Los rayos adicionales pueden alcanzar al mismo objetivo si no hay otros objetivos cerca. En inglés: Splintered Bolt ."
+    },
+    "porters-gauntlets": {
+      "name": "Guanteletes de Porteador",
+      "description": "Apartar agarra a todas las unidades en un radio de 250 unidades del objetivo y las sostiene en alto durante un máximo de 4 s. Mientras las sostiene, Apartar se sustituye por Lanzar, que arroja todas las unidades sujetadas a una ubicación situada a la distancia de lanzamiento de Apartar más 600 unidades, infligiendo el daño de Apartar más 20 por cada enemigo arrojado, así como la ralentización de Apartar, a los enemigos en la zona de aterrizaje. En inglés: Porter's Gauntlets ."
+    },
+    "royal-escort-sash": {
+      "name": "Faja de Escolta Real",
+      "description": "Guardaespaldas ya no necesita un objetivo para lanzarla, sino que es un aura que se aplica a todos los aliados cercanos en un radio de 400 alrededor de Marci. La barrera se comparte por completo y equivale al 175 % de su valor base. Los aliados pueden rellenar la barrera infligiendo daño a los capitanes. En inglés: Royal Escort Sash ."
+    },
+    "springstep-boots": {
+      "name": "Botas Resorte",
+      "description": "Puedes aprender Desatar en el nivel 1. Si Marci ha aprendido Desatar, tras aterrizar de Rebotar obtiene un combo de Furia completo con un 50 % de efectividad. Si Desatar ya está activa, su duración se prolonga 3 s en su lugar. En inglés: Springstep Boots ."
+    },
+    "tempest-wraps": {
+      "name": "Envolturas de la Tempestad",
+      "description": "Puedes aprender Desatar en el nivel 1 y la habilidad gana +1 nivel máximo. Siempre que Marci completa un combo de Furia, obtiene 500 de velocidad de movimiento durante 2.5 s. Esta velocidad ignora el límite de velocidad de movimiento. Cada pulso de Desatar que golpee a un enemigo reduce los tiempos de recarga restantes de las habilidades no definitivas de Marci en 2 s. En inglés: Tempest Wraps ."
+    },
+    "boomstick": {
+      "name": "Lanza Explosiva",
+      "description": "Cuando Lanza de Mars llega al final de su recorrido, explota e inflige un 150 % del daño de Lanza de Mars, haciendo retroceder a los enemigos en un radio de 600 unidades. Los enemigos retroceden 200 unidades. Los enemigos ensartados salen despedidos en direcciones aleatorias. Los capitanes alcanzados después de que Lanza de Mars haya ensartado su número máximo de capitanes explotan individualmente. Las explosiones de las lanzas solo pueden alcanzar una vez a cada enemigo. En inglés: Boomstick ."
+    },
+    "colosseum": {
+      "name": "Coliseo",
+      "description": "Arena de Sangre alza 2 muros concéntricos. Cada muro tiene sus propias lanzas y las bonificaciones por cada muro dentro del cual esté una unidad se acumulan. En inglés: Colosseum ."
+    },
+    "legion-standard": {
+      "name": "Estandarte de la Legión",
+      "description": "Mientras Baluarte está activa, 4 soldados invulnerables se mueven en formación con Mars. La formación va rotando entre una línea a sus lados, un cuadrado a su alrededor y una V detrás de él cada vez que se activa Baluarte. La formación también rota cuando Mars lanza Lanza de Mars o Reprimenda Divina mientras Baluarte está activa. Una vez por segundo, cada soldado ataca a todos los enemigos que tiene delante con el ataque de Mars más 75 de daño, haciéndolos retroceder 325 unidades y ralentizándolos un 30 % durante 1.0 s. Cada enemigo solo recibe el impacto de un soldado por ataque. Los ataques de los soldados no pueden asestar impactos críticos, aplicar Hendidura, robar vida ni activar efectos al impactar. En inglés: Legion Standard ."
+    },
+    "total-rebuke": {
+      "name": "Reprimenda Total",
+      "description": "Mars se teletransporta a la ubicación objetivo de Reprimenda Divina y lanza la habilidad tanto frente a él como tras él. En inglés: Total Rebuke ."
+    },
+    "moonlit-fletching": {
+      "name": "Emplumado de Luz Lunar",
+      "description": "Matar a un capitán o jefe con Flecha Sagrada aumenta permanentemente el daño de dicha habilidad en un 4 %. En inglés: Moonlit Fletching ."
+    },
+    "moonstrider-saddle": {
+      "name": "Montura de la Zancadora Lunar",
+      "description": "Mirana es inmune a efectos negativos y al daño durante Brinco. Al aterrizar, los aliados en un radio de 300 unidades también obtienen las bonificaciones de Brinco, y tanto Mirana como esos aliados obtienen Sombra a la Luz de la Luna y un 20 % de resistencia a la magia mientras duren las bonificaciones de Brinco. La invisibilidad de Sombra a la Luz de la Luna tiene un retraso de desvanecimiento de 1.0 s. En inglés: Moonstrider Saddle ."
+    },
+    "starcallers-sight": {
+      "name": "Vista del Invocador Estelar",
+      "description": "Tormenta Estelar pasa a ser una habilidad canalizada que se lanza sobre un área objetivo hasta a 800 unidades de distancia. Mientras Mirana canaliza, durante un máximo de 4 s, un meteorito impacta sobre un enemigo aleatorio en el área cada 0.25 s. Cada objetivo secundario de Tormenta Estelar añade otro meteorito por impacto. En inglés: Starcaller's Sight ."
+    },
+    "sunburst-quiver": {
+      "name": "Carcaj de Estallido Solar",
+      "description": "Puedes aprender Erupción Solar en el nivel 1 y la habilidad gana +1 nivel máximo. Lanzar Erupción Solar otorga a los ataques de Mirana y sus aliados un 50 % del daño mágico adicional y de la potencia de los objetos de Carcaj Celestial mientras dura. En inglés: Sunburst Quiver ."
+    },
+    "deadeye-flintlocks": {
+      "name": "Pistolas de Chispa Certeras"
+    },
+    "restless-round": {
+      "name": "Bala Inquieta",
+      "description": "Cuando Disparo Mortal alcanza a un enemigo, surge un renacido que gira alrededor del punto de impacto durante un máximo de 5 s. Desaparece tras dar una vuelta completa o tras golpear 2 vez/veces, infligiendo el daño y el silencio de La Invocación a los enemigos que toca. Cada enemigo solo puede golpearse una vez por renacido. Alcanzar a un capitán hace surgir 3 renacidos. Requiere haber aprendido La Invocación. En inglés: Restless Round ."
+    },
+    "revenant-charm": {
+      "name": "Amuleto del Renacido",
+      "description": "La Invocación ya no forma un anillo. En su lugar, sus renacidos surgen como espíritus invulnerables que persiguen a los enemigos cercanos, moviéndose a una velocidad equivalente al radio de La Invocación. Cada ataque de un renacido inflige el daño de La Invocación y aplica su silencio y ralentización. Los renacidos duran lo mismo que La Invocación y atacan cada 1.75 s. En inglés: Revenant Charm ."
+    },
+    "veilwalkers-shroud": {
+      "name": "Sudario de la Caminante del Velo",
+      "description": "Puedes aprender Atravesar el Velo en el nivel 1 y la habilidad gana +1 nivel máximo. Mientras Atravesar el Velo está activa, Muerta obtiene un 20 % de velocidad de movimiento y desplazamiento aéreo. Cada víctima prolonga Atravesar el Velo en 0.10000 s, o en 2 s en el caso de capitanes y jefes. La duración adicional está limitada al 200 % de la duración base. En inglés: Veilwalker's Shroud ."
+    },
+    "false-prophets-manuscripts": {
+      "name": "Manuscritos del Falso Profeta",
+      "description": "Puedes aprender Falsa Promesa en el nivel 1. Cuando termina Falsa Promesa en un héroe o siempre que un héroe aliado muere y revive, obtiene un 15 % de velocidad de movimiento y un 15 % de amplificación de daño durante el resto de la fase (acumulable). Oracle recibe 1.5 veces las bonificaciones. En inglés: False Prophet's Manuscripts ."
+    },
+    "fatespinners-threads": {
+      "name": "Hilos del Tejedor del Destino",
+      "description": "El daño que reduce Edicto del Destino también se refleja como un 300 % de la cantidad reducida en forma de daño mágico a todos los enemigos en un radio de 900 unidades del aliado. El daño de Llamas Purificadoras se refleja con los valores normales de reducción de daño en lugar de la cantidad completa. En inglés: Fatespinner's Threads ."
+    },
+    "flameweavers-spark": {
+      "name": "Chispa del Tejedor de Llamas",
+      "description": "Siempre que Oracle lanza una de sus otras habilidades, también lanza Llamas Purificadoras con una eficacia del 90 %. En inglés: Flameweaver's Spark ."
+    },
+    "wheel-of-fortune": {
+      "name": "Rueda de la Fortuna",
+      "description": "Fin de la Fortuna tiene un 35 % de probabilidad de asestar un impacto crítico que inflige un 400 % de daño a todos los enemigos alcanzados. En inglés: Wheel of Fortune ."
+    },
+    "autocannon": {
+      "name": "Cañón Automático",
+      "description": "Puedes aprender Besos de Mortimer en el nivel 1 y la habilidad gana +1 nivel máximo. Mientras Besos de Mortimer está activa, Snapfire dispara Ráfaga de Dispersión al enemigo más cercano en un alcance de 565 cada 0.75 s. En inglés: Autocannon ."
+    },
+    "dragon-shells": {
+      "name": "Cartuchos de Dragón",
+      "description": "Puedes aprender Besos de Mortimer en el nivel 1. Ráfaga de Dispersión obtiene 2 cargas. Los enemigos a los que alcance Ráfaga de Dispersión retroceden 300 unidades y arden con el magma de Besos de Mortimer mientras duren sus charcos. En inglés: Dragon Shells ."
+    },
+    "spread-shooter": {
+      "name": "Cañón de Dispersión",
+      "description": "Los ataques de Ametralladora también disparan a 2 enemigos adicionales. En inglés: Spread Shooter ."
+    },
+    "sugarsnaps": {
+      "name": "Galletas Azucaradas"
+    },
+    "drum-magazine": {
+      "name": "Cargador de Tambor",
+      "description": "Mientras Apuntar está activa, cada ataque que realiza Sniper otorga +50 de velocidad de ataque acumulable mientras dure la habilidad. En inglés: Drum Magazine ."
+    },
+    "flak-bombs": {
+      "name": "Bombas Antiaéreas",
+      "description": "Los enemigos que mueran bajo los efectos de Metralla explotan, aturdiendo a los enemigos en un radio de 325 unidades durante 1.0 s e infligiendo un 50 % del daño de Metralla que hayan recibido. En inglés: Flak Bombs ."
+    },
+    "sawed-off-barrel": {
+      "name": "Cañón Recortado"
+    },
+    "training-scope": {
+      "name": "Mira de Entrenamiento",
+      "description": "Puedes aprender Asesinar en el nivel 1 y la habilidad gana +1 nivel máximo. Asesinar atraviesa al objetivo en un cono detrás de él, infligiendo un 60 % de su daño a todo lo que quede atrapado. Cada capitán asesinado con Asesinar otorga permanentemente a Sniper +3 de agilidad, +30 de daño para Asesinar y un 5 % de reducción del tiempo de lanzamiento de Asesinar, hasta un máximo de un 50 %. Hasta 5 capitanes asesinados por fase. En inglés: Training Scope ."
+    },
+    "frenzied-whistle": {
+      "name": "Silbato Frenético",
+      "description": "Tras alcanzar a su objetivo, Embestida de la Oscuridad se vuelve a lanzar automáticamente sobre un enemigo válido al azar que esté al menos a 2000 de distancia (o sobre el enemigo válido más lejano si no hay ninguno tan lejos) siempre que Spirit Breaker tenga suficiente maná. Cada relanzamiento cuesta el maná de Embestida de la Oscuridad, hasta un máximo de 2 embestidas adicionales. Cada embestida adicional aumenta la velocidad de movimiento de Spirit Breaker en 25 hasta que termine la cadena. En inglés: Frenzied Whistle ."
+    },
+    "heavy-dice": {
+      "name": "Dados Pesados"
+    },
+    "imperators-regalia": {
+      "name": "Galas del Emperador",
+      "description": "Por cada 480 unidades recorridas bajo los efectos de Arrollar, Spirit Breaker deja atrás un Clon Espiritual. La primera vez que un enemigo se acerque a menos de 190 unidades de un clon, este aplica un Gran Golpetazo con una efectividad del 65 % a todos los enemigos que estén en un radio de 500 unidades y luego muere. Los clones duran un máximo de 40 s. En inglés: Imperator's Regalia ."
+    },
+    "planeshifting-gauntlets": {
+      "name": "Guanteletes Cambiaplanos"
+    },
+    "bombastic-ordnance": {
+      "name": "Artillería Bombástica",
+      "description": "Puedes aprender Minas de Proximidad en el nivel 1 y la habilidad gana +1 nivel máximo. Cuando los Techies se acercan a menos de 50 unidades de una de sus Minas de Proximidad, esta detona al instante y los impulsa 450 unidades hacia delante. El área de la explosión es un 100 % de lo normal y empuja a los enemigos que estén atrapados en ella 350 unidades lejos de la mina. En inglés: Bombastic Ordnance ."
+    },
+    "cluster-charge": {
+      "name": "Carga de Racimo",
+      "description": "Cuando una Bomba Lapa explota, libera 2 Bombas Lapa más, y cada una inflige un 50 % menos de daño. En inglés: Cluster Charge ."
+    },
+    "medic-spring": {
+      "name": "Muelle Médico",
+      "description": "¡Despegue! obtiene 400 de alcance de lanzamiento. Al lanzar ¡Despegue!, haz clic derecho en héroes aliados en un alcance de 300 unidades para embarcarlos, o pide a los aliados que hagan clic derecho en los Techies para subir a bordo. Usa Despegar para finalizar la preparación antes. Los aliados embarcados viajan con ellos. Al aterrizar, los Techies, los aliados que llevaban y los aliados en la explosión se curan por un 50 % del daño de ¡Despegue! En inglés: Medic Spring ."
+    },
+    "spare-coil": {
+      "name": "Bobina de Repuesto",
+      "description": "El radio de la explosión de Táser Reactivo aumenta en 200 unidades y electrocuta a los enemigos cercanos dentro de ese radio cada 1.0 s. Táser Reactivo también puede tener el suelo como objetivo para colocar una Bobina Tesla que electrocuta a los enemigos y dura el doble que Táser Reactivo, explotando cuando termina su duración. En inglés: Spare Coil ."
+    },
+    "barbed-plate": {
+      "name": "Placa con Púas",
+      "description": "Puedes aprender Chakram en el nivel 1. Por cada 10 acumulaciones activas de Armadura Reactiva, un chakram en miniatura orbita alrededor de Timbersaw e inflige un 50 % del daño al atravesar de Chakram como daño puro a los enemigos que atraviesa. Cada chakram puede golpear al mismo enemigo una vez cada 0.5 s. En inglés: Barbed Plate ."
+    },
+    "lifeline-chain": {
+      "name": "Cadena Salvavidas",
+      "description": "Lanzar Cadena Maderera otorga a Timbersaw una barrera equivalente al 125 % del daño de Cadena Maderera durante 13 s. Además, Cadena Maderera puede tener como objetivo a héroes aliados, otorgándoles también la barrera. En inglés: Lifeline Chain ."
+    },
+    "warped-saw": {
+      "name": "Sierra Torcida",
+      "description": "Puedes aprender Chakram en el nivel 1 y la habilidad gana +1 nivel máximo. Una vez que se aprende Chakram, otorga Chakram Retorcido, que lanza un segundo Chakram independiente que sigue una trayectoria curva y regresa a Timbersaw, infligiendo daño y ralentizando a los enemigos que atraviesa. En inglés: Warped Saw ."
+    },
+    "whirlwind-rig": {
+      "name": "Mecanismo Torbellino",
+      "description": "Cadena Maderera activa Muerte Radial con un 65 % de potencia al engancharse y de nuevo cuando llega Timbersaw. En inglés: Whirlwind Rig ."
+    },
+    "berserkers-kit": {
+      "name": "Kit del Berserker"
+    },
+    "hypnotic-salts": {
+      "name": "Sales Hipnóticas",
+      "description": "Puedes aprender Trance de Batalla en el nivel 1 y la habilidad gana +1 nivel máximo. Cuando Troll Warlord mata a un enemigo durante Trance de Batalla, su duración se prolonga 0.1 s, o 2 s en el caso de capitanes y jefes. La duración adicional está limitada al 200 % de la duración base. En inglés: Hypnotic Salts ."
+    },
+    "rage-band": {
+      "name": "Banda de Furia",
+      "description": "Fervor conserva un 50 % de sus acumulaciones cuando Troll Warlord cambia de objetivo. Cuando muere su objetivo de Fervor, lanza un ataque a distancia por cada acumulación de Fervor, cada uno contra un enemigo aleatorio distinto dentro del alcance de ataque, infligiendo un 50 % de daño. En inglés: Rage Band ."
+    },
+    "trick-hatchets": {
+      "name": "Hachuelas Trucadas",
+      "description": "Tras cambiar a forma a distancia, el primer ataque de Troll Warlord también lanza un Hacha Giratoria (A Distancia) a cada uno de hasta 2 enemigos aleatorios distintos en un alcance de 875. Tras cambiar a forma cuerpo a cuerpo, su primer ataque libera una única Hacha Giratoria (Cuerpo a Cuerpo) que gira a su alrededor. Tiempo de recarga: 2.25 s. En inglés: Trick Hatchets ."
+    },
+    "bear-scouts-sash": {
+      "name": "Banda de Oso Explorador",
+      "description": "Arañazos Furiosos se puede lanzar por 50 de maná y con un tiempo de recarga de 20 s para invocar 3 oseznos invulnerables durante 10 s. Los oseznos atacan a los enemigos cercanos y aplican Arañazos Furiosos, infligiendo un 35 % del daño adicional de Arañazos Furiosos de Ursa. En inglés: Bear Scout's Sash ."
+    },
+    "dirty-claws": {
+      "name": "Garras Sucias",
+      "description": "Sacudida aplica 2 acumulación(es) de Arañazos Furiosos a cada enemigo al que causa daño y luego inflige daño mágico adicional equivalente al daño adicional de Arañazos Furiosos del enemigo. Sacudida tiene un 50 % de robo de vida por hechizo. En inglés: Dirty Claws ."
+    },
+    "rampage-paws": {
+      "name": "Zarpas de Furia",
+      "description": "Puedes aprender Enfurecer en el nivel 1 y la habilidad gana +1 nivel máximo. Cuando se lanza Enfurecer, Ursa desata una Sacudida en su posición, y de nuevo cada 1.0 s mientras esté activa. Usa el daño, la ralentización y el radio actuales de Sacudida, y no cuesta maná. En inglés: Rampage Paws ."
+    },
+    "sharp-shredders": {
+      "name": "Desgarradoras Afiladas",
+      "description": "Mientras Abrumar está activa, matar a un enemigo restablece la duración de Abrumar y otorga 1 ataque(s) adicional(es) de dicha habilidad. En inglés: Sharp Shredders ."
+    },
+    "miasma-fang": {
+      "name": "Colmillo de Miasma",
+      "description": "Una vez cada 5 s, cuando muere un enemigo afectado por Vendaval Venenoso, un anillo de Oleada Venenosa se expande desde el lugar de su muerte hasta un radio de 500 unidades. Los enemigos a los que alcanza reciben daño mágico equivalente al daño por intervalo de Vendaval Venenoso cada segundo y pierden un 15 % de resistencia a la magia durante 7 s. En inglés: Miasma Fang ."
+    },
+    "nesting-urn": {
+      "name": "Urna de Anidación",
+      "description": "Lanzar Guardián de la Plaga absorbe a tus otros Guardianes de la Plaga en un radio de 200 unidades para formar un Guardián de la Plaga mayor con la duración restablecida, un 85 % de su vida máxima combinada y un 85 % de su daño combinado. En inglés: Nesting Urn ."
+    },
+    "serpent-locket": {
+      "name": "Guardapelo de Serpiente",
+      "description": "Los ataques de aliados bajo el efecto de Beso de Serpiente infligen al instante un 40 % del daño restante de Picadura Venenosa del objetivo, consumiéndolo. Si el objetivo no tiene Picadura Venenosa, el ataque la aplica en su lugar. Beso de Serpiente también se sacrifica para aplicar una disipación fuerte a los siguientes efectos negativos (1) que los enemigos apliquen a su objetivo. En inglés: Serpent Locket ."
+    },
+    "spiteblood-gland": {
+      "name": "Glándula de Sangre Rencorosa",
+      "description": "Puedes aprender Plaga Nociva en el nivel 1 y la habilidad gana +1 nivel máximo. Una vez cada 6 s, cuando Venomancer pierde más de un 30 % de su vida máxima en 2.0 s, propaga Plaga Nociva al atacante. Esa plaga inflige un 50 % de su daño por impacto y daño por segundo. Venomancer recibe un 20 % menos de daño de los enemigos que estén afectados por su Plaga Nociva. En inglés: Spiteblood Gland ."
+    },
+    "aether-echoes": {
+      "name": "Ecos Etéreos",
+      "description": "Puedes aprender Paso Astral en el nivel 1. Siempre que Void Spirit se teletransporta, incluidos Paso Astral y Disimilar, deja un Remanente Etéreo al inicio y al final de la teletransportación, mirándose entre sí. Estos remanentes duran 4 s y tienen un 70 % del daño y la duración de atracción de Remanente Etéreo. Requiere haber aprendido Remanente Etéreo. En inglés: Aether Echoes ."
+    },
+    "dimensional-blade": {
+      "name": "Hoja Dimensional",
+      "description": "Puedes aprender Paso Astral en el nivel 1 y la habilidad gana +1 nivel máximo. Tras lanzar Paso Astral, los siguientes 3 ataques de Void Spirit aplican Hendidura 700 unidades por delante de él. Todos los enemigos alcanzados por Hendidura reciben el impacto y la marca de Paso Astral. En inglés: Dimensional Blade ."
+    },
+    "reverberating-gloves": {
+      "name": "Guantes Reverberantes",
+      "description": "Mientras la barrera de Pulso Resonante está activa, Void Spirit obtiene una velocidad de ataque equivalente al 50 % de la cantidad total de barrera, incluso aunque esta reciba daño. En inglés: Reverberating Gloves ."
+    },
+    "rift-aid-kit": {
+      "name": "Botiquín de la Grieta",
+      "description": "Aumenta la duración en fase de Disimilar a 1.5 s. En Disimilar, Void Spirit puede llevar a las unidades aliadas que estén en un radio de 350 unidades. Además, abre un portal junto a cada héroe aliado que no esté cerca. Los aliados a los que lleva viajan con él hasta el portal de salida y, al salir, todos se curan por un 65 % del daño de Disimilar. En inglés: Rift Aid Kit ."
+    },
+    "behemoths-sinew": {
+      "name": "Tendón del Gigante",
+      "description": "Aumenta permanentemente el daño de Disparo Potenciado en 8 si un enemigo sobrenatural, capitán o jefe muere en los 3 s posteriores a recibir el impacto de Disparo Potenciado. En inglés: Behemoth's Sinew ."
+    },
+    "bladed-fletchettes": {
+      "name": "Flechettes con Filo",
+      "description": "Correvientos pasa a ser un aura global que afecta a todos los héroes aliados. Siempre que Windranger o un aliado con Correvientos esquive un ataque, dispara una flecha al atacante que inflige un 70 % de daño de ataque y aplica modificadores de ataque. En inglés: Bladed Fletchettes ."
+    },
+    "scattering-prism": {
+      "name": "Prisma de Dispersión",
+      "description": "Fuego Concentrado se puede lanzar sobre uno mismo para lanzar Torbellino, disparando a enemigos al azar dentro del alcance de ataque + 150 en lugar de a un solo objetivo. Torbellino ataca un número fijo de veces por segundo, solo puede alcanzar al mismo enemigo cada 4 disparos y prioriza a los héroes. Torbellino tiene un 75 % de la duración de Fuego Concentrado. En inglés: Scattering Prism ."
+    },
+    "sunbreeze-twine": {
+      "name": "Cordel de Brisa Solar",
+      "description": "Por cada objetivo al que alcance Disparo Encadenador (incluido el objetivo principal), Windranger obtiene un 20 % de amplificación de daño durante 8 s. Los creeps y los árboles otorgan un 10 % de la bonificación. En inglés: Sunbreeze Twine ."
+    }
+  }
+}

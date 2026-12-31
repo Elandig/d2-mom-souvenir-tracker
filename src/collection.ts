@@ -1,3 +1,4 @@
+import { game, m } from './i18n'
 import catalogue from './catalogue.json'
 
 export type Item = { id: string; name: string; description: string; index: number; image?: string }
@@ -18,9 +19,9 @@ export function collection(local: LocalItem[]) {
     name,
     image,
     index: items.length + i,
-    description: 'Added on this device',
+    description: m.device,
   }))
-  const all = [...items, ...extra]
+  const all = [...items.map((item) => ({ ...item, ...game.items[item.id] })), ...extra]
   const byId = new Map(all.map((item) => [item.id, item]))
   const lookup = (id: string) => byId.get(id)!
   const heroes = catalogue.heroes.map((hero, index) => ({
@@ -41,7 +42,7 @@ export function collection(local: LocalItem[]) {
   }
   const exclusive = heroes.flatMap((hero) => hero.exclusive)
   const shared = [
-    ...items.filter((item) => !exclusive.includes(item)),
+    ...all.slice(0, items.length).filter((item) => !exclusive.includes(item)),
     ...local.filter((item) => item.owner === 'shared').map((item) => lookup(item.id)),
   ].map((item) => ({
     ...item,

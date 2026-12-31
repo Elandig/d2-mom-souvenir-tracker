@@ -1,0 +1,561 @@
+{
+  "mode": "Az Őrület Karneválja",
+  "achievement": "Gyűjts össze minden emléktárgyat",
+  "heroes": {
+    "Bex & Bogg": "Bex és Bogg"
+  },
+  "items": {
+    "admirals-cutlass": {
+      "description": "A következő támadásod 35 + az erőd 150%-át okozza többletsebzésként, és 150% területi sebzése van egy 775 hosszúságú és 550 szélességű területen. Újratöltődési idő: 10.0 mp"
+    },
+    "aggrons-lucky-tibia": {
+      "description": "Egy képesség varázslása után az 25% eséllyel azonnal újratöltődik."
+    },
+    "aiushthas-pendant": {
+      "description": "Egység megölésekor 25% eséllyel visszatér baráti, irányíthatatlan szövetségesként, 25% bónusz életerővel és 20 mozgási sebességbónusszal. A feltámasztott egység 10 másodpercig él."
+    },
+    "axe": {
+      "description": "Minden 5. támadás után amit végzel vagy elszenvedsz, megpördülsz és a támadási sebzésed 50%-át okozod tiszta sebzésként a(z) 275 egységen belüli ellenségeknek."
+    },
+    "aziyog-scythe": {
+      "description": "Az ellenségölés területi sebzést ad, ami ölésenként 35 egységgel nő (kapitányokért 4x annyival). Minden növekedés 8 másodpercig tart. A közelharci támadások 40% területi sebzést okoznak."
+    },
+    "azwraiths-spear": {
+      "description": "A támadásaidnak 40% esélye van illúziót létrehozni, ami 7 mp-ig ámadja a célpontodat. Az illúziók 40% sebzést okoznak és 300% sebzést szenvednek. Az illúzióknak 9% esélye van illúziók létrehozására az időtartam felére. Egyszerre legfeljebb 6 illúzió létezhet."
+    },
+    "ball-of-light": {
+      "description": "2 mp-enként létrehoz egy szellemet, legfeljebb 3 darabig. A szellemek kapitányokat eltalálva felrobbannak, 125 + az összesített tulajdonságaid 20%-ának megfelelő sebzést okozva, normál egységeken pedig áthaladnak, a robbanási sebzésük 50%-át okozva."
+    },
+    "bright-feather": {
+      "description": "Egységre célzott képesség varázslása egy 1000 egység hosszú sugarat indít abba az irányba, amerre nézel, másodpercenként 60 + az erőd 100%-át okozva mágikus sebzésként az ellenségeknek, és másodpercenként 30 + az erőd 50%-át gyógyítva életerőként a szövetségeseknek. A sugár 3 mp-ig tart, és 7 mp az újratöltődési ideje."
+    },
+    "calming-mask": {
+      "description": "0.5 másodpercig támadás és varázslás nélkül állva Healing Warddá változol. Amíg ward vagy, te és a(z) 400 egységen belüli szövetségesek másodpercenként a max. életerejük 4%-ával gyógyulnak."
+    },
+    "chaotic-sacrifice": {
+      "description": "Egy szakasz kezdetén, amikor meghalsz, vagy egy szövetséges hős meghal, megidéz egy irányítható gólemet, ami 360 másodpercig tart. A gólemnek 500 max. életereje, 5 életerő-töltődése és 8 páncélja van, és 50 támadási sebzést okoz."
+    },
+    "circlet-of-the-omniscience": {
+      "description": "Egy egység gyógyítása a gyógyítás 75%-ával egyező mágikus sebzést okoz a(z) 450 egységen belüli ellenségeknek. A bónusz életerő-töltődés is gyógyításnak számít."
+    },
+    "claszureme-cloak": {
+      "description": "Sebzés elszenvedésekor 20% eséllyel ütközéstelen mozgást, sebezhetetlenséget és 1000 mozgási sebességet ad 1.5 másodpercre. 5 másodpercenként egyszer aktiválódhat."
+    },
+    "explosive-boots": {
+      "description": "Minden 1000 egység megtett út után egy Proximity Mine-t telepít. Az aknák 1 mp után élesednek, és felrobbannak, amikor egy ellenség 175 egységen belülre jön, 200 mágikus sebzést okozva a(z) 300 egységen belüli ellenségeknek. Az eltalált ellenségek 5 mp-re halmozódó 10% mágiaellenállás-csökkentő gyengítést kapnak."
+    },
+    "fishing-pole": {
+      "description": "Minden támadásból kivéd 20 fizikai sebzést. Minden elszenvedett 600 sebzés erős megszüntetést alkalmaz rajtad. Ha kapitányt ölsz, vagy a gyengítéseid hatása alatt hal meg egy, akkor az egy halat dob. Egy hal megevése maradandóan 5 harctávot és 2 sebzéskivédést ad."
+    },
+    "flightless-tachi": {
+      "description": "A támadások halmozódó vérzést alkalmaznak az ellenségen, amely 7 másodpercig másodpercenként az eredeti támadás sebzésének 4%-át okozza fizikai sebzésként."
+    },
+    "frogling-bell": {
+      "description": "Varázslás vagy erősítés alkalmazása egy szövetségesen 10 mp-re megidéz egy kis békát, amely 2 mp-enként egy dalt játszik. Mindegyik új kis béka a sorban következő dalt játssza. A Bullbelly Blitz 30 mágikus sebzést okoz a közeli ellenségeknek, a szövetséges hősöknek pedig a támadási sebzés 25%-át adja mágikus többletsebzésként, valamint 8% varázslaterősítést. A Hotfeet Hustle 12% mozgási sebességet és 75% lassítás-ellenállást ad a szövetségeseknek. Az Island Elixir 40 ponttal gyógyítja a szövetséges hősöket."
+    },
+    "frostburn-skull": {
+      "description": "Mágikus vagy tiszta sebzés okozása egy ellenségnek egy példány Frostbite-ot alkalmaz rá 4 mp-re. A gyengítés 10 alapsebzést okoz, és mindegyik példány 3%-kal lassít, és másodpercenként az intelligenciád 10%-át okozza további mágikus sebzésként."
+    },
+    "fundamental-threads": {
+      "description": "Automatikusan összeköt egy szállal a 600 egységen belüli legközelebbi 1 szövetséges hőssel, mindkettőtöknek 8% mozgási sebességbónuszt adva. Amikor életerőt vagy manát állítasz helyre, az összekötött egység megkapja annak 40%-át. A szál elszakad, amikor a szövetséges egység több mint 1000 egységre távolodik."
+    },
+    "gatling-core": {
+      "description": "Valahányszor támadsz, egy példány 20 támadási sebességet kapsz (legfeljebb max. 10 darabig). A mozgás az összes példányt eltávolítja."
+    },
+    "gorgons-gem": {
+      "description": "Alap erőd 100%-a intelligenciává alakul. A mana minden sebzés elleni védőpajzzsá alakul. A varázslatok az okozott sebzésük 15%-ának megfelelő mennyiségű manát töltenek vissza."
+    },
+    "grand-magus-staff": {
+      "description": "Valahányszor te vagy egy szövetséges egység 800 egységen belül képességet használ, 1 Kíváncsiságot kapsz 10 másodpercre. Egy kapitány képességgel megölése 1 maradandó Kíváncsiságot ad. Mindegyik Kíváncsiság 1 alap támadási sebzést, 0.5% erősítés- és gyengítésidőtartamot, és 2 hatóterület-bónuszt ad."
+    },
+    "gummy-vitamin": {
+      "description": "Ellenség támadásakor 1 zombit idéz meg, amelyek 20 + a erőd 10%-át okozzák sebzésként, és 4 mp-ig élnek."
+    },
+    "jaw-of-the-vile": {
+      "description": "18% életlopást ad. Minden 10 megölt creep után maradandóan 1 maximális életerőt, minden megölt kapitányért pedig maradandóan 10 maximális életerőt kapsz."
+    },
+    "keen-beacon": {
+      "description": "Minden 3 varázslásod után 2 lövegtorony esik le körülötted. A leérkezés 50 mágikus sebzést okoz a(z) 250 egységen belüli ellenségeknek, és hátralöki őket. Mindegyik lövegtorony 9 mp-ig 1 mp-enként rakétát lő ki. A rakéták 40 + az intelligenciád 50%-ának megfelelő mágikus sebzést okoznak, és ennek 50%-a szétterül a(z) 200 egységen belüli ellenségekre."
+    },
+    "kings-pincer": {
+      "description": "Gyengítés alkalmazása egy ellenségre 6 másodpercre mérget fecskendez bele. A megmérgezett ellenségek halálkor felrobbannak, 50 + az összesített tulajdonságpontjaid 20%-át okozva mágikus sebzésként a(z) 400 egységen belüli ellenségeknek."
+    },
+    "lightning-generals-hat": {
+      "description": "Képesség varázslása után a következő 3 támadásod 300 sugárban a maximális manád 10%-ának megfelelő sebzést okoz."
+    },
+    "loomkeepers-chausses": {
+      "description": "A semleges tárgybillentyűd megnyomásával 4 mp-re maximális mozgási sebességet kapsz és láthatatlanná válsz. Az egységeken áthaladás 150 mágikus sebzést okoz minden megérintett ellenségnek. Újratöltődési idő: 9 mp."
+    },
+    "nightsilver-glaive": {
+      "description": "Támadásaid sarlókat hoznak létre, amelyek 3 alkalommal pattannak ellenségek között 500 távolságon belül, minden pattanásnál 50%-kal kevesebb sebzést okozva."
+    },
+    "nishai-totem": {
+      "description": "Képesség varázslása 1.1 másodpercre megbénítja a(z) 350 hatótávolságon belüli ellenségeket, és 90 sebzést okoz. A képességeid által megölt ellenségek elrepülnek, 100 + az erőd 50%-ának megfelelő mágikus sebzést okozva az ellenségeknek, amelyeken áthaladnak, és 1.1 másodpercre megbénítják azokat."
+    },
+    "nothl-spear": {
+      "description": "Mostantól nincs manád. A képességeid a manaköltségük x 1.5 életerőbe kerülnek. Az erőd 4%-ával egyező életerő-töltődést kapsz. A támadásaid 8 mp-ig másodpercenként 12 mágikus sebzést okozva égetik az ellenségeket. Minden támadás hozzáad egy példányt."
+    },
+    "old-pebble": {
+      "description": "Megszerzéskor, és valahányszor teljesítesz egy harci szakaszt, 7%-kal nősz, véglegesen 1 páncélt, 20 alap támadási sebzést és 4 mozgási sebességet kapsz, de 5% támadási sebességet vesztesz."
+    },
+    "olympian-gauntlets": {
+      "description": "A támadásaidnak 50% esélyük van egy Arc Lightninget elindítani, ami 10 + az intelligenciád 50%-át okozza mágikus sebzésként, és legfeljebb 6 ellenség között ugrik át 450 egységen belül."
+    },
+    "oyo-malt-draught": {
+      "description": "20% hatásellenállást kapsz. A mozgási sebességed 1 mp-enként váltakozva 25%-kal nagyobb vagy 10%-kal kisebb. 25% életerő alatt 2% maximális ÉP-alapú töltődést kapsz."
+    },
+    "paragons-hammer": {
+      "description": "Az ellenségek elleni támadásaid a támadási sebzésed 20%-át okozzák tiszta többletsebzésként, és egy példány Zealt adnak. Amíg van Zealed, támadhatsz szövetségeseket, hogy elhasználj egy példányt, és a támadási sebzésed 75%-ával gyógyítsd őket."
+    },
+    "phoenix-ash": {
+      "description": "Halálkor perzselő nappá válsz, ami másodpercenként 40 + az erőd 100%-át okozza mágikus sebzésként a közeli ellenségeknek. 6 másodperc múlva a nap felrobban, 1.5 másodpercre megbénítva a közeli ellenségeket, téged pedig újraéleszt teljes életerővel, manával és frissített képességekkel. A napnak 10 életegysége van. Szakaszonként csak egyszer aktiválódhat."
+    },
+    "razzils-midas-tonic": {
+      "description": "Egy egység megölése aranyzsákot dob, amely 2–5 aranyat ad."
+    },
+    "rigwarls-backplate": {
+      "description": "10%-kal kevesebbet sebződsz oldalról, és 25%-kal kevesebbet hátulról. 3 másodpercenként, és hátulról elszenvedett 200 sebzésenként egy Quill Spray-t lősz ki, ami 40 fizikai sebzést okoz a(z) 650 egységen belüli ellenségeknek. Mindegyik találat 15 további sebzést ad a Qulll Spraynek azon az ellenségen 14 másodpercre, legfeljebb 400 értékig."
+    },
+    "rizzraks-saw": {
+      "description": "Képesség varázslása rendkívül éles pengéket pörget körülötted, amelyek 100 + a páncélod x 10 tiszta sebzést okoznak az ellenségeknek 325 egységen belül, és kivágják a fákat, fánként 16 többletsebzéssel. Amikor megtámadnak, 10 másodpercre egy Reactive Armor példányt kapsz, legfeljebb 10 példányig. Mindegyik példány 1 páncélt és 0.5 életerő-töltődést ad."
+    },
+    "rune-cache": {
+      "description": "Minden szakasz elején, majd 50 másodpercenként megkapod egy véletlenszerű erősítő rúna hatását, 100% hatékonysággal."
+    },
+    "shadow-priests-chasuble": {
+      "description": "Amikor te vagy egy 700 egységen belüli szövetséges egyszerre több mint 200 sebzést szenved, egy Shadow Wave indul meg felé, amely legfeljebb 5 alkalommal megpattan. Az eltalált szövetségesek 125 életerőt gyógyulnak, az eltalált ellenségek 125 fizikai sebzést szenvednek. Az eltalált szövetségesek 5 mp-re 4 páncélt kapnak, az eltalált ellenségek pedig 4 páncélt vesztenek."
+    },
+    "shodo-tanto": {
+      "description": "A(z) 700 egységen belüli legtöbb életerejű ellenség 10.0 másodpercre meg lesz jelölve. A megjelölt célpont megtámadása 175% kritikus sebzést okoz neki, és 0.6 mp-re megbénítja őt és az összes ellenséget 250 egységen belül. A következő jelölés 4 mp múlva alkalmazódik."
+    },
+    "shopkeepers-favor": {
+      "description": "A szakaszonkénti első 2 bolt-újradobás ingyenes, és nem növeli az újradobás árát."
+    },
+    "side-gunner": {
+      "description": "1 oldallövészt kapsz, akik 1.5 mp-enként a támadásoddal támadják az ellenségeket."
+    },
+    "skeletal-grimoire": {
+      "description": "Minden ölés egy Skeleton Warriort vagy Skeleton Archert támaszt fel 10 mp-re. A csontvázak önállóan harcolnak, és nem irányíthatók. A Skeleton Warriornak 200 életereje van, és 30 sebzést okoz. A Skeleton Archernek 150 életereje van, és 25 sebzést okoz. Max csontvázak: 20."
+    },
+    "slom-whistle": {
+      "description": "2 ragadozó madarat kapsz, amelyek körülötted köröznek, és 3 mp-enként zuhanórepüléssel támadják a közeli ellenségeket, 5 + az erőd 75%-ának megfelelő sebzést okozva nekik, és 0.8 mp-re legyökereztetve őket."
+    },
+    "slyraks-heart": {
+      "description": "20 ellenség megölése után 15 mp-re távolsági támadású sárkánnyá változol. Sárkányként 35 mozgási sebességet, 300 harctávot és 150 varázslási távolságot kapsz. Ezenkívül a támadásaid 275 egység területen 35% szétterülő sebzést okoznak az ellenségeknek."
+    },
+    "snowball-from-cobalt": {
+      "description": "Az ellenségek 350 egységen belül 10%-kal lassulnak, 40 támadási sebességet vesztenek, és 10%-kal több fizikai sebzést szenvednek. A támadásaidnak 20% esélyük van Walrus Punchra 250%-os kritikus találattal, és 5% esélyük van Walrus Kickre 150%-os kritikus találattal."
+    },
+    "spectral-prowlers": {
+      "description": "Maradandóan ütközéstelen mozgást és 20% mozgási sebességet kapsz. Mozgás közben 1 mp-ig tartó spektrálnyomot hagysz magad után. A nyomon lévő szövetségesek ütközéstelen mozgást és ugyanennyi mozgási sebességet kapnak. A nyomon lévő ellenségek másodpercenként 20 + az ügyességed 50%-át szenvedik el tiszta sebzésként."
+    },
+    "staff-of-the-scion": {
+      "description": "1.2 másodpercenként Arcane Boltot lő a legközelebbi ellenségre 1200 egységen belül. A lövedék 25 + az intelligenciád 150%-át okozza mágikus sebzésként."
+    },
+    "stormcrafters-armor": {
+      "description": "Amikor a maximális életerőd 15%-ánál több sebzést szenvedsz, a(z) 400 egységen belüli ellenségek 50 egységgel azon a távolságon túlra lökődnek, és a sebzés mértékének 100%-ával, plusz az intelligenciád 300%-ával megegyező mágikus sebzést szenvednek. 0.4 mp-re sebezhetetlenné válsz."
+    },
+    "strygwyrs-tooth": {
+      "description": "Egy egység megölésekor a maximális életerőd 1%-ával gyógyulsz. Első képességed használata egy 600 sugarú Blood Rite-ot fest a célpontjára. 2.6 mp után 150 + a jelenlegi életerőd 10%-ának megfelelő tiszta sebzést okoz a benne lévő ellenségeknek. Újratöltődési idő: 10 mp."
+    },
+    "trample-claws": {
+      "description": "350 egységnyi mozgás után a támadási sebzésed 60%-ával sebzed az ellenségeket 300 hatóterületen."
+    },
+    "ultimyr-hellchains": {
+      "description": "Gyengítés alkalmazása egy ellenségen 8 mp-re Fatal Bondst alkalmaz rá. Amikor Fatal Bonds alatt álló egységet sebzel, az összes többi ellenség, akire Fatal Bondsot tettél, elszenvedni annak a sebzésnek a(z) 15%-át."
+    },
+    "unicycle": {
+      "description": "A semleges tárgybillentyűd megnyomásával felszállsz egy egykerekűre. Azon utazva élesen abba az irányba fordulsz, ahová kattintasz, továbbra is tudsz támadni és varázsolni, és áthaladsz az ellenségeken, 200 mágikus sebzést okozva mindegyik eltalált ellenségnek. A leszálláshoz nyomd meg a semleges tárgybillentyűdet, a Megállást vagy a Tartást."
+    },
+    "veil-of-avernus": {
+      "description": "A maximális életerőd 20%-a minden sebzés elleni védőpajzzsá alakul. 22 másodpercenként erős megszüntetést és új védőpajzsot kapsz. Amikor egy védőpajzs teljesen elfogy vagy lecserélődik, felrobban, a védőpajzs maximumának 80%-át okozva sebzésként az ellenségeknek 675 hatótávban."
+    },
+    "voodoo-staff": {
+      "description": "Az ultimate képességed varázslása egy Death Wardot idéz a helyeden 7 másodpercre. A ward 75 tiszta sebzéssel támadja a közeli ellenségeket, és támadásai legfeljebb 6 alkalommal megpattannak 575 egységen belüli ellenségek között. Újratöltődési idő: 20 mp."
+    },
+    "xins-flame": {
+      "description": "A tőled 300 egységen belüli ellenségek másodpercenként az elsődleges tulajdonságod 50%-át szenvedik mágikus sebzésként. Amikor teleportálsz, vagy egy szövetséges képessége vagy tárgya elmozgat, egy Fire Remnantet hagysz magad után, ami 60 másodpercig tart. Kattints jobb egérgombbal a Remnantra, hogy odarohanj, és 450 egység sugarú robbanást okozz. Minden ellenség, akin áthaladsz, és akit elkap a robbanás, az elsődleges tulajdonságod 500%-át szenvedi mágikus sebzésként."
+    },
+    "yurneros-katana": {
+      "description": "A támadásaidnak 15% esélyük van a kritikus találatra. A kritikus találat 100% + ügyességenként 1% sebzést okoz. A következő támadásod 2 mp-re Swiftslasht aktivál, ami 50 támadási sebességet ad. Mindegyik Swiftslash támadás kritikus találatot okoz. 0.3 mp-ig sebezhetetlen vagy, miután véget ér. Újratöltési idő: 15 mp"
+    },
+    "zarukina-cape": {
+      "description": "Minden támadás ad egy példányt, ami 6 mp-re 6% mozgási sebességet és 3% kitérést ad. A mozgási sebességed nincs korlátozva."
+    },
+    "attunement-core": {
+      "description": "A Tempest Double az 1. szinten megtanulható, és +1 max. szintet kap. A Tempest Double-nek mostantól nincsenek büntetései, és 6 mp-cel tovább tart."
+    },
+    "blastfire-wraith": {
+      "description": "A Spark Wraith passzív képességgé válik. Minden 3. támadás egy Spark Wraith-et indít a célpontodhoz legközelebbi ellenségre, ami 100% sebzést okoz."
+    },
+    "double-bubble": {
+      "description": "A Magnetic Fieldnek 2 töltete van. A Magnetic Field támadási sebességbónusza összeadódik önmagával, és mindegyik Magnetic Field összeadódó +50 támadási sebzést és +50 harctávot is ad. A közelharci egységek a harctávbónusz 25%-át kapják."
+    },
+    "flux-capacitor": {
+      "description": "A Flux 2.0x annyi sebzést okoz minden ellenségnek a hátralökési terület körül. 75 egységgel növeli a Flux hátralökési sugarát."
+    },
+    "bloody-banner": {
+      "description": "A Berserker's Call 7 másodpercig aktív marad Axe körül, gúnyolva a közelébe jövő ellenségeket. Minden újonnan kigúnyolt ellenség 0.1 másodperccel meghosszabbítja az időtartamot, és 0.5 bónusz páncélt ad Axe-nek. A kigúnyolt ellenségek támadásai 2 támadásnak számítanak a Counter Helix szempontjából. A bónusz időtartam az alapidőtartam 200%-ára korlátozott."
+    },
+    "bloody-stew": {
+      "description": "A Battle Hunger gyógyítása és életlopása az érintett egységtől 600 egységen belüli szövetségeseknek is életerőt tölt vissza, 50% hatékonysággal."
+    },
+    "executioners-whetstone": {
+      "description": "Minden creep, amelyet Axe Culling Blade-del öl meg, 25 tiszta sebzést ad a következő olyan Culling Blade-jéhez, amely kapitány vagy főellenség közelében talál célba. Az a Culling Blade minden eltalált ellenségnek okozza a többletsebzést."
+    },
+    "raging-rotor": {
+      "description": "A Counter Helix 60 manáért aktiválható. 2 másodpercen belül 5 alkalommal aktiválva Axe tombolásba kezd: a levegőbe emelkedik, és 3 másodpercig 0.25 másodpercenként automatikusan Counter Helixet használ."
+    },
+    "bloated-bilesac": {
+      "description": "A Cosmic Horrorok halálkor felrobbannak, és a Cosmic Horrorok becsapódási sebzésének és Madnessének 100%-át okozzák a becsapódási sugáron belüli összes ellenségnek. Az eltalált ellenségek 0.2 mp-re 100%-kal lelassulnak. A Lesser Horrorok a sebzés, Madness és lassítási időtartam 50%-ával robbannak fel."
+    },
+    "curse-whistle": {
+      "description": "A Shriek of Suggoth által eltalált szövetségesek a sebzésének mennyiségével gyógyulnak, és 3 mp-re 40% fizikai és mágikus életlopást kapnak. Bex szintén megkapja az életlopást, amíg a Shriek of Suggoth aktív."
+    },
+    "engorgers-orb": {
+      "description": "A The Howling Mass az 1. szinten megtanulható, és +1 max. szintet kap. Amíg a The Howling Mass aktív, minden Bex által 600 egységen belül megölt ellenség +1 hatóterület-bónuszt ad a The Howling Mass hátralévő részére, és 1 másodperccel meghosszabbítja a időtartamát kapitányokért, illetve 0.1 másodperccel más egységekért. A bónusz időtartam az alapidőtartam 200%-ára korlátozott."
+    },
+    "fertile-wraps": {
+      "description": "Az Eldritch Grasp hatása alatt meghaló ellenségek 65% eséllyel egy Cosmic Horrort hoznak létre. A Cosmic Horrors megtanulása szükséges hozzá."
+    },
+    "arctic-coat": {
+      "description": "A Freezing Field az 1. szinten megtanulható, és +1 maximális szintet kap. A Freezing Field pontra célzott képességgé válik 800 varázslási távolsággal. Amíg aktív, Crystal Maiden egy helyben marad, és a jobb kattintás a kijelölt pont felé mozgatja a mezőt 400 sebességgel."
+    },
+    "chilling-cane": {
+      "description": "Az Arcane Aura megtanulása után átváltható képességet kapsz. Bekapcsolva Crystal Maiden varázslatai 20%-kal több manába kerülnek, de 20%-kal több sebzést okoznak."
+    },
+    "frosty-locket": {
+      "description": "A Crystal Nova varázslási távolsága globális. A Crystal Nova területén levő szövetségesek megkapják a varázslásból eredő Glacial Guard védőpajzsot, plusz a Crystal Nova sebzésének 65%-át."
+    },
+    "miniature-igloo": {
+      "description": "A Frostbite 1 másodperccel tovább tart, és célozhat szövetségeseket. A baráti Frostbite a sebzésének 100%-ával gyógyít, és a célpontot támadó ellenségek az időtartam 50%-ára Frostbite hatást kapnak."
+    },
+    "damathryx-belt": {
+      "description": "A Surge gyógyítása által érintett egységek 1 életerőt gyógyulnak minden megtett 10 egység után."
+    },
+    "ishkafels-kaleidoscope": {
+      "description": "Az Ion Shell célozható földre, egy Ion Shellt hozva létre ott, ami 50%-kal több ideig tart, de ellenségeket már nem célozhat. A bármelyik Ion Shelledben levő ellenségek 20%-kal lelassulnak."
+    },
+    "pocket-mirror": {
+      "description": "A Wall of Replica az 1. szinten megtanulható, és +1 max. szintet kap. Valahányszor varázsolsz, egy Wall of Replica illúziót hozol létre magadból, amely 12 mp-ig tart. Ezek az illúziók 2x annyi sebzést szenvednek, mint a Wall of Replica illúziók."
+    },
+    "quantum-knuckles": {
+      "description": "A Vacuum által elhúzott mindegyik ellenség 4 Intelligenciát ad 15 mp-re. Amíg aktív, a támadásaid a sebzésük 40%-át okozzák területi sebzésként a Vacuum sugarának 125%-os területén."
+    },
+    "gleaming-hammer": {
+      "description": "A Solar Guardian az 1. szinten megtanulható. A Celestial Hammer a földön marad 10 másodpercig, vagy amíg Dawnbreaker vissza nem hívja a Converge képességgel. Amíg a földön van, Solar Guardian aurát sugároz a Solar Guardian sugarának 50%-ával, és a Solar Guardian sebzésének és gyógyításának 40%-ával pulzál. A Starbreaker varázsolható, amíg a kalapács a földön van."
+    },
+    "pulsar-explosion": {
+      "description": "A Solar Guardian az 1. szinten megtanulható, és +1 max. szintet kap. Amikor Dawnbreaker földet ér a Solar Guardiannel, 8 Celestial Hammer repül ki minden irányba. Mindegyik pöröly 1 másodpercig a földön marad, majd visszatér Dawnbreakerhez, égő nyomot hagyva maga után. A földet érés meg is duplázza a Break of Dawn max. példányszámát, és 8 másodpercig megtartja azokat."
+    },
+    "solar-battery": {
+      "description": "A Luminosity 25 manáért varázsolható, 15 mp újratöltődési idővel. Dawnbreaker 5 másodpercre 100 támadási sebességet kap, és mindegyik támadása egy felerősített Luminosity támadás."
+    },
+    "sunward-armor": {
+      "description": "Amikor megtámadják, vagy 100 pontnál több varázssebzést elszenvedve Dawnbreaker 17% eséllyel visszavág egy Starbreaker suhintással. A Luminosity feltöltött támadása Starbreaker lecsapássá változik."
+    },
+    "dezun-charm": {
+      "description": "Amikor a Shadow Wave szövetségest gyógyít, 6 mp-re a Weave példányai x 10 nagyságú fizikai védőpajzsot is ad neki."
+    },
+    "gravediggers-cloak": {
+      "description": "Amíg egy egység Shallow Grave hatása alatt áll, a max. életereje 1%-ával gyógyul, valahányszor ellenséges egységet öl."
+    },
+    "hexbloom-orchid": {
+      "description": "A Poison Touch sújtotta egység elleni támadások 25% eséllyel további 100 fizikai sebzést okoznak, újra alkalmazzák a célpontra a Weave-et, és 450 egységen belül minden ellenségnek továbbterjesztik a Poison Touchot."
+    },
+    "nothl-sigil": {
+      "description": "A Nothl Projection az 1. szinten megtanulható, és +1 maximális szintet kap. Dazzle lelke +50 támadási sebességet kap, és támadásai az okozott sebzés 20%-át gyógyítják a testen."
+    },
+    "aviators-radio": {
+      "description": "A Call Down az 1. szinten megtanulható. Amikor a Homing Missile eltalálja a célpontját, lehív egyetlen Call Down csapást a célpont helyére, a sebzése és a lassítási időtartama 75%-ával."
+    },
+    "napalm-array": {
+      "description": "A Flak Cannon első 1 támadásának minden lövése tűznyomot hagy maga után az útvonalán 4 másodpercre, ami 0.5 másodpercenként Gyrocopter támadási sebzésének 40%-át okozza a benne levő ellenségeknek."
+    },
+    "rocket-rig": {
+      "description": "A Rocket Barrage 1.5 másodperccel tovább tart. A Rocket Barrage szövetségesre vagy földre célozhatóvá válik 815 varázslási távolsággal. Szövetségest célozva ő fogja kilőni a sorozatot. A földre célzás egy tornyot telepít, amely kilövi a sorozatot, és ellenségeknek sebezhetetlen."
+    },
+    "wingmans-badge": {
+      "description": "A Call Down az 1. szinten megtanulható, és +1 max. szintet kap. Mindegyik Call Down csapás 2 köteléktársat idéz meg, akik átrepülnek a csatatér fölött, és minden hatótávolságban levő ellenséget Rocket Barrage-zsal találnak el."
+    },
+    "bandits-net": {
+      "description": "A Bushwhack hálója fát is növeszt, ahol földet ér, ami 9 másodpercig tart. Minden elültetett fa egy Bushwhack akna, amely 3 másodpercenként felrobban maga körül."
+    },
+    "conifer-caltrops": {
+      "description": "Amíg a Scurry aktív, azonnal, majd 400 megtett távolságonként egyszer fát ültetsz. A fa azonnal Acorn Shotot lő egy tőle 500 egységen belüli ellenségre, ami az Acorn Shot pattanásszámának 25%-ában pattan újra."
+    },
+    "seed-repeater": {
+      "description": "A támadásaidnak 24% esélyük van Acorn Shotot lőni a célpontra."
+    },
+    "squirrel-scope": {
+      "description": "A Sharpshooter az 1. szinten megtanulható, +1 max. szintet kap, és 50%-kal kevesebb manába kerül. Sharpshooterrel ellenséges kapitányt ölve annak újratöltődési ideje frissül, és maradandóan 2% varázslaterősítést ad, szakaszonként legfeljebb 5 kapitányig."
+    },
+    "buluphonts-aureal-halo": {
+      "description": "A Deafening Blast minden irányban terjed. Lefegyverzés helyett az ellenségek a lefegyverzés időtartamának 150%-ára összezavarodnak. Az összezavarodott ellenségek távolságivá válnak, 100 támadási sebességet és 25% többletsebzést kapnak, és a legközelebbi szövetségesüket támadják, vagy saját magukat, ha nincs szövetséges."
+    },
+    "gasters-focusing-lens": {
+      "description": "Az Alacrity 3 másodperccel tovább tart, és hatására a támadások tűzgolyókká változnak. A tűzgolyók eltalálják a célpontot, majd 700 egységnyit tovább haladnak, az eredeti támadási sebzés 100%-át okozva, és 3 másodpercig másodpercenként a Sun Strike sebzésének 20%-ával égetve az ellenségeket, akiken áthaladnak."
+    },
+    "sadrons-fourfold-splinter": {
+      "description": "A Cold Snap hatására jégcsapok repülnek ki a célpontjából, amelyek a fagyási sebzés 125%-át okozzák az ellenségeknek, akiken áthaladnak, és az Ice Wall sebzésének és lassításának 65%-át alkalmazzák. Ha a célpont meghal, a Cold Snap 625 egységen belül átpattan a legközelebbi ellenségre."
+    },
+    "sol-apex-mirror": {
+      "description": "A Sun Strike 2 töltetet kap, 200 sugarú lesz, és 0.5 másodperc után csapódik be. A Sun Strike varázslása Invoker helyén is okoz egyet. Becsapódáskor minden egység mindegyik Sun Strike hatókörében a másikhoz teleportálódik. Minden eltalált ellenség a Chaos Meteor sebzésének 75%-át szenvedi el, és 3 másodpercig ég."
+    },
+    "taraks-triune-orb": {
+      "description": "A Chaos Meteor 2 további meteort hív le az első mellett."
+    },
+    "celestial-saddle": {
+      "description": "Az Illuminate által eltalált ellenségekre 4 mp-re Solar Bind hat. Az Illuminate által eltalált szövetségesek 4 mp-re 20% mozgási sebességet kapnak."
+    },
+    "prayer-beads": {
+      "description": "A Chakra Magic 1 további hősre hat."
+    },
+    "sanctified-shroud": {
+      "description": "A Blinding Light védőpajzsot ad a hatóterületén lévő szövetségeseknek, amely minden sebzést blokkol a Blinding Light sebzésének 75%-áig. A védőpajzs a Blinding Light gyengítési időtartamának 150%-áig tart."
+    },
+    "wizards-staff": {
+      "description": "A Spirit Form az 1. szinten megtanulható, és +1 max. szintet kap. Spirit Form alatt a Keeper of the Light ütközéstelen mozgást kap, és másodpercenként 10 + az intelligenciájának 15%-át okozza mágikus sebzésként a(z) 250 egységen belüli ellenségeknek. Varázslatok használata 6 másodpercre 50%-kal megnöveli a sebzést és a hatósugarat. Függetlenül halmozódik."
+    },
+    "adepts-talon": {
+      "description": "A Shodo Sai bármilyen fajta sebzést képes hárítani. A hárítási jelet kiváltó támadásoknak 50% életlopása van."
+    },
+    "kraws-old-faithful": {
+      "description": "A Raptor Dance az 1. szinten megtanulható. A Grappling Claw támadásának 100% életlopása van. A Grappling Claw varázslása egy képmást hagy belőled a kiindulási helyeden, minden húzva megtett 250 egységnyi távolság után, és ott, ahol földet érsz. 1.0 másodperc után minden képmás végrehajt egy Raptor Dance csapást, a hatósugarának 25%-ával és a sebzésének 100%-ával."
+    },
+    "resonant-uchigatana": {
+      "description": "Az Echo Slash szélessége 10 egységgel nő. Mindegyik Echo Slasht fél időközzel később egy visszhang követ, amely hátrafelé vág onnan, ahonnan Kez elindult."
+    },
+    "shadowhawks-charm": {
+      "description": "A Raven's Veil az 1. szinten megtanulható, és +1 max. szintet kap. A Raven's Veil a szövetségeseknek is megadja az erősítését, ahogy terjed. Jelölés kiváltása 4 mp-cel csökkenti Kez leghosszabb újratöltődési idejű képességének és annak párjának az újratöltődési idejét, valamint 4 másodpercnyi Raven's Veil láthatatlanságot ad."
+    },
+    "captains-wheel": {
+      "description": "A Ghostship az 1. szinten megtanulható, és +1 max. szintet kap. Amikor a Ghostship becsapódik, 3 másodpercig 0.25 másodpercenként Torrentek törnek elő véletlenszerű pontokon 300 távolságon belül a becsapódási helytől."
+    },
+    "claddish-cutlass": {
+      "description": "A Tidebringer 2 töltetet kap. A Tidebringer területi sebzése által eltalált mindegyik ellenség 5 másodpercig 4% mozgási sebességbónuszt és sebzést ad, ami legfeljebb 10 példányig halmozódhat."
+    },
+    "sea-legs": {
+      "description": "Amíg az X Marks the Spot hat rád, 300 megtett távolságonként egy Torrentet idézel meg a jelenlegi helyeden, amely a sebzése 75%-át okozza."
+    },
+    "tiny-boat": {
+      "description": "A Ghostship az 1. szinten megtanulható. A Torrent varázslása egy kicsi Ghostshipet küld a Torrent irányába, ami annak kitörésekor csapódik be. A hajó a Ghostship méretének 20%-a, a sebzésének 20%-át okozza az ellenségeknek, amelyeken áthalad, szövetséges hősökre pedig az Admiral's Rum 20%-át és időtartamát okozza."
+    },
+    "bottomless-gullet": {
+      "description": "Amikor a Catchy Lick megöli az elsődleges célpontját, Largo maradandóan 0.7 erőt (kapitányoktól 4x annyit) kap, valamint egy védőpajzsot, amely az ereje x 5 mennyiségű mindenfajta sebzést kivéd 10 másodpercig."
+    },
+    "frogling-flippers": {
+      "description": "A Frogstomp Largo minden 2 erejéért 1%-kal több sebzést okoz."
+    },
+    "stomping-metronome": {
+      "description": "Az Amphibian Rhapsody az 1. szinten megtanulható, és +1 max. szintet kap. Valahányszor Largo az Amphibian Rhapsody alatt ütemre eltalál egy dalt, egy egyimpulzusos, a Frogstomp sebzésének 30%-át sebző Frogstomp repül ki egy véletlenszerű ellenségre 400 egységen belül."
+    },
+    "swan-song-score": {
+      "description": "Az ellenségek, akik maradék Croak of Genius sebzéssel halnak meg, felrobbannak, a megmaradt sebzés 50%-át okozva az ellenségeknek 350 egységen belül."
+    },
+    "bronze-legion-emblem": {
+      "description": "Amíg ellenség van az Overwhelming Odds hatósugarában, 3.0 másodpercenként egy 25% méretű Overwhelming Odds csap le egy véletlenszerű ellenségre abban a sugárban. Megadja a támadási sebességének és Shardos védőpajzsának 25%-át."
+    },
+    "commanders-warhorn": {
+      "description": "A Gladiators, Unite! az 1. szinten megtanulható, és +1 max. szintet kap. A Gladiators, Unite! 3 sebezhetetlen kőcsarnoki katonát idéz meg, akik az arénában levő ellenségekkel harcolnak annak időtartama alatt. Mindegyik katona alap támadási sebzése 20 + 3 x a Gladiators, Unite! Legion Commanderre vonatkozó varázslásonkénti max. maradandó alapsebzése plusz minden maradandó többletsebzés, amit Legion Commander a Gladiators, Unite!-ból szerzett. A katonák ölései megadják a Gladiators, Unite! jutalmait minden szövetségesnek az arénában."
+    },
+    "pyrebrand": {
+      "description": "A Press The Attack 1% maximális életerő-töltődést biztosít, és 600 távolságon belül égeti az ellenségeket másodpercenként a megerősített egység teljes életerő-töltődésének 100%-ával megegyező mágikus sebzéssel."
+    },
+    "stonehall-gauntlet": {
+      "description": "A támadásaidnak 25% esélyük van Moment of Courage aktiválására a számlálója nullázása nélkül. A szövetséges hősök támadásainak feleekkora esélyük van saját Moment of Courage ellentámadás aktiválására."
+    },
+    "brightest-core": {
+      "description": "Amikor a Light Strike Array földet ér, 7 tűzgolyót lő ki a legközelebbi ellenségek felé Lina harctávján belül. Mindegyik tűzgolyó az ő támadási lövedéksebességével repül, és minden ellenséget megtámad, akin áthalad."
+    },
+    "dragon-wings": {
+      "description": "A Dragon Slave 100 varázslási távolságot kap. A Dragon Slave az általa megtett minden 250 távolság után lehív egy 50% sugarú és sebzésű Light Strike Array-t. Amíg a Dragon Slave Alt-varázsláson van, Lina a célhelyhez lovagol rajta, sebezhetetlenül és a világon kívül, amíg meg nem érkezik."
+    },
+    "smoldering-soul": {
+      "description": "Lina támadásai a sebzésük alapján Slow Burnt alkalmaznak, Fiery Soul töltetenként 3% erősséggel."
+    },
+    "splintered-bolt": {
+      "description": "A Laguna Blade az 1. szinten megtanulható, és +1 max. szintet kap. A Laguna Blade 200 ponttal több sebzést okoz. A varázslása 0.4 másodpercenként 2 további lövedéket is lő a legtöbb életerejű ellenségekre a Lina előtti kúp alakú területen. A plusz lövések ugyanazt a célpontot is eltalálhatják, ha nincs más célpont a közelben."
+    },
+    "porters-gauntlets": {
+      "description": "A Dispose minden egységet megragad a célponttól 250 egységen belül, és legfeljebb 4 másodpercig a feje fölött tartja őket. Tartás közben a Dispose Throwra cserélődik, ami az összes tartott egységet legfeljebb a Dispose dobási távolsága plusz 600 egységre hajítja, a Dispose sebzését plusz dobott ellenségenként 20 sebzést és a Dispose lassítását okozva a földet érés helyén levő ellenségeknek."
+    },
+    "royal-escort-sash": {
+      "description": "A Bodyguard mostantól nem igényel célpontot a varázsláshoz, hanem helyette aura, amely a Marci körül 400 egységen belüli minden szövetségesre hat. A védőpajzs teljesen meg van osztva, és az alapértékének 175%-a. A szövetségesek kapitányoknak sebzést okozva újra tudják tölteni védőpajzsot."
+    },
+    "springstep-boots": {
+      "description": "Az Unleash az 1. szinten megtanulható. Ha Marci fejlesztette az Unleash-t, a Rebound utáni földet érés után teljes Fury kombinációt kap 50% hatékonysággal. Ha az Unleash már aktív, ehelyett az időtartama 3 másodperccel meghosszabbodik."
+    },
+    "tempest-wraps": {
+      "description": "Az Unleash az 1. szinten megtanulható, és +1 max. szintet kap. Valahányszor Marci befejez egy Fury kombót, 2.5 másodpercre 500 mozgási sebességet kap. Ez a sebesség figyelmen kívül hagyja a mozgási sebességkorlátot. Mindegyik Unleash impulzus, ami ellenséget talál el, 2 másodperccel csökkenti Marci nem ultimate képességeinek hátralévő újratöltődési idejét."
+    },
+    "boomstick": {
+      "description": "Amikor a Spear of Mars eléri haladási útja végét, felrobban, a Spear of Mars sebzésének 150%-át sebezve, és hátralökve az ellenségeket 600 sugáron belül. Az ellenségek 200 egységnyire lökődnek hátra. A felnyársalt ellenségek véletlenszerű irányokba repülnek. Azok a kapitányok, amelyeket azután találnak el, hogy a Spear of Mars felnyársalta a maximális számú kapitányt, egyenként felrobbannak. Egy ellenséget lándzsánként csak egy robbanás találhat el."
+    },
+    "colosseum": {
+      "description": "Az Arena of Blood 2 körkörös falat emel. Mindegyik falnak saját lándzsái vannak, és a bónuszok minden fal után, amelyen belül egység áll, összeadódnak."
+    },
+    "legion-standard": {
+      "description": "Amíg a Bulwark aktív, 4 sebezhetetlen katona halad alakzatban Marssal. Az alakzat a Bulwark minden aktiválásakor vált két sor között az oldalain, egy négyzet között körülötte, és egy V között mögötte. Az alakzat akkor is vált, amikor Mars Spear of Marsot vagy God's Rebuke-ot varázsol, miközben a Bulwark aktív. Másodpercenként egyszer mindegyik katona az előtte levő ellenséget támadja Mars támadása + 75 sebzéssel, 325 egységgel hátralöki és 1.0 mp-re 30%-kal lassítja. Egy ellenséget támadásonként csak egy katona támadhat. A katonák támadásai nem tudnak kritikus sebzést, területi sebzést és életlopást okozni, sem találati hatásokat aktiválni."
+    },
+    "total-rebuke": {
+      "description": "Mars a God's Rebuke célhelyéhez teleportál, és God's Rebuke-kal csap le maga előtt és mögött."
+    },
+    "moonlit-fletching": {
+      "description": "Kapitány vagy főellenség megölése Sacred Arrow-val maradandóan 4 %-kal növeli a Sacred Arrow sebzését."
+    },
+    "moonstrider-saddle": {
+      "description": "Mirana a Leap közben immunis a gyengítésekre és a sebzésre. Amikor földet ér, a(z) 300 egységen belüli szövetségesei is megkapják a Leap bónuszait, és Mirana, valamint ezek a szövetségesek Moonlight Shadow-t és 20% mágiaellenállást kapnak a Leap bónuszainak időtartamára. A Moonlight Shadow láthatatlanságának 1.0 másodperces eltűnési ideje van."
+    },
+    "starcallers-sight": {
+      "description": "A Starstorm fenntartott, legfeljebb 800 egység távolságra lévő területre célzott képességgé válik. Mialatt Mirana legfeljebb 4 másodpercig fenntartást végez, 0.25 másodpercenként meteor talál el egy véletlenszerű ellenséget a területen. Mindegyik másodlagos Starstorm célpont találatonként újabb meteort ad hozzá."
+    },
+    "sunburst-quiver": {
+      "description": "A Solar Flare az 1. szinten megtanulható, és +1 max. szintet kap. Solar Flare varázslása annak időtartamára megadja Mirana és szövetségesei támadásainak a Celestial Quiver bónusz mágikus sebzésének és tárgyhatásosságának 50%-át."
+    },
+    "deadeye-flintlocks": {
+      "description": "Gunslinger aktiválódásokkor az eltalált célpontok Dead Shotot lőnek ki, a Dead Shot sebzésének 50%-ával. Újratöltődési idő: 2 mp."
+    },
+    "restless-round": {
+      "description": "Amikor a Dead Shot eltalál egy ellenséget, egy visszatért emelkedik fel, és köröz legfeljebb 5 másodpercig a találat helye körül. Egy teljes kör után, vagy 2 alkalommal támadva eltűnik, és a The Calling sebzését és elhallgattatását alkalmazza az érintett ellenségeken. Egy visszatért minden ellenséget csak egyszer találhat el. Egy kapitány eltalálása 3 visszatértet idéz meg. A The Calling megtanulása szükséges hozzá."
+    },
+    "revenant-charm": {
+      "description": "A The Calling mostantól nem formál kört. Helyett a visszatértek sebezhetetlen szellemekként emelkednek fel, akik a közeli ellenségekre vadásznak, a The Calling sugarával megegyező sebességgel mozogva. Mindegyik visszatért támadása a The Calling sebzését okozza, és alkalmazza annak elhallgattatását és lassítását. A visszatértek a The Calling idejéig maradnak meg, és 1.75 másodpercenként támadnak."
+    },
+    "veilwalkers-shroud": {
+      "description": "A Pierce the Veil az 1. szinten megtanulható, és +1 max. szintet kap. Amíg a Pierce the Veil aktív, Muerta 20% mozgási sebességet és repülő mozgást kap. Minden ölés 0.10000 mp-cel, minden kapitány- és főellenség-ölés pedig 2 mp-cel meghosszabbítja a Pierce the Veilt. A bónusz időtartam az alapidőtartam 200%-ára korlátozott."
+    },
+    "false-prophets-manuscripts": {
+      "description": "A False Promise az 1. szinten megtanulható. Miután a False Promise véget ért egy hősön, vagy valahányszor egy szövetséges hős meghal és újraéled, 15% mozgási sebességet és 15% sebzéserősítést kap a szakasz hátralévő részére, összeadódóan. Oracle 1.5x annyi bónuszt kap."
+    },
+    "fatespinners-threads": {
+      "description": "A Fate's Edict által csökkentett sebzés csökkentett mennyiségének 300%-a vissza is verődik mágikus sebzésként a szövetségestől 900 egységen belüli összes ellenségre. A Purifying Flames sebzése a teljes mennyiség helyett a normál sebzéscsökkentési értékekkel verődik vissza."
+    },
+    "flameweavers-spark": {
+      "description": "Valahányszor Oracle egy másik képességet varázsol, a Purifying Flames is varázsolódik 90% hatékonysággal."
+    },
+    "wheel-of-fortune": {
+      "description": "A Fortune's Endnek 35% esélye van kritikus találatra, ami 400% sebzést okoz minden eltalált ellenségnek."
+    },
+    "autocannon": {
+      "description": "A Mortimer Kisses az 1. szinten megtanulható, és +1 max. szintet kap. Amíg a Mortimer Kisses aktív, Snapfire 0.75 mp-enként Scatterblasttel lő a legközelebbi ellenségre 565 távolságon belül."
+    },
+    "dragon-shells": {
+      "description": "A Mortimer Kisses az 1. szinten megtanulható. A Scatterblast 2 töltetet kap. A Scatterblast által eltalált ellenségek 300 egységgel hátralökődnek, és a Mortimer Kisses magmája égeti őket annak időtartamára."
+    },
+    "spread-shooter": {
+      "description": "A Lil' Shredder támadásai 2 további ellenségre is lőnek."
+    },
+    "sugarsnaps": {
+      "description": "A Firesnap Cookie becsapódási sebzése Snapfire erejének 50%-ával megnő, és a süti találati sebzésével gyógyítja a célpontját. Földet érés után a célpont 2 mp-re 40% mozgási sebességet kap."
+    },
+    "drum-magazine": {
+      "description": "Amíg a Take Aim aktív, Sniper minden lövése +50 összeadódó támadási sebességet ad az időtartamra."
+    },
+    "flak-bombs": {
+      "description": "A Shrapnel hatása alatt meghaló egységek felrobbannak, 325 egységen belül 1.0 másodpercre megbénítva az ellenségeket, és az elszenvedett Shrapnel sebzés 50%-át sebezve."
+    },
+    "sawed-off-barrel": {
+      "description": "A Headshot varázsolható Sniper támadásának ellövésére minden ellenségre 750 távolságú kúpban előtte. Mindegyik eltalált ellenség garantált Headshotot szenved 2.5x akkora sebzéssel, 13x akkora lassítással, és e szorzó 65%-ával hátralökésként. Újratöltődési idő: 6 mp. Manaköltség: 30."
+    },
+    "training-scope": {
+      "description": "Az Assassinate az 1. szinten megtanulható, és +1 max. szintet kap. Az Assassinate átüt a célpont mögé egy kúp alakú területre, a sebzése 60%-át okozva mindennek, ami ott van. Az Assassinate által megölt mindegyik kapitány véglegesen +3 ügyességet, +30 Assassinate sebzést és 5% Assassinate varázslási időcsökkentést ad Snipernek, legfeljebb 50%-ig. Szakaszonként legfeljebb 5 kapitányölés számít."
+    },
+    "frenzied-whistle": {
+      "description": "Célpontja elérése után a Charge of Darkness automatikusan újravarázsolódik egy véletlenszerű, legalább 2000 távolságra lévő érvényes ellenségre (vagy a legtávolabbi érvényes ellenségre, ha egy sincs ilyen messze), mindaddig, amíg Spirit Breakernek van elég manája. Mindegyik újravarázslás a Charge of Darkness manaköltségébe kerül, legfeljebb 2 további rohamig. Mindegyik további roham 25 ponttal növeli Spirit Breaker mozgási sebességét a sorozat végéig."
+    },
+    "heavy-dice": {
+      "description": "A Greater Bash az okozott sebzés 65%-ával gyógyítja Spirit Breakert. Amikor a Greater Bash véget ér, esély van újra Basht alkalmazni ugyanarra az egységre, a Greater Bash Bash esélyének 75%-ával. Ez a végtelenségig ismétlődhet."
+    },
+    "imperators-regalia": {
+      "description": "Spirit Breaker a Bulldoze hatása alatt megtett minden 480 távolságnál hátrahagy egy lélekklónt. Amikor először jön ellenség 190 egységnél közelebb egy klónhoz, az 65% hatékonyságú Greater Bash-t alkalmaz a(z) 500 egységnyi sugarú körzetében lévő összes ellenségre, majd meghal. A klónok legfeljebb 40 mp-ig tartanak."
+    },
+    "planeshifting-gauntlets": {
+      "description": "A Nether Strike az 1. szinten megtanulható, és +1 max. szintet kap. Nether Strike varázslása után Spirit Breaker 6 mp-re éterivé válik, és 95 támadási sebességet, 95 mozgási sebességet, illetve 35% megnövelt esélyt kap véletlenszerű hatások bekövetkezésére. Éteri állapotban is tud támadni."
+    },
+    "bombastic-ordnance": {
+      "description": "A Proximity Mines az 1. szinten megtanulható, és +1 max. szintet kap. Amikor a Techies 50 egységen belülre lépnek valamelyik Proximity Mine-jukhoz, az azonnal felrobban, és 450 egységnyit előrelöki őket. A robbanási terület a normál 100%-a, és a benne levő ellenségek 350 egységre lökődnek az aknától."
+    },
+    "cluster-charge": {
+      "description": "Amikor egy Sticky Bomb felrobban, további 2 Sticky Bombot bocsát ki, amelyek mindegyike 50%-kal kevesebb sebzést okoz."
+    },
+    "medic-spring": {
+      "description": "A Blast Off! 400 varázslási távolságot kap. Blast Off! varázslása közben kattints jobb gombbal 300 hatótávolságon belüli szövetséges hősökre a beszállásukhoz, vagy a szövetségesek kattintsanak jobb gombbal a Techiesre a beszálláshoz. A Launch használatával idő előtt befejezheted a felkészülést. A beszállt szövetségesek velük tartanak. Amikor a Techies leszáll, ők, a szállított szövetségesek és a robbanásban levő szövetségesek a Blast Off! sebzésének 50%-ával gyógyulnak."
+    },
+    "spare-coil": {
+      "description": "A Reactive Tazer robbanási hatósugara 200 egységgel megnő, és a Reactive Tazer robbanási hatósugarán belüli közeli ellenségeket 1.0 másodpercenként megrázza. A Reactive Tazer a földet is célozhatja egy Tesla Coil lehelyezésére, amely megrázza az ellenségeket, kétszer annyi ideig tart, mint a Reactive Tazer időtartama, és a lejártakor felrobban."
+    },
+    "barbed-plate": {
+      "description": "A Chakram az 1. szinten megtanulható. Minden 10 aktív Reactive Armor példány után egy miniatűr Chakram kering Timbersaw körül, a Chakram áthaladási sebzésének 50%-át okozza tiszta sebzésként az ellenségeknek, amelyeken áthalad. Az egyes Chakramok ugyanazt az ellenséget 0.5 másodpercenként egyszer találhatják el."
+    },
+    "lifeline-chain": {
+      "description": "A Timber Chain varázslása 13 másodpercre a Timber Chain sebzésének 125%-ával megegyező védőpajzsot ad Timbersaw-nak. Emellett a Timber Chain célozhat szövetséges hősöket, nekik is megadva a védőpajzsot."
+    },
+    "warped-saw": {
+      "description": "A Chakram az 1. szinten megtanulható, és +1 max. szintet kap. A Chakram megtanulása megadja a Twisted Chakramot, ami egy második, független Chakramot lő ki, amely íves pályán halad, majd visszatér Timbersawhoz, sebezve és lassítva az ellenségeket, amelyeken áthalad."
+    },
+    "whirlwind-rig": {
+      "description": "A Timber Chain 65% erejű Whirling Death-t aktivál, amikor megkapaszkodik, majd újra, amikor Timbersaw megérkezik."
+    },
+    "berserkers-kit": {
+      "description": "A Whirling Axes 50%-os sebzéssel azonnali támadást aktivál minden eltalált ellenségen, és mindig Berserker's Rage hatásokat alkalmaz, a normál sebzés és időtartam 50%-ával."
+    },
+    "hypnotic-salts": {
+      "description": "A Battle Trance az 1. szinten megtanulható, és +1 max. szintet kap. Amikor Troll Warlord ellenséget öl a Battle Trance alatt, annak időtartama 0.1 másodperccel meghosszabbodik, kapitányoknál és főellenségeknél pedig 2 mp-cel. A bónusz időtartam az alapidőtartam 200%-ára korlátozott."
+    },
+    "rage-band": {
+      "description": "A Fervor megtartja példányai 50%-át, amikor Troll Warlord célpontot vált. Amikor a Fervor célpontja meghal, Troll Warlord mindegyik Fervor példányért kilő egy távolsági támadást egy-egy különböző, véletlenszerű ellenségre a harctávján belül, ami 50% sebzést okoz."
+    },
+    "trick-hatchets": {
+      "description": "Távolsági alakra váltás után Troll Warlord első támadása egy Whirling Axes (távolsági) támadást is végez legfeljebb 2 különböző véletlenszerű ellenség ellen 875 távolságon belül. Közelharci alakra váltás után az első támadása egyetlen Whirling Axes-t (közelharci) is kibocsát, amely körülötte örvénylik. Újratöltődési idő: 2.25 mp."
+    },
+    "bear-scouts-sash": {
+      "description": "A Fury Swipes 50 manáért, 20 mp újratöltődési idővel használható 3 sebezhetetlen medvebocs megidézésére 10 mp-re. A bocsok a közeli ellenségeket támadják, és Fury Swipes-t alkalmaznak, Ursa Fury Swipes többletsebzésének 35%-át okozva."
+    },
+    "dirty-claws": {
+      "description": "Az Earthshock 2 Fury Swipes példányt alkalmaz mindegyik sebzett ellenségen, majd mágikus többletsebzést okoz, ami az ellenség Fury Swipes többletsebzésével egyenlő. Az Earthshocknak 50% varázslat életlopása van."
+    },
+    "rampage-paws": {
+      "description": "Az Enrage az 1. szinten megtanulható, és +1 max. szintet kap. Enrage varázslásakor Ursa egy Earthshockot bocsát ki a pozíciójából, majd 1.0 másodpercenként ismét, amíg aktív. Ez az Earthshock jelenlegi sebzését, lassítását és hatósugarát használja, és nem kerül manába."
+    },
+    "sharp-shredders": {
+      "description": "Amíg az Overpower aktív, egy ellenség megölése frissíti az Overpower időtartamát, és 1 plusz Overpower támadást ad."
+    },
+    "miasma-fang": {
+      "description": "5 másodpercenként egyszer, amikor egy Venomous Gale hatása alatti ellenség meghal, a halálának helyéről egy Poison Nova-gyűrű tágul ki 500 egységig. Az általa megérintett ellenségek időegységenként a Venomous Gale sebzésével egyező mágikus sebzést szenvednek, és 7 másodpercre 15% mágiaellenállást veszítenek."
+    },
+    "nesting-urn": {
+      "description": "Plague Ward varázslása magába szívja a(z) 200 egységen belüli többi Plague Wardot egy nagyobb Plague Warddá, frissített időtartammal, az összesített max. életerejük 85%-ával és az összesített sebzésük 85%-ával."
+    },
+    "serpent-locket": {
+      "description": "A Snakekiss hatása alatt álló szövetségesek támadásai azonnal a célpont hátralévő Poison Sting sebzésének 40%-át okozzák, elhasználva azt. Ha a célponton nincs Poison Sting, a támadás ehelyett azt alkalmazza. A Snakekiss fel is áldozza magát, hogy erős megszüntetéssel megszüntesse a célpontjára az ellenségek által alkalmazott következő 1 gyengítést."
+    },
+    "spiteblood-gland": {
+      "description": "A Noxious Plague az 1. szinten megtanulható, és +1 max. szintet kap. 6 másodpercenként egyszer, amikor Venomancer 2.0 másodpercen belül a max. életerejének több mint 30%-át veszíti el, Noxious Plague-et ad át a támadónak. Ez a találati és másodpercenkénti sebzésének 50%-át okozza. Venomancer 20%-kal kevesebb sebzést szenved azoktól az ellenségektől, akikre a Noxious Plague-je hat."
+    },
+    "aether-echoes": {
+      "description": "Az Astral Step az 1. szinten megtanulható. Amikor Void Spirit teleportál, beleértve az Astral Stepet és a Dissimilate-et, egy Aether Remnantot hagy a teleportálás kezdeténél és végénél, amelyek egymás felé néznek. Ezek a remnantok 4 másodpercig tartanak, és az Aether Remnant sebzésének és húzási időtartamának 70%-ával rendelkeznek. Az Aether Remnant megtanulása szükséges hozzá."
+    },
+    "dimensional-blade": {
+      "description": "Az Astral Step az 1. szinten megtanulható, és +1 max. szintet kap. Astral Step varázslása után Void Spirit következő 3 támadása 700 egységes területi sebzést kap maga előtt. A területi sebzés által eltalált mindegyik egységet Astral Step talál el és jelöl meg."
+    },
+    "reverberating-gloves": {
+      "description": "Amíg a Resonant Pulse védőpajzsa megvan, Void Spirit a védőpajzs teljes értékének 50%-ával egyező támadási sebességet kap, még a védőpajzs sebződése közben is."
+    },
+    "rift-aid-kit": {
+      "description": "1.5 másodpercre növeli a Dissimilate ütközéstelen mozgási idejét. Void Spirit képes betölteni a Dissimilate-be a 350 egységen belüli szövetséges egységeket. Emellett portált nyit minden olyan szövetséges hős mellett, aki nincs a közelben. A betöltött szövetségesek vele együtt utaznak a kijárati portálig, és kilépéskor mindannyian a Dissimilate sebzésének 65%-ával gyógyulnak."
+    },
+    "behemoths-sinew": {
+      "description": "8 ponttal véglegesen növeli a Powershot sebzését, ha elit, kapitány vagy főellenség hal meg 3 mp-en belül, miután Powershot találta el."
+    },
+    "bladed-fletchettes": {
+      "description": "A Windrun mostantól globális aura, ami minden szövetséges hősre hat. Valahányszor Windranger vagy egy Windrunnal rendelkező szövetséges kitér egy támadás elől, Windranger nyilat lő vissza a támadóra, amely a támadási sebzés 70%-át okozza, és támadásmódosítókat alkalmaz."
+    },
+    "scattering-prism": {
+      "description": "A Focus Fire önmagára is varázsolható a Whirlwind varázslásához, amellyel egyetlen célpont helyett véletlenszerű ellenségekre lő a harctávján + 150 egységen belül. A Whirlwind másodpercenként fix számú támadást hajt végre, ugyanazt az ellenséget csak 4 lövésenként találhatja el, és a hősöket részesíti előnyben. A Whirlwind a Focus Fire időtartamának 75%-áig tart."
+    },
+    "sunbreeze-twine": {
+      "description": "Minden egyes Shackleshot által eltalált célpontért (beleértve az elsődleges célpontot) Windranger 8 mp-re 20% sebzéserősítést kap. Creepek és fák a bónusz 10%-át adják."
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "mode": "Luna park della follia",
+  "achievement": "",
+  "heroes": {
+    "Bex & Bogg": "Bex e Bogg"
+  },
+  "items": {
+    "admirals-cutlass": {
+      "name": "Sciabola dell'Ammiraglio",
+      "description": "Il tuo prossimo attacco infligge 35 + il 150% di Forza come danno bonus e il 150% di danno da squarcio in un'area lunga 775 e larga 550. Tempo di ricarica: 10.0s"
+    },
+    "aggrons-lucky-tibia": {
+      "name": "Tibia Portafortuna di Aggron"
+    },
+    "aziyog-scythe": {
+      "name": "Falce di Aziyog",
+      "description": "Uccidere un nemico conferisce Squarcio, che cresce di 35 unità per ogni uccisione (4 volte in più per i Capitani). Ogni estensione dura 8s. Gli attacchi da mischia infliggono Squarcio con il 40% di danno."
+    },
+    "ball-of-light": {
+      "description": "Genera uno spirito ogni 2s, fino a un massimo di 3. Gli spiriti esplodono quando colpiscono i Capitani, infliggendo il 125+20% dei tuoi attributi combinati come danno, e attraversano le Unità normali infliggendo il 50% del loro danno da esplosione."
+    },
+    "claszureme-cloak": {
+      "name": "Mantello di Claszureme",
+      "description": "Conferisce il 20% di probabilità di ottenere movimento in fase, invulnerabilità e 1000 di velocità di movimento per 1.5s quando subisci danni, una volta ogni 5s."
+    },
+    "flightless-tachi": {
+      "name": "Tachi Senza Ali"
+    },
+    "fundamental-threads": {
+      "name": "Fili Fondamentali"
+    },
+    "gatling-core": {
+      "name": "Nucleo a Raffica",
+      "description": "A ogni attacco ottieni un'istanza di 20 di velocità d'attacco (fino a un massimo di 10). Muovendoti, perdi tutte le istanze."
+    },
+    "gorgons-gem": {
+      "name": "Gemma della Gorgone",
+      "description": "Il 100% della tua Forza di base viene convertito in Intelligenza. Il mana diventa una barriera contro tutti i tipi di danno. Gli incantesimi ripristinano una quantità di mana pari al 15% del danno che infliggono."
+    },
+    "nightsilver-glaive": {
+      "name": "Falce delle Notti d'Argento",
+      "description": "I tuoi attacchi generano falci che rimbalzano 3 volte tra i nemici entro 500 di gittata, infliggendo il 50% di danno in meno a ogni rimbalzo."
+    },
+    "oyo-malt-draught": {
+      "name": "Birra al Malto di Oyo",
+      "description": "Ottieni il 20% di resistenza agli stati alterati. Alterni tra un bonus del 25% di velocità di movimento e un rallentamento del 10% di velocità di movimento ogni 1s. Quando la salute è inferiore al 25%, ottieni 2% di rigenerazione della salute max."
+    },
+    "phoenix-ash": {
+      "name": "Cenere di Fenice",
+      "description": "Alla morte, si trasforma in un sole ardente che brucia i nemici nelle vicinanze, infliggendo 40+100% della propria Forza come danni magici al secondo. Dopo 6s il sole esplode, stordendo i nemici nelle vicinanze per 1.5s e ripristinando mana e salute massimi e abilità con il tempo di ricarica azzerato. Il sole ha 10 barre della salute segmentate. Si può attivare una sola volta per fase."
+    },
+    "rune-cache": {
+      "name": "Scorta di Rune"
+    },
+    "spectral-prowlers": {
+      "name": "Predatori Spettrali",
+      "description": "Ottieni permanentemente movimento senza collisioni e il 20% di velocità di movimento bonus. Muovendoti, lasci una scia spettrale che dura 1s. Gli alleati sulla scia possono muoversi senza collisioni e ottengono lo stesso bonus alla velocità di movimento. I nemici sulla scia subiscono ogni secondo danni puri al 20 + il 50% della tua Agilità."
+    },
+    "stormcrafters-armor": {
+      "name": "Armatura del Forgia-Tempeste",
+      "description": "Quando subisci danni superiori al 15% della tua salute max, respingi i nemici entro un raggio di 400 unità fino a 50 unità oltre tale raggio, infliggendo loro danni magici pari al 100% dei danni subiti più il 300% della tua Intelligenza. Ottieni invulnerabilità per 0.4s."
+    },
+    "trample-claws": {
+      "name": "Artigli da Calpestamento",
+      "description": "Ogni 350 unità percorse, infliggi ai nemici nelle vicinanze danni pari al 60% del tuo danno d'attacco in un'area d'effetto di 300."
+    },
+    "blastfire-wraith": {
+      "name": "Spettro della Pirodetonazione"
+    },
+    "captains-wheel": {
+      "name": "Timone del Capitano",
+      "description": "Nave fantasma può essere appresa al livello 1 e ottiene +1 livello max. Quando Nave fantasma si schianta, spuntano dei Torrenti in punti casuali entro un raggio di 300 dal punto di impatto ogni 0.25s per 3s."
+    },
+    "bottomless-gullet": {
+      "description": "Quando Riff ipnotico uccide il suo bersaglio primario, Largo ottiene 0.7 di Forza in modo permanente (4x dai Capitani) e ottiene una barriera che blocca i danni di ogni tipo pari a 5 volte la sua Forza per 10s."
+    },
+    "royal-escort-sash": {
+      "description": "Guardia del corpo non richiede più un bersaglio per essere utilizzata, ed è invece un'aura che si applica a tutti gli alleati nelle vicinanze entro 400 da Marci. La barriera è completamente condivisa ed è pari al 175% del suo valore di base. Gli alleati possono rigenerare la barriera infliggendo danni ai Capitani."
+    },
+    "starcallers-sight": {
+      "name": "Visione del Sussurrastelle"
+    },
+    "veilwalkers-shroud": {
+      "description": "Perforazione del velo può essere appresa al livello 1 e guadagna +1 al livello massimo. Mentre Perforazione del velo è attiva, Muerta guadagna il 20% di velocità di movimento e di movimento aereo. Ogni uccisione estende Perforazione del velo di 0.10000s o 2s per capitani e boss. La durata bonus massima è pari al 200% della durata di base."
+    },
+    "hypnotic-salts": {
+      "description": "Estasi della battaglia può essere appresa al livello 1 e ottiene +1 livello max. Quando Troll Warlord uccide un nemico durante Estasi della battaglia, la sua durata viene estesa di 0.1s, oppure di 2s per i Capitani e i Boss. Il valore massimo della durata bonus è pari al 200% della durata di base."
+    },
+    "bear-scouts-sash": {
+      "description": "Sfuriate può essere usata per 50 di mana, con un tempo di ricarica di 20s per evocare 3 cuccioli d'orso invulnerabili per 10s. I cuccioli attaccano i nemici nelle vicinanze e applicano Sfuriate, infliggendo il 35% del danno aggiuntivo di Sfuriate di Ursa."
+    }
+  }
+}

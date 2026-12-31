@@ -1,0 +1,562 @@
+{
+  "mode": "Hội chợ điên loạn",
+  "achievement": "Thu thập tất cả quà lưu niệm",
+  "heroes": {},
+  "items": {
+    "admirals-cutlass": {
+      "description": "Đòn đánh tiếp theo của bạn gây thêm 35 + 150% Sức Mạnh của bạn thành sát thương thêm, và 150% sát thương lan với khu vực dài 775 và rộng 550 đơn vị. Thời gian hồi: 10.0 giây"
+    },
+    "aggrons-lucky-tibia": {
+      "description": "Sau khi thi triển một kỹ năng, nó có 25% cơ hội được làm mới."
+    },
+    "aiushthas-pendant": {
+      "description": "Khi giết một đơn vị, có 25% tỉ lệ chúng hồi sinh thành đồng minh cùng phe không thể điều khiển với 25% máu thêm và 20 tốc độ chạy thêm. Đơn vị hồi sinh sẽ tồn tại trong 10 giây."
+    },
+    "axe": {
+      "description": "Cứ 5 đòn đánh thực hiện hoặc nhận, xoay và gây 50% sát thương đánh của bạn thành sát thương thuần lên kẻ địch trong cự ly 275 đơn vị."
+    },
+    "aziyog-scythe": {
+      "description": "Giết một kẻ địch cho đánh lan, tăng 35 đơn vị với mỗi mạng (4x cho đội trưởng). Mỗi lần mở rộng kéo dài 8 giây. Đòn đánh cận chiến đánh lan với 40% sát thương."
+    },
+    "azwraiths-spear": {
+      "description": "Đòn đánh có 40% tỉ lệ tạo phân thân tấn công mục tiêu của bạn trong 7 giây. Phân thân gây 40% sát thương và nhận 300% sát thương. Phân thân có 9% tỉ lệ tạo phân thân với nửa thời lượng. Có thể tồn tại cùng lúc 6 phân thân."
+    },
+    "ball-of-light": {
+      "description": "Cứ 2 giây tạo một tinh linh, lên tới 3. Tinh linh phát nổ khi chạm vào đội trưởng, gây 125 + 20% tổng thuộc tính của bạn thành sát thương, và xuyên qua đơn vị thường thì gây 50% sát thương nổ của chúng."
+    },
+    "bright-feather": {
+      "description": "Dùng một kỹ năng mục tiêu đơn vị sẽ phóng một tia dài 1000 đơn vị theo hướng bạn nhìn, gây 60 + 100% Sức mạnh của bạn thành sát thương phép mỗi giây lên kẻ địch và phục hồi đồng minh 30 + 50% Sức mạnh của bạn thành máu mỗi giây. Tia này kéo dài 3 giây và hồi trong 7 giây."
+    },
+    "calming-mask": {
+      "description": "Đứng yên mà không tấn công hay thi triển phép trong 0.5 giây sẽ biến bạn thành Healing Ward. Khi là cọc hồi máu, bạn và đồng minh trong cự ly 400 đơn vị hồi 4% máu tối đa mỗi giây."
+    },
+    "chaotic-sacrifice": {
+      "description": "Khi bắt đầu một màn, khi bạn chết hoặc khi tướng đồng minh chết, triệu hồi một golem điều khiển được, tồn tại trong 360 giây. Golem có 500 máu tối đa, 5 máu hồi mỗi giây, 8 giáp, gây 50 sát thương đánh."
+    },
+    "circlet-of-the-omniscience": {
+      "description": "Hồi phục một đơn vị sẽ gây sát thương phép bằng 75% mức hồi phục lên kẻ địch trong cự ly 450 đơn vị. Mức hồi máu thêm mỗi giây cũng được tính là hồi phục."
+    },
+    "claszureme-cloak": {
+      "description": "Cho 20% tỉ lệ di chuyển xuyên vật thể, bất khả xâm phạm và 1000 tốc độ chạy trong 1.5 giây khi nhận sát thương, cứ 5 giây một lần."
+    },
+    "explosive-boots": {
+      "description": "Cứ mỗi 1000 đơn vị di chuyển, đặt một Proximity Mine. Mìn hiệu lực sau 1 giây và nổ khi kẻ địch vào cự ly 175 đơn vị, gây 200 sát thương phép lên kẻ địch trong cự ly 300 đơn vị. Kẻ địch trúng đòn nhận bùa hại cộng dồn giảm 10% kháng phép trong 5 giây."
+    },
+    "fishing-pole": {
+      "description": "Chặn 20 sát thương vật lý từ mỗi đòn đánh. Cứ 600 sát thương nhận, áp dụng hóa giải mạnh lên bản thân. Giết đội trưởng, hoặc đội trưởng chết khi có bùa hại của bạn trên nó, sẽ rơi ra cá. Ăn cá cho vĩnh viễn 5 tầm đánh và 2 sát thương chặn."
+    },
+    "flightless-tachi": {
+      "description": "Đòn đánh áp dụng rỉ máu cộng dồn lên kẻ địch, gây 4% sát thương đánh của người tấn công ban đầu dưới dạng sát thương vật lý mỗi giây, kéo dài 7 giây."
+    },
+    "frogling-bell": {
+      "description": "Thi triển phép hoặc áp dụng bùa lợi cho đồng minh sẽ triệu hồi một Ếch bé trong 10 giây để cứ 2 giây chơi một bài nhạc. Mỗi Ếch bé mới lần lượt chơi nhạc sau: Bullbelly Blitz: gây 30 sát thương phép lên kẻ địch lân cận và cho tướng đồng minh 25% sát thương đánh dưới dạng sát thương phép thêm và 8% cường hóa phép. Hotfeet Hustle: cho đồng minh 12% tốc độ chạy và 75% kháng làm chậm. Island Elixir: hồi đồng minh 40 máu."
+    },
+    "frostburn-skull": {
+      "description": "Gây sát thương phép hoặc thuần lên kẻ địch sẽ áp dụng một cộng dồn Frostbite trong 4 giây. Bùa hại này gây 10 sát thương cơ bản, và mỗi cộng dồn làm chậm 3% và gây thêm sát thương phép bằng 10% Trí tuệ của bạn mỗi giây."
+    },
+    "fundamental-threads": {
+      "description": "Tự động nối tới 1 tướng đồng minh trong cự ly 600 đơn vị, cho cả hai 8% tốc độ chạy. Khi bạn hồi máu hoặc mana, đơn vị được nối cũng hồi 40% mức đó. Dây nối đứt khi đơn vị đồng minh đi quá 1000 đơn vị."
+    },
+    "gatling-core": {
+      "description": "Được thêm 20 tốc độ đánh mỗi khi bạn tấn công (Lên tới tối đa 10). Di chuyển gỡ bỏ tất cả cộng dồn."
+    },
+    "gorgons-gem": {
+      "description": "100% Sức mạnh của bạn thành Trí tuệ. Mana trở thành lá chắn mọi sát thương. Phép hồi mana bằng 15% sát thương chúng gây ra."
+    },
+    "grand-magus-staff": {
+      "description": "Mỗi khi bạn hay đơn vị đồng minh trong cự ly 800 đơn vị thi triển kỹ năng, nhận 1 Tò mò trong 10 giây. Giết đội trưởng bằng kỹ năng cho vĩnh viễn 1 Tò mò. Mỗi Tò mò cho 1 sát thương đánh cơ bản, 0.5% thời lượng bùa lợi và bùa hại, và 2 phạm vi thêm."
+    },
+    "gummy-vitamin": {
+      "description": "Khi tấn công kẻ địch, tạo 1 zombie gây 20 + 10% Sức mạnh của bạn thành sát thương và kéo dài 4 giây."
+    },
+    "jaw-of-the-vile": {
+      "description": "Cho 18% hút máu. Vĩnh viễn tăng 1 máu tối đa với mỗi 10 quái bạn giết, và 10 máu tối đa với mỗi đội trưởng bạn giết."
+    },
+    "keen-beacon": {
+      "description": "Cứ 3 phép thi triển, rơi ra 2 ụ súng quanh bạn. Khi rơi gây 50 sát thương phép lên kẻ địch trong cự ly 250 đơn vị và đẩy lui chúng. Cứ 1 giây, mỗi ụ súng bắn tên lửa trong 9 giây. Tên lửa gây 40 + 50% Trí tuệ của bạn thành sát thương phép và gây 50% sát thương đó lên kẻ địch trong cự ly 200 đơn vị."
+    },
+    "kings-pincer": {
+      "description": "Áp dụng bùa lợi lên kẻ địch, tiêm độc vào chúng trong 6 giây. Kẻ địch trúng độc phát nổ khi chết, gây 50 + 20% tổng thuộc tính của bạn thành sát thương phép lên kẻ địch trong bán kính 400 đơn vị."
+    },
+    "lightning-generals-hat": {
+      "description": "Sau khi thi triển một kỹ năng, 3 đòn đánh tiếp theo của bạn sẽ gây sát thương trong bán kính 300 đơn vị bằng 10% mana tối đa."
+    },
+    "loomkeepers-chausses": {
+      "description": "Ấn nút vật phẩm rừng để tăng tốc độ chạy tối đa và tàng hình trong 4 giây. Đi xuyên qua đơn vị gây 150 sát thương phép lên mỗi kẻ địch bạn chạm. Thời gian hồi: 9 giây"
+    },
+    "nightsilver-glaive": {
+      "description": "Đòn đánh của bạn tạo ra lưỡi đao nảy 3 lần giữa các kẻ địch trong phạm vi 500, giảm 50% sát thương mỗi lần nảy."
+    },
+    "nishai-totem": {
+      "description": "Thi triển kỹ năng sẽ làm choáng kẻ 1.1 giây trong cự ly 350 đơn vị và gây 90 sát thương. Kẻ địch giết bởi kỹ năng của bạn sẽ bị phóng đi, gây 100 + 50% Sức mạnh của bạn dưới dạng sát thương phép lên kẻ địch chạm qua, và làm choáng chúng trong 1.1 giây."
+    },
+    "nothl-spear": {
+      "description": "Bạn không còn mana. Kỹ năng của bạn tốn máu bằng 1.5x lượng mana tốn. Nhận máu hồi mỗi giây bằng 4% Sức mạnh. Đòn đánh của bạn đốt kẻ địch 12 sát thương phép mỗi giây trong 8 giây. Mỗi đòn đánh thêm một cộng dồn."
+    },
+    "old-pebble": {
+      "description": "Khi sở hữu và mỗi khi hoàn thành một màn chiến đấu, bạn lớn thêm 7% nhận vĩnh viễn 1 giáp, 20 sát thương đánh cơ bản và 4 tốc độ chạy, nhưng mất 5% tốc độ đánh."
+    },
+    "olympian-gauntlets": {
+      "description": "Đòn đánh của bạn có 50% tỉ lệ phóng Arc Lightning gây 10 + 50% Trí tuệ của bạn thành sát thương phép và nảy lên đến 6 kẻ địch trong cự ly 450 đơn vị."
+    },
+    "oyo-malt-draught": {
+      "description": "Có 20% kháng hiệu ứng. Luân phiên giữa 25% tốc độ chạy thêm hoặc 10% tốc độ chạy giảm cứ mỗi 1 giây. Khi dưới 25% máu, nhận 2% máu tối đa hồi mỗi giây."
+    },
+    "paragons-hammer": {
+      "description": "Đòn đánh của bạn gây 20% sát thương đánh dưới dạng sát thương thuần thêm và cho một cộng dồn Zeal. Khi có Zeal, bạn có thể tấn công đồng minh để dùng một cộng dồn và hồi họ máu bằng 75% sát thương đánh của bạn."
+    },
+    "phoenix-ash": {
+      "description": "Khi chết, biến thành mặt trời thiêu đốt kẻ địch lân cận với 40 + 100% Sức mạnh của bạn thành sát thương phép mỗi giây. Sau 6 giây mặt trời nổ, làm choáng kẻ địch trong 1.5 giây và hồi sinh đầy máu và mana với kỹ năng được làm mới. Mặt trời có 10 khúc máu. Chỉ có thể kích hoạt một lần mỗi màn."
+    },
+    "razzils-midas-tonic": {
+      "description": "Giết một đơn vị rớt ra túi vàng, thưởng 2 - 5 vàng."
+    },
+    "rigwarls-backplate": {
+      "description": "Giảm 10% sát thương nhận từ bên hông và 25% sát thương từ đằng sau. Cứ 3 giây, và cứ 200 sát thương nhận từ đằng sau, phóng một Quill Spray gây 40 sát thương vật lý lên kẻ địch trong 650 đơn vị. Mỗi đòn thêm 15 sát thương cho các Quill Spray tiếp theo lên kẻ địch đó trong 14 giây, lên đến 400."
+    },
+    "rizzraks-saw": {
+      "description": "Thi triển một kỹ năng sẽ khiến những lưỡi dao cực sắc xoay quanh bạn, gây 100 + 10 lần giáp của bạn thành sát thương thuần cho kẻ địch trong cự ly 325 đơn vị và cắt đổ cây, với 16 sát thương thêm cho mỗi cây. Khi bị tấn công sẽ nhận một cộng dồn Reactive Armor trong 10 giây, tối đa 10 cộng dồn. Mỗi cộng dồn cho 1 giáp và 0.5 máu hồi mỗi giây."
+    },
+    "rune-cache": {
+      "description": "Nhận hiệu ứng của một rune ngẫu nhiên với 100% hiệu lực tại đầu mỗi màn và cứ mỗi 50 giây."
+    },
+    "shadow-priests-chasuble": {
+      "description": "Khi bạn hay đồng minh trong cự ly 700 đơn vị nhận hơn 200 sát thương trong một lần, phóng một Shadow Wave họ, nảy lên đến 5 lần. Đồng minh trúng được hồi 125 và kẻ địch nhận 125 sát thương vật lý. Đồng minh trúng nhận 4 giáp và kẻ địch mất 4 giáp trong 5 giây."
+    },
+    "shodo-tanto": {
+      "description": "Kẻ địch máu cao nhất trong 700 đơn vị bị Đánh dấu trong 10.0 giây. Tấn công đơn vị bị đánh dấu gây 175% sát thương chí mạng và choáng trong 0.6 giây lên chúng và tất cả kẻ địch trong cự ly 250 đơn vị. Đánh dấu tiếp theo sẽ được áp dụng sau 4 giây."
+    },
+    "shopkeepers-favor": {
+      "description": "Miễn phí 2 lần làm mới đầu tiên mỗi màn và không tăng giá làm mới."
+    },
+    "side-gunner": {
+      "name": "Súng phụ",
+      "description": "Có 1 súng phụ để tấn công kẻ địch với đòn tấn công của bạn cứ mỗi 1.5 giây."
+    },
+    "skeletal-grimoire": {
+      "description": "Mỗi mạng giết tạo Chiến binh hoặc Cung thủ xương trong 10 giây. Lính xương tự chiến đấu và không thể bị điều khiển. Chiến binh có 200 máu và gây 30 sát thương. Cung thủ có 150 máu và gây 25 sát thương. Lính xương tối đa: 20"
+    },
+    "slom-whistle": {
+      "description": "Cứ mỗi 3 giây, cho 2 Raptor bay xung quanh bạn và bổ nhào lên kẻ địch lân cận, gây 5 + 75% Sức mạnh của bạn thành sát thương, trói chúng trong 0.8 giây."
+    },
+    "slyraks-heart": {
+      "description": "Hóa thành rồng có tầm đánh xa sau khi giết 20 kẻ địch trong 15 giây. Khi là rồng, bạn nhận 35 tốc độ chạy, 300 tầm đánh và 150 tầm thi triển kỹ năng. Ngoài ra, đòn đánh của bạn gây 35% sát thương tỏa lên kẻ địch trong phạm vi 275 đơn vị."
+    },
+    "snowball-from-cobalt": {
+      "description": "Kẻ địch trong cự ly 350 đơn vị bị làm chậm 10%, mất 40 tốc độ đánh và nhận thêm 10% sát thương vật lý. Đòn đánh của bạn có 20% cơ hội Walrus Punch với 250% chí mạng, và 5% cơ hội Walrus Kick với 150% chí mạng."
+    },
+    "spectral-prowlers": {
+      "description": "Vĩnh viễn đi xuyên và thêm 20% tốc độ chạy. Khi di chuyển, bạn để lại một vệt bóng kéo dài 1 giây. Đồng minh trên dải đó được đi xuyên và thêm cùng tốc độ chạy. Kẻ địch trên dải nhận 20 + 50% Nhanh nhẹn của bạn dưới dạng sát thương thuần."
+    },
+    "staff-of-the-scion": {
+      "description": "Cứ 1.2 giây, bắn một Arcane Bolt lên kẻ địch gần nhất trong cự ly 1200 đơn vị. Đòn này gây 25 + 150% Trí tuệ của bạn dưới dạng sát thương phép."
+    },
+    "stormcrafters-armor": {
+      "description": "Nhận sát thương hơn 15% máu tối đa sẽ đẩy lùi kẻ địch trong cự ly 400 đơn vị đi 50 đơn vị qua cự ly đó và gây sát thương bằng 100% mức đó cộng 300% Trí tuệ của bạn dưới dạng sát thương phép. Bạn bất khả xâm phạm trong 0.4 giây."
+    },
+    "strygwyrs-tooth": {
+      "description": "Hồi 1% máu tối đa khi giết một đơn vị. Thi triển kỹ năng đầu tiên sẽ vẽ một Blood Rite với bán kính 600 tại mục tiêu chỉ định. Sau 2.6 giây, gây 150 + 10% máu hiện tại của bạn dưới dạng sát thương thuần cho kẻ địch bên trong. Thời gian hồi: 10 giây"
+    },
+    "trample-claws": {
+      "description": "Di chuyển 350 đơn vị sẽ gây sát thương lên kẻ địch lân cận bằng 60% sát thương đánh của bạn trong phạm vi 300 đơn vị."
+    },
+    "ultimyr-hellchains": {
+      "description": "Áp dụng bùa hại lên kẻ địch sẽ dùng Fatal Bonds lên nó trong 8 giây. Khi bạn sát thương kẻ địch có Fatal Bond, mỗi kẻ địch trúng Fatal Bonds khác nhận 15% sát thương đó."
+    },
+    "unicycle": {
+      "name": "Xe đạp một bánh",
+      "description": "Ấn nút vật phẩm rừng để lên xe đạp một bánh. Khi đạp, rẽ gấp về hướng bạn nhấp chuột, vẫn có thể tấn công và thi triển phép, và lái qua kẻ thù, gây 200 sát thương phép mỗi kẻ đâm chúng. Ấn nút vật phẩm rừng, nút Giữ hoặc Dừng để xuống xe."
+    },
+    "veil-of-avernus": {
+      "description": "20% máu tối đa của bạn chuyển thành lá chắn mọi sát thương. Cứ mỗi 22 giây nhận hóa giải mạnh và lá chắn mới. Khi lá chắn cạn kiệt hoàn toàn hoặc bị thay, nó phát nổ, gây sát thương bằng 80% mức tối đa của lá chắn lên kẻ địch trong cự ly 675 đơn vị."
+    },
+    "voodoo-staff": {
+      "description": "Thi triển tuyệt kỹ gọi Death Ward tại địa điểm trong 7 giây. Cọc này sát thương kẻ địch lân cận với 75 sát thương thuần, và đòn đánh của nó nảy lên đến 6 lần giữa nhiều kẻ địch trong cự ly 575 đơn vị. Thời gian hồi: 20"
+    },
+    "xins-flame": {
+      "description": "Kẻ địch trong cự ly 300 đơn vị quanh bạn nhận sát thương phép mỗi giây bằng 50% thuộc tính chính của bạn. Khi bạn dịch chuyển hoặc bị dịch chuyển bởi chiêu thức hay vật phẩm của đồng minh, bạn để lại một Fire Remnant của bản thân, tồn tại trong 60 giây. Nhấp phải vào dư ảnh để lao đến đó và phát nổ trong bán kính 450 đơn vị. Tất cả kẻ địch bạn lướt qua và bị cuốn vào vụ nổ sẽ nhận sát thương phép bằng 500% thuộc tính chính của bạn."
+    },
+    "yurneros-katana": {
+      "description": "Đòn đánh của bạn có 15% tỉ lệ chí mạng. Đánh chí mạng gây 100% + 1% với mỗi điểm Nhanh nhẹn. Đòn tiếp theo kích hoạt Swiftslash trong 2 giây, cho 50 tốc độ đánh. Mỗi đòn Swiftslash gây chí mạng. Bạn trở thành bất khả xâm phạm trong 0.3 giây sau khi kết thúc Thời gian hồi: 15 giây"
+    },
+    "zarukina-cape": {
+      "description": "Mỗi đòn đánh cho một cộng dồn tăng 6% tốc độ chạy và 3% né đòn trong 6 giây. Tốc độ chạy của bạn không bị giới hạn."
+    },
+    "attunement-core": {
+      "description": "Có thể học Tempest Double ở cấp 1 và +1 cấp tối đa. Tempest Double không còn chỉ số phạt và dài hơn 6 giây."
+    },
+    "blastfire-wraith": {
+      "description": "Spark Wraith trở thành kỹ năng nội tại. Cứ 3 đòn đánh phóng một Spark Wraith gây 100% sát thương lên kẻ địch gần mục tiêu của bạn nhất."
+    },
+    "double-bubble": {
+      "description": "Magnetic Field có 2 lượt dùng. Tốc độ đánh thêm của Magnetic Field cộng dồn với chính nó, và mỗi Magnetic Field cũng cho cộng dồn +50 sát thương đánh và +50 tầm đánh. Đơn vị cận chiến nhận 25% mức tầm đánh thêm."
+    },
+    "flux-capacitor": {
+      "description": "Flux gây 2.0x sát thương lên tất cả kẻ địch xung quanh khu vực đẩy lùi. Tăng 75 bán kính đẩy lùi của Flux."
+    },
+    "bloody-banner": {
+      "description": "Berserker's Call duy trì hiệu lực quanh Axe trong 7 giây, khiêu khích kẻ địch đến gần. Mỗi kẻ địch mới bị khiêu khích sẽ kéo dài thời lượng thêm 0.1 giây và cho Axe thêm 0.5 giáp. Các đòn đánh từ kẻ địch bị khiêu khích được tính là 2 đòn đánh đối với Counter Helix. Thời lượng thêm giới hạn ở mức 200% thời lượng cơ bản."
+    },
+    "bloody-stew": {
+      "description": "Hồi máu và hút máu của Battle Hunger cũng hồi máu cho đồng minh trong cự ly 600 đơn vị ảnh hưởng với 50% hiệu lực."
+    },
+    "executioners-whetstone": {
+      "description": "Mỗi quái Axe giết với Culling Blade thêm 25 sát thương thuần vào Culling Blade tiếp theo dùng lên đội trưởng hoặc trùm. Culling Blade gây thêm sát thương lên mỗi kẻ địch đánh trúng."
+    },
+    "raging-rotor": {
+      "description": "Có thể kích hoạt Counter Helix với 60 mana. Kích hoạt 5 lần trong vòng 2 giây sẽ khiến Axe cuồng loạn: bay lên và tự động tung Counter Helix mỗi 0.25 giây trong 3 giây."
+    },
+    "bloated-bilesac": {
+      "description": "Cosmic Horror phát nổ khi chết, gây 100% sát thương va chạm của Cosmic Horror và Điên loạn lên tất cả kẻ địch trong bán kính va chạm. Kẻ địch trúng đòn bị làm chậm 100% trong 0.2 giây. Lesser Horror phát nổ với 50% sát thương, Điên loạn, và thời lượng làm chậm."
+    },
+    "curse-whistle": {
+      "description": "Đồng minh trúng Shriek of Shuggoth được hồi phục theo giá trị sát thương của nó và nhận 40% hút máu vật lý và phép trong 3 giây. Bex cũng có có bùa lợi hút máu khi Shriek of Shuggoth có hiệu lực."
+    },
+    "engorgers-orb": {
+      "description": "Có thể học The Howling Mass ở cấp 1 và +1 cấp tối đa. Khi The Howling Mass hiệu lực, mỗi kẻ địch Bex giết trong 600 đơn vị +1 phạm vi thêm cho thời lượng còn lại của The Howling Mass và kéo dài thời lượng thêm 1 giây cho đội trưởng hoặc 0.1 giây cho đơn vị khác. Thời lượng thêm giới hạn ở mức 200% thời lượng cơ bản."
+    },
+    "fertile-wraps": {
+      "description": "Kẻ địch chết dưới hiệu ứng Eldritch Grasp có 65% tỉ lệ tạo một Cosmic Horror. Cần phải học Cosmic Horrors."
+    },
+    "arctic-coat": {
+      "description": "Có thể học Freezing Field ở cấp 1 và +1 cấp tối đa. Freezing Field trở thành kỹ năng mục tiêu điểm với cự ly 800 đơn vị. Khi kỹ năng hiệu lực, Crystal Maiden đứng yên tại chỗ và nhấp chuột phải sẽ di chuyển vùng băng về phía điểm đó với tốc độ 400."
+    },
+    "chilling-cane": {
+      "description": "Sau khi học Arcane Aura, có kỹ năng bật tắt. Khi được bật, phép của Crystal Maiden tốn thêm 20% mana nhưng gây thêm 20% sát thương."
+    },
+    "frosty-locket": {
+      "description": "Crystal Nova có tầm thi triển toàn cầu. Đồng minh trong khu vực của Crystal Nova's nhận được lá chắn Glacial Guard từ lần thi triển này cộng 65% sát thương của Crystal Nova."
+    },
+    "miniature-igloo": {
+      "description": "Frostbite kéo dài thêm 1 giây và có thể chọn mục tiêu đồng minh. Frostbite đồng đội sẽ hồi máu bằng 100% sát thương của nó, và kẻ địch tấn công mục tiêu đó sẽ trúng Frostbite với 50% thời lượng."
+    },
+    "damathryx-belt": {
+      "description": "Đơn vị ảnh hưởng bởi Surge hồi 1 máu với mỗi 10 đơn vị di chuyển."
+    },
+    "ishkafels-kaleidoscope": {
+      "description": "Ion Shell có thể nhắm vào mặt đất, tạo một Ion Shell tại vị trí đó với 50% thời lượng, nhưng không còn chọn được mục tiêu kẻ địch. Kẻ địch bên trong Ion Shell của bạn bị làm chậm 20%."
+    },
+    "pocket-mirror": {
+      "description": "Có thể học Wall of Replica ở cấp 1 và +1 cấp tối đa. Mỗi khi bạn thi triển phép, tạo ra một phân thân Wall of Replica của bản thân, tồn tại trong 12 giây. Các phân thân này nhận 2x sát thương của phân thân Wall of Replica."
+    },
+    "quantum-knuckles": {
+      "description": "Mỗi kẻ địch bị hút bởi Vacuum cho 4 Trí tuệ trong 15 giây. Khi hiệu lực, đòn tấn công của bạn đánh lan 40% sát thương trong khu vực bằng 125% bán kính của Vacuum."
+    },
+    "gleaming-hammer": {
+      "description": "Có thể học Solar Guardian ở cấp 1. Celestial Hammer nằm lại mặt đất trong 10 giây, hoặc cho đến khi Dawnbreaker gọi lại nó với Converge. Khi trên mặt đất, nó tỏa ra hào quang Solar Guardian với 50% bán kính của Solar Guardian, tỏa xung với 40% sát thương và hồi phục của Solar Guardian. Có thể thi triển Starbreaker khi búa nằm trên mặt đất."
+    },
+    "pulsar-explosion": {
+      "description": "Có thể học Solar Guardian ở cấp 1 và +1 cấp tối đa. Khi Dawnbreaker đáp xuống bằng Solar Guardian, 8 Celestial Hammer sẽ bắn ra mọi hướng. Mỗi búa nằm lại trên mặt đất trong 1 giây, rồi quay về Dawnbreaker, để lại một vệt lửa cháy. Việc đáp xuống cũng nhân đôi số cộng dồn tối đa của Break of Dawn, làm đầy chúng, và giữ nguyên trong 8 giây."
+    },
+    "solar-battery": {
+      "description": "Có thể thi triển Luminosity với 25 mana và 15 giây hồi. Trong 5 giây, Dawnbreaker nhận 100 tốc đánh và với mỗi đòn đánh là Luminosity tăng lực."
+    },
+    "sunward-armor": {
+      "description": "Khi bị tấn công, hoặc nhận hơn 100 sát thương kỹ năng, Dawnbreaker có 17% cơ hội phản đòn với xoay Starbreaker. Đòn nạp năng lượng với Luminosity trở thành chiêu đập Starbreaker."
+    },
+    "dezun-charm": {
+      "description": "Khi Shadow Wave hồi một đồng minh, nó cũng cho họ lá chắn vật lý bằng 10 lần cộng dồn Weave của họ trong 6 giây."
+    },
+    "gravediggers-cloak": {
+      "description": "Khi một đơn vị có Shallow Grave, nó hồi 1% máu tối đa của mình mỗi khi giết được đơn vị địch."
+    },
+    "hexbloom-orchid": {
+      "description": "Đòn đánh vào đơn vị trúng Poison Touch có 25% tỉ lệ gây thêm 100 sát thương vật lý, áp dụng lại Weave lên mục tiêu, đồng thời lan Poison Touch lên tất cả kẻ địch trong cự ly 450 đơn vị."
+    },
+    "nothl-sigil": {
+      "description": "Có thể học Nothl Projection ở cấp 1 và +1 cấp tối đa. Linh hồn của Dazzle +50 tốc độ đánh và các đòn đánh của nó hồi máu cho cơ thể bằng 20% sát thương gây ra."
+    },
+    "aviators-radio": {
+      "description": "Có thể học Call Down ở cấp 1. Khi Homing Missile trúng mục tiêu, nó gọi một Call Down tấn công tại vị trí mục tiêu với 75% sát thương và thời lượng làm chậm."
+    },
+    "napalm-array": {
+      "description": "Mỗi đòn từ 1 đòn đánh đầu tiên của Flak Cannon để lại dải lửa theo đường của nó trong 4 giây, gây 40% sát thương đòn đánh của Gyrocopter lên kẻ địch trong đó cứ mỗi 0.5 giây."
+    },
+    "rocket-rig": {
+      "description": "Rocket Barrage dài hơn 1.5 giây. Rocket Barrage trở thành kỹ năng mục tiêu đồng minh hoặc mặt đất với 815 tầm thi triển. Chọn đồng minh sẽ khiến họ dùng Barrage. Chọn mặt đất sẽ triển khai một ụ súng bắn Barrage và bất khả xâm phạm trước kẻ thù."
+    },
+    "wingmans-badge": {
+      "description": "Có thể học Call Down ở cấp 1 và +1 cấp tối đa. Mỗi đòn Call Down triệu hồi 2 trợ thủ bay qua chiến trường, tấn công mọi kẻ địch trong tầm với Rocket Barrage."
+    },
+    "bandits-net": {
+      "description": "Lưới của Bushwhack còn mọc ra một cây tại nơi nó rơi xuống, kéo dài 9 giây. Mỗi cây bạn trồng là một mìn Bushwhack phát nổ xung quanh nó cứ mỗi 3 giây."
+    },
+    "conifer-caltrops": {
+      "description": "Khi Scurry hiệu lực, bạn lập tức trồng một cây cứ mỗi 400 cự ly di chuyển. Cây lập tức bắn Acorn Shot lên kẻ địch trong phạm vi 500 đơn vị, nảy bằng 25% số lần Acorn Shot."
+    },
+    "seed-repeater": {
+      "description": "Đòn đánh của bạn có 24% cơ hội bắn Acorn Shot lên mục tiêu."
+    },
+    "squirrel-scope": {
+      "description": "Có thể học Sharpshooter ở cấp 1 và +1 cấp tối đa, và giảm 50% mana tốn. Giết đội trưởng địch với Sharpshooter làm mới thời gian hồi của nó và vĩnh viễn cho 2% cường hóa phép, lên đến 5 đội trưởng mỗi màn."
+    },
+    "buluphonts-aureal-halo": {
+      "description": "Deafening Blast bắn ra mọi hướng. Thay vì cấm đánh, kẻ địch rối loạn bằng 150% thời lượng cấm đánh. Kẻ địch rối loạn có đòn đánh tầm xa, thêm 100 tốc đánh và 25% sát thương thêm, và tấn công đồng minh gần nhất, hoặc chính bản thân nếu không có đồng minh."
+    },
+    "gasters-focusing-lens": {
+      "description": "Alacrity kéo dài thêm 3 giây và làm đòn đánh thành cầu lửa. Cầu lửa trúng mục tiêu và tiếp tục đi thêm 700 đơn vị, gây 100% sát thương đánh ban đầu lên mỗi kẻ địch và đốt chúng với 20% sát thương đốt mỗi giây của Sun Strike trong 3 giây."
+    },
+    "sadrons-fourfold-splinter": {
+      "description": "Cold Snap làm cột băng bay ra từ mục tiêu, gây 125% sát thương đóng băng lên kẻ địch mà chúng xuyên qua và áp dụng 65% sát thương và làm chậm của Ice Wall. Nếu mục tiêu chết, Cold Snap sẽ nảy sang kẻ địch gần nhất trong cự ly 625 đơn vị."
+    },
+    "sol-apex-mirror": {
+      "description": "Sun Strike có 2 lượt dùng, 200 bán kính, và đáp sau 0.5 giây. Dùng Sun Strike cũng tạo thêm một đòn đó tại vị trí của Invoker. Khi đáp xuống, tất cả đơn vị trong mỗi Sun Strike sẽ hoán chuyển vị trí với nhau. Tất cả kẻ địch trúng nhận 75% sát thương của Chaos Meteor và bị đốt trong 3 giây."
+    },
+    "taraks-triune-orb": {
+      "description": "Chaos Meteor gọi thêm 2 thiên thạch cùng thiên thạch đầu."
+    },
+    "celestial-saddle": {
+      "description": "Kẻ địch trúng Illuminate sẽ bị ảnh hưởng bởi Solar Bind trong 4 giây. Đồng minh trúng Illuminate nhận 20% tốc độ chạy trong 4 giây."
+    },
+    "prayer-beads": {
+      "description": "Chakra Magic ảnh hưởng thêm 1 tướng."
+    },
+    "sanctified-shroud": {
+      "description": "Blinding Light cho đồng minh trong khu vực ảnh hưởng một lá chắn chặn mọi sát thương bằng 75% sát thương của Blinding Light. Lá chắn tồn tại bằng 150% thời lượng bùa hại của Blinding Light."
+    },
+    "wizards-staff": {
+      "description": "Có thể học Spirit Form ở cấp 1 và +1 cấp tối đa. Khi trong Spirit Form, Keeper of the Light có di chuyển xuyên vật thể và gây sát thương phép mỗi giây bằng 10 + 15% Trí Tuệ của mình lên kẻ địch trong cự ly 250 đơn vị. Dùng phép làm tăng sát thương và bán kính thêm 50% trong 6 giây. Cộng dồn độc lập."
+    },
+    "adepts-talon": {
+      "description": "Shodo Sai có thể đỡ đòn mọi loại sát thương. Đòn đánh kích hoạt dấu đỡ đòn có 50% hút máu."
+    },
+    "kraws-old-faithful": {
+      "description": "Có thể học Raptor Dance ở cấp 1. Đòn đánh của Grappling Claw có 100% hút máu. Thi triển Grappling Claw để lại một ảnh đằng sau vị trí khởi điểm của bạn, cứ mỗi 250 cự ly bạn được kéo, và tại nơi bạn đáp. Sau 1.0 giây, mỗi ảnh thực hiện đòn Raptor Dance với 25% bán kính và 100% sát thương của nó."
+    },
+    "resonant-uchigatana": {
+      "description": "Tăng 10 độ rộng cho Echo Slash. Mỗi đòn Echo Slash theo sau bởi một Echo Slash ngược từ nơi vị trí Kez bắt đầu, với tần suất ra chiêu bằng nửa thời gian giữa các đòn chém."
+    },
+    "shadowhawks-charm": {
+      "description": "Có thể học Raven's Veil ở cấp 1 và +1 cấp tối đa. Raven's Veil cũng cho bùa lợi của nó lên đồng minh khi lan ra. Kích hoạt một đánh dấu sẽ giảm 4 giây thời gian hồi kỹ năng của Kez có thời gian hồi lâu nhất và kỹ năng cặp của nó, đồng thời cho 4 giây tàng hình của Raven's Veil."
+    },
+    "captains-wheel": {
+      "description": "Có thể học Ghostship ở cấp 1 và +1 cấp tối đa. Khi Ghostship va chạm, Torrent phun tại các điểm ngẫu nhiên trong cự ly 300 đơn vị ở điểm va chạm cứ mỗi 0.25 giây trong 3 giây."
+    },
+    "claddish-cutlass": {
+      "description": "Tidebringer có 2 lượt dùng. Mỗi kẻ địch trúng đánh lan bởi Tidebringer cho thêm 4% tốc độ chạy và sát thương trong 5 giây, cộng dồn tối đa 10 lần."
+    },
+    "sea-legs": {
+      "description": "Khi ảnh hưởng bởi X Marks the Spot, cứ mỗi 300 cự ly bạn di chuyển thì gọi một Torrent tại vị trí, gây 75% sát thương của nó."
+    },
+    "tiny-boat": {
+      "description": "Ghostship có thể học ở cấp 1. Thi triển Torrent tạo một Ghostship nhỏ hướng tới Torrent, đâm vào khi nó phun trào. Tàu này bằng 20% kích thước Ghostship, gây 20% sát thương của nó lên kẻ địch đi qua, và cho tướng đồng minh 20% hiệu ứng Rum và thời lượng của nó."
+    },
+    "bottomless-gullet": {
+      "description": "Khi Catchy Lick giết mục tiêu chính của nó, Largo tăng vĩnh viễn 0.7 Sức mạnh (4x từ đội trưởng) và có lá chắn mọi sát thương bằng 5x Sức mạnh của mình trong 10 giây."
+    },
+    "frogling-flippers": {
+      "description": "Frogstomp gây thêm 1% sát thương với mỗi 2 Sức mạnh Largo có."
+    },
+    "stomping-metronome": {
+      "description": "Có thể học Amphibian Rhapsody ở cấp 1 và +1 cấp tối đa. Mỗi khi Largo chơi đúng nhịp một bài hát khi dùng Amphibian Rhapsody, một nhịp Frogstomp gây 30% sát thương của Frogstomp sẽ bay đến một kẻ địch ngẫu nhiên trong phạm vi 400 đơn vị."
+    },
+    "swan-song-score": {
+      "description": "Kẻ địch chết mà vẫn còn sát thương Croak of Genius sẽ nổ, gây 50% sát thương còn lại lên kẻ địch trong bán kính 350 đơn vị."
+    },
+    "bronze-legion-emblem": {
+      "description": "Khi kẻ địch bên trong bán kính Overwhelming Odds, cứ 3.0 giây một Overwhelming Odds kích thước 25% tấn công kẻ địch ngẫu nhiên trong bán kính đó. Nó cho 25% tốc độ đánh của nó và lá chắn Shard."
+    },
+    "commanders-warhorn": {
+      "description": "Có thể học Gladiators, Unite! ở cấp 1 và +1 cấp tối đa Gladiators, Unite! gọi 3 binh sĩ Stonehall bất khả xâm phạm để đánh kẻ địch bên trong đấu trường của nó trong thời lượng này. Mỗi binh sĩ có sát thương đánh cơ bản là 20 + 3x sát thương vĩnh viễn của Gladiators Unite mỗi lần thi triển cho Legion Commander, cộng tất cả sát thương thêm vĩnh viễn Legion Commander kiếm được từ Gladiators Unite. Mạng giết bởi binh sĩ cho phần thưởng của Gladiators Unite lên tất cả đồng minh trong đấu trường."
+    },
+    "pyrebrand": {
+      "description": "Press the Attack cho 1% máu tối đa hồi mỗi giây, và đốt kẻ địch trong cự ly 600 với sát thương phép mỗi giây bằng 100% tổng máu hồi mỗi giây của đơn vị được bùa lợi này."
+    },
+    "stonehall-gauntlet": {
+      "description": "Đòn đánh của bạn có 25% tỉ lệ kích hoạt Moment of Courage mà không đặt lại bộ đếm của nó. Đòn đánh của tướng đồng minh có một nửa tỉ lệ kích hoạt phản công Moment of Courage."
+    },
+    "brightest-core": {
+      "description": "Khi Light Strike Array đáp, bắn ra 7 cầu lửa tới kẻ địch gần nhất bên trong tầm đánh của Lina. Mỗi cầu lửa bay với tốc độ đường đạn đòn đánh thường và tấn công mọi kẻ địch nó đi qua."
+    },
+    "dragon-wings": {
+      "description": "Dragon Slave thêm 100 tầm thi triển. Cứ 250 cự ly Dragon Slave di chuyển, gọi một Light Strike Array với 50% bán kính và sát thương. Khi Dragon Slave ở trạng thái dùng phép thay thế, Lina cưỡi nó tới địa điểm mục tiêu, bất khả xâm phạm và bước ra ngoài thế giới cho đến khi tới nơi."
+    },
+    "smoldering-soul": {
+      "description": "Đòn đánh của Lina gây đốt chậm dựa trên sát thương của chúng, với sức đốt 3% với mỗi cộng dồn Fiery Soul."
+    },
+    "splintered-bolt": {
+      "description": "Có thể học Laguna Blade ở cấp 1 và +1 cấp tối đa. Laguna Blade gây thêm 200 sát thương. Thi triển nó cũng bắn thêm 2 tia sét vào kẻ địch có máu cao nhất trong hình nón phía trước Lina, cứ mỗi 0.4 giây bắn một tia. Các tia sét thêm có thể đánh trúng cùng một mục tiêu nếu không còn mục tiêu nào khác xung quanh."
+    },
+    "porters-gauntlets": {
+      "description": "Dispose tóm mọi đơn vị trong cự ly 250 đơn vị của mục tiêu và giữ chúng trên đầu trong 4 giây. Khi giữ, thay Dispose bằng Throw, ném tất cả đơn vị đang giữ tới địa điểm với cự ly bằng ném của Dispose + 600 đơn vị, gây sát thương Dispose + 20 với mỗi kẻ địch ném, và làm chậm của Dispose, lên kẻ địch tại khu vực đáp."
+    },
+    "royal-escort-sash": {
+      "description": "Bodyguard không còn cần mục tiêu để thi triển và thay vào đó là hào quang, áp dụng lên tất cả đồng minh trong cự ly 400 từ Marci. Lá chắn này hoàn toàn chia sẻ và 175% giá trị cơ bản của nó. Đồng minh có thể hồi lá chắn bằng cách gây sát thương lên đội trưởng."
+    },
+    "springstep-boots": {
+      "description": "Có thể học Unleash ở cấp 1. Nếu Marci đã học Unleash, sau khi đáp từ Rebound Marci nhận toàn lực Fury Combo với 50% hiệu quả. Nếu Unleash đã hiệu lực, thay vào đó tăng 3 giây thời lượng của nó."
+    },
+    "tempest-wraps": {
+      "description": "Có thể học Unleash ở cấp 1 và +1 cấp tối đa. Mỗi khi Marci hoàn thành một Fury Combo, cô nhận được 500 tốc độ chạy trong 2.5 giây. Tốc độ này bỏ qua giới hạn tốc độ chạy. Mỗi xung của Unleash trúng kẻ địch sẽ giảm 2 giây hồi còn lại cho các kỹ năng không phải tuyệt kỹ của Marci."
+    },
+    "boomstick": {
+      "description": "Khi Spear of Mars đến cuối chặng đường, nó phát nổ, gây 150% sát thương Spear of Mars và đẩy lùi kẻ địch trong bán kính 600 đơn vị. Kẻ địch bị đẩy lùi 200 đơn vị. Kẻ địch bị đâm xuyên sẽ văng ra các hướng ngẫu nhiên. Đội trưởng trúng đòn sau khi Spear of Mars đã đâm xuyên số lượng đội trưởng tối đa sẽ phát nổ độc lập. Một kẻ địch chỉ có thể trúng bởi một vụ nổ với mỗi giáo."
+    },
+    "colosseum": {
+      "description": "Arena of Blood tạo 2 tường đồng tâm. Mỗi tường có giáo riêng, và đmức thêm từ mọi tường sẽ cộng dồn cho đơn vị đứng trong nó."
+    },
+    "legion-standard": {
+      "description": "Khi Bulwark hiệu lực, 4 lính bất khả xâm phạm di chuyển theo đội hình cùng Mars. Mỗi lần kích hoạt Bulwark, đội hình sẽ luân phiên giữa: đường thẳng bên cạnh Mars, hình vuông bao quanh, và hình chữ V phía sau tướng này. Đội hình cũng luân phiên khi Mars sử dụng Spear of Mars hoặc God's Rebuke khi Bulwark đang hiệu lực. Mỗi giây một lần, lính tấn công mọi kẻ địch phía trước bằng đòn đánh của Mars +75 sát thương, đẩy lùi chúng đi 325 đơn vị và làm chậm 30% trong 1.0 giây. Mỗi kẻ địch chỉ bị một lính đánh trúng trong mỗi lần tấn công. Đòn tấn công của lính không thể chí mạng, đánh lan, hút máu hay kích hoạt hiệu ứng đòn đánh."
+    },
+    "total-rebuke": {
+      "description": "Mars tốc biến đến vị trí mục tiêu của God's Rebuke và tung God's Rebuke cả phía trước lẫn phía sau."
+    },
+    "moonlit-fletching": {
+      "description": "Giết một đội trưởng hoặc trùm với Sacred Arrow vĩnh viễn tăng 4% sát thương cho Sacred Arrow."
+    },
+    "moonstrider-saddle": {
+      "description": "Mirana miễn nhiễm bùa hại và sát thương khi Leap. Khi đáp, đồng minh trong cự ly 300 đơn vị cũng có chỉ số thêm của Leap, Mirana và đồng minh đó được Moonlight Shadow và 20% kháng phép trong thời lượng chỉ số thêm của Leap. Tàng hình của Moonlight Shadow có 1.0 giây chờ ẩn thân."
+    },
+    "starcallers-sight": {
+      "description": "Starstorm trở thành kỹ năng vận pháp thi triển lên khu vực mục tiêu cách tới đó 800 đơn vị. Khi Mirana vận pháp, tối đa 4 giây, cứ mỗi 0.25 giây một thiên thạch rơi xuống kẻ địch ngẫu nghiên trong khu vực. Mỗi mục tiêu phụ của Starstorm sẽ thêm một thiên thạch khác với mỗi lần rơi."
+    },
+    "sunburst-quiver": {
+      "description": "Có thể học Solar Flare ở cấp 1 và +1 cấp tối đa. Thi triển Solar Flare cho đòn đánh của Mirana và đồng minh 50% sát thương phép thêm và hiệu lực vật phẩm của Celestial Quiver trong suốt thời lượng này."
+    },
+    "deadeye-flintlocks": {
+      "description": "Khi Gunslinger kích hoạt, các mục tiêu trúng đòn sẽ bắn ra một phát Dead Shot với 50% sát thương của Dead Shot. Thời gian hồi: 2 giây"
+    },
+    "restless-round": {
+      "description": "Khi Dead Shot trúng kẻ địch, một bóng ma trỗi dậy và bay vòng quanh vị trí trúng đòn tới tối đa 5 giây. Nó sẽ biến mất sau khi bay hết một vòng hoặc sau khi đánh trúng 2 lần, gây sát thương và khóa phép của The Calling lên kẻ địch chạm phải. Mỗi kẻ địch chỉ có thể bị trúng một lần bởi mỗi bóng ma. Trúng đội trưởng sẽ triệu hồi 3 bóng ma. Yêu cầu đã học The Calling."
+    },
+    "revenant-charm": {
+      "description": "The Calling không còn tạo vòng tròn. Thay vào đó, bóng ma của nó trỗi dậy dưới dạng linh hồn bất khả xâm phạm, săn kẻ địch lân cận, di chuyển với tốc độ bằng bán kính của The Calling. Mỗi đòn đánh của bóng ma gây sát thương của The Calling và áp dụng khóa phép cũng như làm chậm của nó. Bóng ma tồn tại lâu như The Calling và cứ 1.75 giây tấn công một lần."
+    },
+    "veilwalkers-shroud": {
+      "description": "Có thể học Pierce the Veil ở cấp 1 và +1 cấp tối đa. Khi Pierce the Veil hiệu lực, Muerta có 20% tốc độ chạy và di chuyển vượt địa hình. Mỗi mạng giết kéo dài Pierce the Veil thêm 0.10000 giây, hoặc 2 giây với đội trưởng và trùm. Thời lượng thêm này bị giới hạn ở 200% thời lượng cơ bản."
+    },
+    "false-prophets-manuscripts": {
+      "description": "Có thể học False Promise ở cấp 1. Sau khi False Promise kết thúc trên một tướng hoặc mỗi khi tướng đồng minh chết rồi hồi sinh, họ nhận 15% tốc độ chạy và 15% cường hóa sát thương cho đến hết màn, cộng dồn. Oracle nhận 1.5x mức này."
+    },
+    "fatespinners-threads": {
+      "description": "Sát thương giảm bởi Fate's Edict cũng phản 300% lượng sát thương đã giảm thành sát thương phép lên tất cả kẻ địch trong cự ly 900 đơn vị quanh đồng minh. Sát thương Purifying Flames được phản lại theo giá trị giảm sát thương thông thường thay vì toàn bộ lượng sát thương."
+    },
+    "flameweavers-spark": {
+      "description": "Mỗi khi Oracle thi triển một trong các kỹ năng khác, cũng thi triển Purifying Flames với 90% hiệu lực."
+    },
+    "wheel-of-fortune": {
+      "description": "Fortune's End có 35% chí mạng với 400% sát thương lên kẻ địch trúng đòn."
+    },
+    "autocannon": {
+      "name": "Pháo tự động",
+      "description": "Có thể học Mortimer Kisses ở cấp 1 và +1 cấp tối đa. Khi Mortimer Kisses hiệu lực, cứ 0.75 giây Snapfire sẽ bắn Scatterblast vào kẻ địch gần nhất trong phạm vi 565 đơn vị."
+    },
+    "dragon-shells": {
+      "description": "Có thể học Mortimer Kisses ở cấp 1. Scatterblast thêm 2 lượt dùng. Kẻ địch trúng Scatterblast bị đẩy lùi 300 đơn vị và bị đốt bởi dung nham của Mortimer Kisses với thời lượng của bãi dung nham."
+    },
+    "spread-shooter": {
+      "description": "Đòn đánh Lil' Shredder cũng bắn vào thêm 2 kẻ địch."
+    },
+    "sugarsnaps": {
+      "description": "Tăng sát thương va chạm của Firesnap Cookie bằng 50% Sức mạnh của Snapfire, và nó hồi mục tiêu bằng sát thương va chạm của Cookie. Sau khi đáp, mục tiêu thêm 40% tốc độ chạy trong 2 giây."
+    },
+    "drum-magazine": {
+      "description": "Khi Take Aim hiệu lực, mỗi lần Sniper bắn cho thêm 50 tốc độ đánh cộng dồn cho toàn bộ thời gian hiệu lực."
+    },
+    "flak-bombs": {
+      "description": "Kẻ địch chết dưới Shrapnel sẽ phát nổ, gây choáng kẻ địch trong cự ly 325 đơn vị trong 1.0 giây và gây 50% sát thương Shrapnel chúng nhận."
+    },
+    "sawed-off-barrel": {
+      "description": "Có thể thi triển Headshot để Sniper bắn vào tất cả kẻ địch trong hình nón phạm vi 750 đơn vị trước mặt. Mỗi kẻ địch trúng sẽ nhận Headshot với 2.5x sát thương, 13x làm chậm và 65% hệ số đó thành đẩy lùi. Thời gian hồi: 6 giây. Mana tốn: 30."
+    },
+    "training-scope": {
+      "description": "Có thể học Assassinate ở cấp 1 và +1 cấp tối đa. Assassinate xuyên thành một hình nón phía sau mục tiêu, gây 60% sát thương của nó lên mọi thứ trong vùng này. Mỗi đội trưởng bị Assassinate giết sẽ vĩnh viễn cho Sniper +3 Nhanh nhẹn, +30 sát thương Assassinate, và giảm 5% thời gian thi triển Assassinate, tối đa 50%. Lên đến 5 mạng đội trưởng giết mỗi màn."
+    },
+    "frenzied-whistle": {
+      "description": "Sau khi đến mục tiêu, Charge of Darkness tự động thi triển lại trên kẻ địch hợp lệ ngẫu nhiên cách ít nhất 2000 cự ly (hoặc kẻ địch hợp lệ xa nhất nếu không có kẻ địch nào khác xa như thế) miễn là Spirit Breaker đủ mana. Mỗi lần thi triển lại tốn mana của Charge of Darkness, lên đến thêm 2 lượt dùng. Mỗi lượt dùng thêm tăng 25 tốc độ chạy cho Spirit Breaker cho đến khi hết chuỗi này."
+    },
+    "heavy-dice": {
+      "description": "Greater Bash hồi Spirit Breaker với 65% sát thương nó gây ra. Khi Greater Bash hết, nó có cơ hội đánh choáng cùng đơn vị đó lần nữa với tỉ lệ đánh choáng bằng 75% tỉ lệ đánh choáng của Greater Bash. Hiệu ứng này có thể nối tiếp vô hạn."
+    },
+    "imperators-regalia": {
+      "description": "Cứ mỗi 480 đơn vị di chuyển khi ảnh hưởng bởi Bulldoze, Spirit Breaker để lại một bản sao Spirit. Lần đầu kẻ địch vào cự ly 190 đơn vị của bản sao, nó áp dụng Greater Bash với 65% hiệu lực lên tất cả kẻ địch trong cự ly 500 đơn vị, rồi chết. Bản sao tồn tại tới 40 giây."
+    },
+    "planeshifting-gauntlets": {
+      "description": "Có thể học Nether Strike ở cấp 1 và +1 cấp tối đa. Sau khi dùng Nether Strike, Spirit Breaker thành hồn thể trong 6 giây và nhận 95 tốc độ đánh, 95 tốc độ chạy, và 35% tỉ lệ tăng cho hiệu ứng ngẫu nhiên xảy ra. Tướng này vẫn có thể tấn công khi ở dạng hồn thể."
+    },
+    "bombastic-ordnance": {
+      "description": "Có thể học Proximity Mines ở cấp 1 và +1 cấp tối đa. Khi Techies bước vào trong phạm vi 50 đơn vị Proximity Mines của mình, nó phát nổ ngay, hất tướng này về phía trước 450 đơn vị. Vùng nổ bằng 100% so với bình thường, và kẻ địch trúng đòn sẽ bị đẩy lùi 350 đơn vị khỏi quả mìn."
+    },
+    "cluster-charge": {
+      "description": "Khi Sticky Bomb nổ, nó sẽ phóng ra thêm 2 Sticky Bomb khác, mỗi cái giảm 50% sát thương gây ra."
+    },
+    "medic-spring": {
+      "description": "Blast Off! thêm 400 tầm thi triển. Khi thi triển Blast Off!, nhấp chuột phải vào tướng đồng minh trong cự ly 300 đơn vị để đưa họ vào, hoặc đồng minh nhấp chuột phải vào Techies để leo lên. Dùng Launch để kết thúc sớm việc lấy đà. Đồng minh đã lên sẽ đi theo cùng Techies. Khi hạ cánh, Techies, đồng minh đi cùng và đồng minh trong vụ nổ sẽ được hồi máu bằng 50% sát thương của Blast Off!"
+    },
+    "spare-coil": {
+      "description": "Bán kính nổ của Reactive Tazer tăng 200 và khiến nó định kỳ giật kẻ địch ở gần trong bán kính nổ của Reactive Tazer mỗi 1.0 giây. Reactive Tazer cũng có thể nhắm vào mặt đất để đặt một Tesla Coil giật điện kẻ địch, tồn tại lâu gấp đôi thời lượng của Reactive Tazer và phát nổ khi hết hạn."
+    },
+    "barbed-plate": {
+      "description": "Có thể học Chakram ở cấp 1. Cứ mỗi 10 cộng dồn Reactive Armor hiệu lực, một lưỡi cưa mini xoay quanh Timbersaw, gây 50% sát thương xuyên qua của Chakram dưới dạng sát thương thuần. Mỗi lưỡi cưa này có thể đánh lại cùng kẻ địch cứ mỗi 0.5 giây."
+    },
+    "lifeline-chain": {
+      "description": "Dùng Timber Chain cho Timbersaw một lớp lá chắn bằng 125% sát thương của Timber Chain trong 13 giây. Ngoài ra, Timber Chain có thể nhắm vào tướng đồng minh, cũng cho họ lá chắn đó."
+    },
+    "warped-saw": {
+      "description": "Có thể học Chakram ở cấp 1 và +1 cấp tối đa. Sau khi học Chakram, cho Twisted Chakram, phóng ra một Chakram độc lập thứ hai bay theo đường cong và trở lại Timbersaw, gây sát thương và làm chậm kẻ địch mà nó xuyên qua."
+    },
+    "whirlwind-rig": {
+      "description": "Timber Chain kích hoạt Whirling Death với 65% lực khi bám trúng cây và một lần nữa khi Timbersaw đến."
+    },
+    "berserkers-kit": {
+      "description": "Whirling Axes kích hoạt một đòn đánh tức thì gây 50% sát thương lên mỗi kẻ địch trúng, và luôn áp dụng hiệu ứng của Berserker's Rage ở mức 50% sát thương và thời lượng bình thường."
+    },
+    "hypnotic-salts": {
+      "description": "Có thể học Battle Trance ở cấp 1 và +1 cấp tối đa. Khi Troll Warlord giết một kẻ địch trong lúc Battle Trance hiệu lực, thời lượng của nó được kéo dài thêm 0.1 giây, hoặc 2 giây đối với đội trưởng và trùm. Thời lượng thêm giới hạn ở mức 200% thời lượng cơ bản."
+    },
+    "rage-band": {
+      "description": "Fervor giữ 50% cộng dồn khi Troll Warlord đổi mục tiêu. Khi mục tiêu Fervor chết, tung ra một đòn tầm xa với mỗi cộng dồn Fervor, mỗi cái nhắm tới kẻ địch ngẫu nhiên trong tầm đánh, gây 50% sát thương."
+    },
+    "trick-hatchets": {
+      "description": "Sau khi chuyển sang dạng tầm xa, đòn đánh đầu tiên của Troll Warlord cũng ném Whirling Axes (Tầm xa) lên đến 2 kẻ địch ngẫu nhiên khác nhau trong cự ly 875 đơn vị. Sau khi chuyển qua thể cận chiến, đòn đánh đầu tiên phóng ra một Whirling Axe (Cận chiến) xoay quanh. Thời gian hồi: 2.25 giây"
+    },
+    "bear-scouts-sash": {
+      "description": "Có thể thi triển Fury Swipes với 50 mana, có 20 giây hồi để gọi 3 gấu con bất khả xâm phạm trong 10 giây. Gấu con tấn công kẻ địch lân cận và áp dụng Fury Swipes, gây 35% sát thương thêm từ Fury Swipes của Ursa."
+    },
+    "dirty-claws": {
+      "description": "Earthshock áp dụng 2 cộng dồn Fury Swipes lên mỗi kẻ địch nó sát thương, rồi gây thêm sát thương phép bằng sát thương thêm Fury Swipes của kẻ địch. Earthshock có 50% hút máu phép."
+    },
+    "rampage-paws": {
+      "description": "Có thể học Enrage ở cấp 1 và +1 cấp tối đa. Khi thi triển Enrage, Ursa tung ra một Earthshock tại vị trí của mình và thêm lần nữa cứ mỗi 1.0 giây. Hiệu ứng này dùng sát thương, mức làm chậm và bán kính hiện tại của Earthshock, và không tốn mana."
+    },
+    "sharp-shredders": {
+      "description": "Khi Overpower hiệu lực, giết kẻ địch làm mới thời lượng Overpower và cho thêm 1 đòn đánh Overpower."
+    },
+    "miasma-fang": {
+      "description": "Cứ 5 giây, khi kẻ địch ảnh hưởng bởi Venomous Gale chết, một vòng Poison Nova tỏa ra từ nơi nó chết với bán kính 500 đơn vị. Kẻ địch chạm phải nhận sát thương phép mỗi giây bằng sát thương mỗi nhịp của Venomous Gale và mất 15% kháng phép trong 7 giây."
+    },
+    "nesting-urn": {
+      "description": "Dùng Plague Ward hấp thụ Plague Ward khác của bạn trong cự ly 200 đơn vị để tạo Plague Ward mạnh hơn với thời lượng làm mới, 85% máu tối đa kết hợp của chúng và 85% sát thương kết hợp."
+    },
+    "serpent-locket": {
+      "description": "Đòn đánh bởi đồng minh dưới hiệu ứng Snakekiss lập tức gây 40% sát thương Poison Sting còn lại của mục tiêu, đồng thời tiêu hao hiệu ứng này. Nếu mục tiêu không có Poison Sting, thì áp dụng nó. Snakekiss cũng hy sinh bản thân để áp dụng hóa giải mạnh cho 1 bùa hại tiếp theo kẻ địch áp dụng lên mục tiêu của nó."
+    },
+    "spiteblood-gland": {
+      "description": "Có thể học Noxious Plague ở cấp 1 và +1 cấp tối đa. Cứ mỗi 6 giây, khi Venomancer mất hơn 30% máu tối đa trong vòng 2.0 giây, tướng này sẽ lan Noxious Plague lên kẻ tấn công. Đợt dịch đó gây 50% sát thương va chạm và sát thương mỗi giây của nó. Venomancer giảm 20% sát thương nhận từ kẻ địch ảnh hưởng bởi Noxious Plague của mình."
+    },
+    "aether-echoes": {
+      "description": "Có thể học Astral Step ở cấp 1. Mỗi khi Void Spirit dịch chuyển, bao gồm Astral Step và Dissimilate, tướng này để lại một Aether Remnant tại điểm đầu và kết của dịch chuyển, mỗi dư ảnh đối mặt nhau. Các dư ảnh này tồn tại 4 giây và có 70% sát thương và thời lượng kéo của Aether Remnant. Yêu cầu học Aether Remnant."
+    },
+    "dimensional-blade": {
+      "description": "Có thể học Astral Step ở cấp 1 và +1 cấp tối đa. Sau khi dùng Astral Step, 3 đòn đánh tiếp theo của Void Spirit sẽ lan lên 700 đơn vị phía trước mình. Mọi kẻ địch trong vùng lan sẽ trúng đòn và bị đánh dấu bởi Astral Step."
+    },
+    "reverberating-gloves": {
+      "description": "Khi lá chắn của Resonant Pulse hiệu lực, Void Spirit thêm tốc độ đánh bằng 50% lượng lá chắn tối đa, kể cả khi lá chắn nhận sát thương."
+    },
+    "rift-aid-kit": {
+      "description": "Tăng 1.5 giây thời lượng ẩn thân của Dissimilate. Void Spirit có thể đưa đơn vị đồng minh vào Dissimilate trong cự ly 350 đơn vị. Thêm vào đó mở cổng ngay bên cạnh các tướng đồng minh không ở gần. Đồng minh được đưa vào di chuyển cùng tới cổng thoát, và khi thoát được hồi phục bằng 65% sát thương Dissimilate."
+    },
+    "behemoths-sinew": {
+      "description": "Vĩnh viễn tăng 8 sát thương Powershot nếu Eldritch, đội trưởng, hoặc trùm chết trong vòng 3 giây sau khi trúng Powershot."
+    },
+    "bladed-fletchettes": {
+      "description": "Windrun giờ là hào quang toàn cầu, tác động lên tất cả tướng đồng minh. Mỗi khi Windranger hay đồng minh với Windrun né đòn đánh, cô sẽ bắn trả một mũi tên lên kẻ tấn công, gây 70% sát thương đánh và áp dụng hiệu ứng đòn đánh."
+    },
+    "scattering-prism": {
+      "description": "Có thể tự dùng Focus Fire lên bản thân để kích hoạt Whirlwind, bắn vào kẻ địch ngẫu nhiên trong tầm đánh của mình + 150 đơn vị thay vì một mục tiêu duy nhất. Whirlwind bắn một số lượng đòn nhất định mỗi giây, cứ mỗi 4 phát bắn mới có thể trúng lại một kẻ địch, ưu tiên tướng. Whirlwind có thời lượng bằng 75% Focus Fire."
+    },
+    "sunbreeze-twine": {
+      "description": "Với mỗi mục tiêu Shackleshot trúng (tính cả mục tiêu chính), Windranger thêm 20% cường hóa sát thương trong 8 giây. Quái và cây cho 10% mức này."
+    }
+  }
+}

@@ -1229,3 +1229,45 @@ body:has(dialog[open]) {
     touch-action: manipulation;
   }
 }
+
+.language {
+  width: 145px;
+  max-width: 24vw;
+  padding: 6px 8px;
+  background: #141a22;
+  border: 1px solid #37414c;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.bar {
+  gap: 12px;
+}
+.brand, .identity, .stat, .labels span, .available, .count, .choice, .pool-totals, .scan-buttons button {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.actions, .hide input {
+  flex-shrink: 0;
+}
+.scan-buttons, nav button, .hide {
+  white-space: normal;
+}
+.tools, .pool-totals {
+  flex-wrap: wrap;
+}
+@media (min-width: 721px) {
+  .upload {
+    flex: 0 0 min(43%, 480px);
+  }
+  .scan-buttons, .upload p {
+    justify-content: flex-end;
+  }
+}
+@media (max-width: 1050px) {
+  .brand span { display: none; }
+}
+@media (max-width: 550px) {
+  .hide { max-width: 43%; }
+  .language { font-size: 12px; padding: 6px 2px; }
+}

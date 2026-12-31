@@ -1,0 +1,70 @@
+{
+  "mode": "ÇILGIN SİRK",
+  "achievement": "",
+  "heroes": {},
+  "items": {
+    "admirals-cutlass": {
+      "description": "Sonraki saldırınız 35 + kuvvet puanınızın %150 kadarını bonus hasar olarak verir. Uzunluğu 775 ve genişliği 550 olan bir alan içinde %150 saçma hasarı verir. Dolum Süresi: 10.0 sn"
+    },
+    "aggrons-lucky-tibia": {
+      "description": "Bir yetenek kullanıldıktan sonra, %25 yenilenme şansı vardır."
+    },
+    "aiushthas-pendant": {
+      "description": "Bir birimi öldürdüğünüzde, o birim %25 olasılıkla %25 bonus sağlık ve 20 bonus hareket hızıyla kontrol edilemez bir dost birim olarak geri döner. Canlanan birim 10 saniye hayatta kalır."
+    },
+    "claszureme-cloak": {
+      "description": "Hasar aldığında, %20 şansla, 1.5 saniye boyunca fazlı hareket, dokunulmazlık ve 1000 hareket hızı sağlar. 5 saniye dolum süresine sahiptir."
+    },
+    "flightless-tachi": {
+      "description": "Saldırılar düşmanlara istiflenen kanama uygular. Bu, 7 saniye boyunca ilk saldırı hasarının %4 kadarı saniye başına fiziksel hasar verir."
+    },
+    "frostburn-skull": {
+      "description": "Düşmana büyü hasarı veya saf hasar vermek, 4 saniye süreyle bir Frostbite istifi uygular. Zayıflatma 10 temel hasar verir. Her istif %3 yavaşlatma uygular ve zekâ puanınızın %10 kadarı saniye başına ek büyü hasarı verir."
+    },
+    "fundamental-threads": {
+      "description": "600 birim içindeki en yakın 1 dost kahramana otomatik olarak bağlanır ve hem kendisine hem de bağlandığı kahramana %8 bonus hareket hızı kazandırır. Sağlık veya mana yenilediğinizde, bağlı birim bu miktarın %40 kadarını kazanır. Dost birim, 1000 mesafeden fazla uzaklaşırsa, bağ kopar."
+    },
+    "gatling-core": {
+      "description": "Her saldırdığınızda 20 saldırı hızına sahip bir istif elde edin (Maks. 10 istif). Hareket etmek, tüm istifleri iptal eder."
+    },
+    "gorgons-gem": {
+      "description": "Temel kuvvetinizin %100 kadarı zekâ puanına dönüşür. Mana tüm hasar bariyeri hâline gelir. Büyüler, verdikleri hasarın %15 kadarı mana yeniler."
+    },
+    "gummy-vitamin": {
+      "description": "Bir düşmana saldırdığınızda, 1 zombi doğar. Zombiler, 4 saniye boyunca 20 + kuvvetinizin %10 kadarı hasar verir."
+    },
+    "nightsilver-glaive": {
+      "description": "Saldırılarınız, 500 menzil içindeki düşmanlar arasında 3 kez seken ve sekme başına %50 daha az hasar veren kılıçlar yaratır."
+    },
+    "nishai-totem": {
+      "description": "Bir yetenek kullanmak, 350 menzil içindeki düşmanları 1.1 saniyeliğine sersemletir, ayrıca 90 hasar verir. Yeteneklerinizle ölen düşmanlar uzağa fırlatılarak içinden geçtikleri düşmanlara, 100 + kuvvet puanınızın %50 kadarı büyü hasarı verir ve onları 1.1 saniye boyunca sersemletir."
+    },
+    "oyo-malt-draught": {
+      "description": "%20 durum direnci verir. Her 1 saniyede bir, %25 hareket hızı bonusu ile %10 hareket hızı yavaşlatması arasında geçiş yapar. Sağlık %25 altına düştüğünde, %2 maks. sağlık yenilenmesi verir."
+    },
+    "side-gunner": {
+      "description": "Her 1.5 saniyede bir, saldırınızla birlikte düşmanlara saldıran 1 yan silah sağlar."
+    },
+    "slyraks-heart": {
+      "description": "20 düşman öldürdükten sonra 15 saniye boyunca kahramanı menzilli saldırı yapan bir ejderhaya dönüştürür. Ejderha formundayken 35 hareket hızı, 300 saldırı menzili ve 150 yetenek kullanma menzili verir. Ayrıca, saldırılar 275 birim yarıçapındaki düşmanlara %35 sıçrama hasarı uygular."
+    },
+    "spectral-prowlers": {
+      "description": "Kalıcı olarak fazlı hâle gelir ve %20 hareket hızı kazanır. Hareket ettikçe, 1 saniye süren bir hayalet izi bırakır. İz üzerindeki dostlar da fazlı hâle gelir ve aynı hareket hızını kazanırlar. İz üzerindeki düşmanlar ise 20 + çeviklik puanınızın %50 kadarını saniye başına saf hasar olarak alır."
+    },
+    "stormcrafters-armor": {
+      "description": "%15 maks. sağlığın üzerinde hasar alındığında, 400 birim içindeki düşmanları, bu menzilin 50 birim dışına iter ve onlara bu miktarın %100 kadarı + zekâ puanının %300 kadarı büyü hasarı verir. 0.4 saniye boyunca dokunulmazlık sağlar."
+    },
+    "strygwyrs-tooth": {
+      "description": "Bir birim öldürüldüğünde, %1 maks. sağlık kadar iyileştirme sağlar. İlk yetenek kullanıldığında, hedef üzerinde 600 yarıçaplı bir Blood Rite oluşturur. 2.6 saniye sonra, yarıçap içindeki düşmanlara 150 + mevcut sağlığın %10 kadarı saf hasar verir. Dolum Süresi: 10 sn"
+    },
+    "trample-claws": {
+      "description": "350 birim hareket etmek, yakındaki düşmanlara, 300 etki alanı içindeki saldırı hasarınızın %60 kadarı hasar verir."
+    },
+    "veil-of-avernus": {
+      "description": "Maksimum sağlığın %20 kadarı tüm hasar bariyerine dönüşür. Her 22 saniyede bir güçlü etki geçirme ve yeni bir bariyer alınır. Bariyer tamamen bittiğinde veya değiştirildiğinde, patlayarak 675 menzil içindeki düşmanlara maksimum bariyer hasarının %80 kadarı hasar verilir."
+    },
+    "zarukina-cape": {
+      "description": "Her saldırı, 6 saniye boyunca %6 hareket hızı ve %3 savuşturma sağlayan bir istif kazandırır. Hareket hızı sınırsızdır."
+    }
+  }
+}

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { m, fmt, heroName } from './i18n'
   import { roster, type LocalItem } from './collection'
 
   let {
@@ -24,16 +25,16 @@
   }
 
   function save(remove = false) {
-    if (!draft || (remove && !confirm('Remove this local souvenir and its progress?'))) return
+    if (!draft || (remove && !confirm(m.removeConfirm))) return
     draft.name = draft.name.trim()
     edit($state.snapshot(draft), remove)
     dialog.close()
   }
 </script>
 
-<section class="local" aria-label="Local souvenirs">
-  <h2>Local souvenirs ({local.length})</h2>
-  <p>Select an item to toggle its status. Use Edit to name it and assign heroes.</p>
+<section class="local" aria-label={m.local}>
+  <h2>{m.local} ({local.length})</h2>
+  <p>{m.localHelp}</p>
   <div class="cards">
     {#each local as item (item.id)}
       <div class="card">
@@ -42,25 +43,25 @@
           <span>
             <strong>{item.name}</strong>
             <span class="state" class:collected={found.has(item.id)}>
-              {found.has(item.id) ? 'Collected' : 'Missing'}
+              {found.has(item.id) ? m.collected : m.missing}
             </span>
-            · {item.owner === 'shared' ? 'Shared' : item.owner || 'Unrecognized'}
+            · {item.owner === 'shared' ? m.shared : heroName(item.owner) || m.unknown}
           </span>
         </button>
         <button
           class="edit"
-          aria-label={'Edit ' + item.name}
+          aria-label={fmt(m.editItem, { name: item.name })}
           onclick={() => {
             draft = { ...item, main: [...item.main], flex: [...item.flex] }
             dialog.showModal()
-          }}>Edit</button
+          }}>{m.edit}</button
         >
       </div>
     {/each}
   </div>
 </section>
 
-<dialog bind:this={dialog} aria-label="Edit local souvenir">
+<dialog bind:this={dialog} aria-label={m.editLocal}>
   {#if draft}
     <form
       onsubmit={(e) => {
@@ -69,16 +70,16 @@
       }}
     >
       <h2>
-        {#if draft.image}<img src={draft.image} alt="" />{/if}Edit local souvenir
+        {#if draft.image}<img src={draft.image} alt="" />{/if}{m.editLocal}
       </h2>
-      <label>Name <input required maxlength="80" bind:value={draft.name} /></label>
+      <label>{m.name} <input required maxlength="80" bind:value={draft.name} /></label>
       <label>
-        Available from
+        {m.from}
         <select bind:value={draft.owner}>
-          <option value="">Unassigned</option>
-          <option value="shared">Shared pools</option>
-          <optgroup label="Hero exclusive">
-            {#each roster as name}<option value={name}>{name}</option>{/each}
+          <option value="">{m.unassigned}</option>
+          <option value="shared">{m.pools}</option>
+          <optgroup label={m.exclusiveItem}>
+            {#each roster as name}<option value={name}>{heroName(name)}</option>{/each}
           </optgroup>
         </select>
       </label>
@@ -86,24 +87,24 @@
         <div class="pools">
           {#each roster as hero}
             <label>
-              {hero}
+              {heroName(hero)}
               <select
-                aria-label={hero}
+                aria-label={heroName(hero)}
                 value={draft.main.includes(hero) ? 'main' : draft.flex.includes(hero) ? 'flex' : ''}
                 onchange={(e) => assignPool(hero, e.currentTarget.value)}
               >
-                <option value="">None</option>
-                <option value="main">Main</option>
-                <option value="flex">Flex</option>
+                <option value="">{m.none}</option>
+                <option value="main">{m.main}</option>
+                <option value="flex">{m.flex}</option>
               </select>
             </label>
           {/each}
         </div>
       {/if}
       <div class="buttons">
-        <button type="button" class="remove" onclick={() => save(true)}>Remove</button>
-        <button type="button" class="secondary" onclick={() => dialog.close()}>Cancel</button>
-        <button class="primary" disabled={!draft.name.trim()}>Save</button>
+        <button type="button" class="remove" onclick={() => save(true)}>{m.remove}</button>
+        <button type="button" class="secondary" onclick={() => dialog.close()}>{m.cancel}</button>
+        <button class="primary" disabled={!draft.name.trim()}>{m.save}</button>
       </div>
     </form>
   {/if}
